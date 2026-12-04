@@ -5,7 +5,7 @@
 **Step:** 4B, image prompts for the placeholders in `index.html` (Step 4A draft)
 **Prepared:** November 27, 2026
 
-This file covers only the four intentional placeholders in the draft. The Signs, Evaluation, Reviews, FAQ, booking panel and request form sections have no placeholders by design, so they have no prompts here.
+This file covers the four image slots in the draft. The Hero now has a provisional photograph, and the other three slots remain placeholders. The Signs, Evaluation, Reviews, FAQ, booking panel and request form sections have no placeholders by design, so they have no prompts here.
 
 > **Keep this file in sync.** If Step 5 changes a section's layout, crop or visual purpose, update that section's entry here, including the composition notes, prompts and recommendation. Don't leave it stale.
 
@@ -15,7 +15,7 @@ This file covers only the four intentional placeholders in the draft. The Signs,
 
 | Placeholder | Section | Source type | Recommended option | AI use |
 |---|---|---|---|---|
-| IMG-HERO-01 | Hero | AI-generated lifestyle/editorial image appropriate (a real evaluation photo is preferred if the clinic supplies one) | Option 1: Results conversation | ✅ Allowed, never presented as clinic staff or patients |
+| IMG-HERO-01 | Hero | Provisional evaluation photograph from clinic website; reuse rights pending | Current testing image, or genuine clinic results discussion when available | Use genuine or licensed editorial photography |
 | IMG-HEARINGAID-01 | Hearing aid care | AI-generated lifestyle/editorial image appropriate | Option 1: Fitting close-up | ✅ Allowed, the device must be accurate |
 | IMG-PROVIDER-01 | Owner-led practice | Real provider/team image preferred | Option 1: Refresh the existing headshot | ❌ No AI person. AI only as a neutral background plate |
 | IMG-CLINIC-01 | Location (optional) | Real clinic/GBP image preferred | Option 1: Entrance approach | ❌ No AI. Remove the placeholder if no real photo exists |
@@ -48,33 +48,21 @@ These rules come from DESIGN_SYSTEM.md and CONTENT_DIRECTION.md.
 
 ## IMG-HERO-01 - Hero
 
-### Placeholder purpose
-This is the first and largest image on the page. It has to make the service concrete right away: a local audiologist evaluating someone's hearing and explaining the results during the same visit. It supports the H1 ("Hearing evaluations in Flower Mound, with results explained during your visit") and the page's core promise of leaving with clarity and a next step. The visitor should think, "This is a calm, respectful appointment where someone explains things to me," not "This is a sales pitch" or "This is a hospital."
+### Step 5 approved direction and current asset
 
-### Recommended source type
-**AI-generated lifestyle/editorial image appropriate.** A genuine evaluation photo from the clinic would be better if one is supplied. An AI or licensed editorial image must not suggest that the models are Family Hearing Practice staff or patients. Avoid captions, alt text and nearby copy that imply this.
+The Hero uses a top-aligned split with a service/location headline and compact booking/proof group. The image makes the hearing evaluation tangible and supplies a human moment after the message and CTA on mobile.
 
-### Recommended composition
-- **Orientation:** Landscape. Generate at 4:3 (about 2400 × 1800 px) for desktop. Mobile uses a centered 3:2 crop of the same image, so keep the key action inside the central 3:2 band.
-- **Subject placement:** Two people interacting in the middle third. The patient's face and the audiologist's explaining gesture should both be readable in the 3:2 crop.
-- **Negative space:** No headline sits on top of the image because the hero copy is in its own column. Leave a little breathing room at the top and bottom edges for the 3:2 crop. Avoid clutter on the edges.
-- **Crop considerations:** Don't place important details, such as hands or a shared screen, at the very top or bottom of the 4:3 frame. Faces sit roughly on the upper-third line.
-- **Desktop/mobile:** On desktop the image sits to the right of the copy, at about 560 px wide. On mobile it appears after the CTA and the Google badge. It must still read clearly at about 350 px wide, so favor two clear figures over a busy room.
+The current review asset is the evaluation photograph already used on the clinic’s hearing-test page. It shows a person wearing audiometric headphones with a clinician visible through the booth window. It illustrates testing. It carries no claim that the depicted people or room belong to Family Hearing Practice.
 
-### Option 1 - Results conversation
-Warm editorial healthcare photograph, 4:3 landscape. A calm, private audiology consultation room with soft natural side light from a large window on the left, cream walls, a warm walnut desk, a small potted plant and blurred abstract art in the background. A woman audiologist in her late 30s, wearing a soft blue knit sweater over a collared blouse, sits beside the patient rather than across from him. She angles a tablet toward him and points gently at a simple abstract line chart on the screen, with no readable text or numbers. The patient is a man in his mid-60s in a casual oatmeal quarter-zip sweater. He leans slightly forward, attentive and thoughtful, with a faint relieved half-smile, as if something has just been made clear. Both are seated at a corner of the desk, their bodies turned toward each other. The interaction is relaxed and unposed, captured mid-sentence. 50 mm lens look at f/2.8, focus on the patient's face with the audiologist slightly soft. Shallow natural depth of field, warm white balance, muted blue and warm neutral palette. Realistic skin texture and believable documentary-style editorial photography, suitable for professional healthcare advertising. Keep both faces and the tablet inside the central 3:2 band. No one looks at the camera. [Append global negative prompt.]
+- Source page — https://familyhearingpractice.com/hearing-tests/
+- Source image — https://familyhearingpractice.com/wp-content/uploads/2026/06/AdobeStock_527674545-1024x932.jpeg
+- Local asset — assets/hearing-evaluation.jpeg
+- Rights status — reuse permission for this landing page needs confirmation. The asset is provisional for design review.
+- Desktop — 4:3, subject and testing context visible, top-aligned with the copy.
+- Stacked layout — 3:2, centered crop retaining the headphones and the clinician through the window.
+- Alt text — “A person wearing headphones during a hearing test.”
 
-### Option 2 - Bringing a parent
-Warm, natural editorial photograph, 4:3 landscape. A quiet audiology consultation room with soft window light, warm wood furniture, cream walls and a muted blue armchair. A woman in her late 70s with short silver hair, wearing a soft cardigan, sits facing an audiologist, a man in his early 40s in a blue-grey button-down shirt with no tie. He leans in slightly and speaks directly to her with an open hand gesture, explaining patiently. Beside her sits her adult daughter in her late 40s, listening supportively with one hand resting lightly on her mother's forearm. The daughter is present but secondary: the audiologist's attention is clearly on the older woman. The mood is respectful, unhurried and reassuring. The older woman's expression is engaged and dignified, not confused or sad. 35 mm lens look at f/2.8, focus on the older woman and the audiologist, with the daughter slightly soft. Natural depth of field and warm, gentle color grading. Candid editorial healthcare style with realistic textures. Keep all three faces in the central 3:2 band. No one looks at the camera. [Append global negative prompt.]
-
-### Option 3 - Evaluation in progress
-Calm, realistic editorial healthcare photograph, 4:3 landscape. A softly lit audiology testing area that feels warm rather than clinical, with a neutral wall, warm wood desk and gentle daylight. A woman in her early 60s sits comfortably in a padded chair, wearing lightweight over-ear audiometric headphones with no logos and holding a small handheld response button. Her expression is relaxed and focused, eyes slightly downcast as she listens. In the soft-focus foreground, an audiologist in her mid-30s in a blue knit top sits at a laptop with a blank, unreadable screen, turned three-quarters away from the camera. The image shows that the test is simple, comfortable and painless. 50 mm lens look at f/2.0, focus on the patient's face and headphones, with the foreground audiologist blurred. Warm neutral and muted blue palette, natural skin texture, documentary realism. Minimal equipment: no sound booth walls, cables or medical clutter. Keep the patient's face and headphones within the central 3:2 band. No one looks at the camera. [Append global negative prompt.]
-
-### Recommended option
-**Option 1 - Results conversation.** It most directly shows the hero's differentiator, results explained during the visit, and matches the primary searcher, an adult checking their own hearing. Its two-person composition survives the 3:2 mobile crop well. Option 2 is a strong alternative if live ads or Step 5 lean toward the caregiver audience. It echoes the Krohn Family review about instructions directed to the patient. Option 3 is good for the "painless" message but shows the test rather than the result, which is less tied to the H1.
-
-### Real-image note
-A real photo from the Flower Mound office of an audiologist reviewing results with a consenting patient would outperform AI here, because it adds local authenticity. AI is acceptable for the first draft and for launch if no real photo is supplied. If AI is used, avoid nearby copy such as "our audiologist" that ties the people in the image to the practice.
+Prefer a genuine clinic results-discussion image if supplied. Otherwise source a licensed editorial evaluation or results-discussion photograph with comparable composition. Check permission before publication. The approved design system guides source selection. This Hero entry replaces the earlier AI scene prompts for IMG-HERO-01.
 
 ---
 

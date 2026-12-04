@@ -69,3 +69,7 @@ The medium blue is from the brief. The darker action blue is the approved access
 | Booking and request | Use a clear closing color band for booking, followed by a calm form surface. Leave the area free of imagery. | I can book now or ask the practice to follow up. |
 
 On mobile, preserve the same order while shortening crops and using stacked layouts. Keep the strongest CTA moments at the first screen, after the process, and at the close. Check the page by scanning headings and visible controls alone. A visitor should be able to identify the service and city, understand the visit’s value, find local proof, and distinguish booking from requesting follow-up.
+
+## Approved Step 5 Hero pattern
+
+Use a top-aligned split at 900 px and above, with roughly equal columns and a 48 px gap. Below that width, stack message, appointment details, booking, proof, and image. Keep the additional Hero phone action on desktop and hide it below 640 px. Keep the supplied mobile sticky contact route accessible. Use a 4:3 image at desktop and a centered 3:2 crop in the stacked layout. The provisional image depicts a hearing test, with the subject and testing context retained in both crops. Verify reusable stock rights before publication.

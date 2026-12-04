@@ -51,3 +51,7 @@ Use daily situations such as listening across a dinner table or following a conv
 ## Message-match check before publication
 
 Compare the supplied ad’s service, geography, benefit, offer, and action against the H1, hero support line, proof, and booking widget. Use natural service and city wording. A repair-first, tinnitus-first, pediatric, hearing protection, or Roanoke ad needs an appropriate destination. Keep promotional, medical, and financial statements sourced to the practice.
+
+## Step 5 Hero implementation
+
+The approved H1 is “Hearing Evaluations in Flower Mound.” Supporting copy explains same-visit results and next steps, acknowledges existing hearing aid wearers, and avoids repeating the same-visit claim in a separate bullet. A compact line carries painless testing and the typical 30–60 minute duration. Booking and Google proof follow immediately. Under 640 px the Hero phone button is hidden while the existing mobile sticky contact route remains available. The rebuilt Hero awaits final visual approval.

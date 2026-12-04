@@ -18,12 +18,14 @@ The primary audience includes adults noticing a change in their hearing, adults 
 
 Use a medium-length page with short sections. Prompt action when the visitor first recognizes the service, after they understand the visit, and after logistics and objections have been addressed. The Google rating establishes early trust. The founder’s credentials and specific patient experiences supply deeper proof farther down. Keep **Book Appointment** prominent in the sticky header. Desktop navigation should anchor to the evaluation, reviews, FAQ, and location. Mobile needs the logo and booking button in the header plus a secondary sticky phone action.
 
-## Section sequence
+## Section sequence — Step 3 baseline
+
+The Approved Step 5 decisions below record the revised target order and implementation status.
 
 ### 1. Hero
 
 - **Purpose and visitor question.** Confirm the search match and let ready visitors act. “Is this a hearing evaluation in Flower Mound, and can I book it here?”
-- **Message and content.** A local audiologist can evaluate your hearing, discuss the results during the visit, and explain next steps. Name Family Hearing Practice, mention hearing aid care briefly, show the Google rating and count, and offer **Book Appointment**.
+- **Message and content.** Use “Hearing Evaluations in Flower Mound” as the H1. Explain same-visit results and options for visitors who have noticed changes or already wear hearing aids. Add a compact painless-testing and typical 30–60 minute reassurance line, show the Google rating and count, and offer **Book Appointment**. The practice identity remains in the header logo.
 - **Emotional and trust role.** Replace uncertainty with a specific next step. Use the Flower Mound Google listing as the first trust signal.
 - **Visual and transitions.** Continue the service and location expectation from the ad or search. Use one evaluation image to make the service tangible. On mobile, the message, CTA, and proof precede the image. The next section helps the visitor recognize their own reason to book.
 
@@ -95,3 +97,14 @@ Use a medium-length page with short sections. Prompt action when the visitor fir
 - Confirm which campaign phone number should be used and that it accepts texts. The brief lists **(817) 994-4084**. The clinic website lists **(817) 997-4084**.
 - Compare the approved intent with live ads when supplied. Verify the Google rating and count, location hours, and any office imagery before publishing. Confirm clinic answers for cost, insurance, and Flower Mound provider assignments before using them.
 - Validate booking and request as separate flows. Test the supplied widget and embed behavior on mobile and desktop. Record a completed booking only when the widget or a supported integration can confirm completion.
+
+## Approved Step 5 decisions
+
+The user approved the overall audit direction and the proposed order on December 4, 2026. The target sequence is Hero → Signs → Evaluation → Founder → Reviews → Hearing aid care → FAQ → Location → Closing booking → Request form → Footer. The section-by-section review will implement the sequence as sections are approved.
+
+| Section | Action and reason | Approval and state | Affected files |
+|---|---|---|---|
+| Whole page | Move founder and reviews ahead of hearing aid care so personal trust follows the visit explanation. | Direction approved December 4, 2026. DOM placement pending section review. | PAGE_STRATEGY.md |
+| Hero | Rebuild with the service/location H1, shorter explanation, compact timing reassurance, grouped booking/proof, and a top-aligned split image. Hide the additional Hero phone button under 640 px, retaining the sticky phone route. | Implementation approved with “Okay, proceed.” Rebuilt Hero awaits visual approval and lock. | index.html, CONTENT_DIRECTION.md, DESIGN_SYSTEM.md, IMAGE_PROMPTS.md |
+
+Locked sections — none. Hero is in review. Remaining existing sections are Signs, Evaluation, Founder, Reviews, Hearing aid care, FAQ, Location, Closing booking, Request form, and Footer. Header and mobile contact controls remain subject to their responsive review. Approved additions and removals — none.
