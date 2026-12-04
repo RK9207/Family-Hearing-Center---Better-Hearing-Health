@@ -179,7 +179,7 @@ section[id]{scroll-margin-top:calc(var(--header-h) + 16px)}
   line-height:1.5;
 }
 .hero-details .icon {color:var(--hero-sand);margin-top:1px}
-.hero-actions {margin-top:28px;gap:20px}
+.hero-actions {margin-top:28px;gap:12px}
 .hero .btn-primary {
   border-radius:999px;
   border-color:#91C8ED;
@@ -189,17 +189,20 @@ section[id]{scroll-margin-top:calc(var(--header-h) + 16px)}
 }
 .hero .btn-primary:hover {background:var(--action-dark);border-color:#FFF}
 .hero-actions .hero-phone {
-  min-height:48px;
-  padding:10px 0;
-  border:0;
+  min-height:54px;
+  padding:14px 20px;
+  border:2px solid #91C8ED;
   background:transparent;
   color:var(--hero-cream);
   font-size:15px;
-  text-decoration:underline;
-  text-underline-offset:5px;
-  border-radius:4px;
+  text-decoration:none;
+  border-radius:999px;
 }
-.hero-actions .hero-phone:hover {color:var(--hero-sand)}
+.hero-actions .hero-phone:hover {
+  background:#203F52;
+  border-color:var(--hero-cream);
+  color:var(--hero-cream);
+}
 .hero :focus-visible {outline-color:var(--hero-sand)}
 .hero .g-badge {
   margin-top:28px;
