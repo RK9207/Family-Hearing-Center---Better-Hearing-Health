@@ -71,10 +71,10 @@ A brief caregiver acknowledgment stays near the introduction. Family history is 
 
 ## Step 5 Evaluation implementation
 
-The user approved “Your Hearing Evaluation, Step by Step” and the open three-column walkthrough. Start with a reassurance that the visit includes discussing concerns, checking hearing, explaining results, and exploring options. Keep typical 30–60 minute timing, qualified by the tests, beside the introduction.
+The user approved “Your Hearing Evaluation, Step by Step” and the open three-column walkthrough. For the user-requested compact revision, use a brief introduction about understanding hearing and exploring next steps in one visit. Give each step one focused explanation of concerns and goals, painless hearing tests, or same-visit results and appropriate next steps. Keep typical 30–60 minute timing, qualified by the tests, beside the introduction.
 
-1. **We listen to what matters to you** connects concerns, difficult listening situations, and everyday goals to personalized recommendations.
+1. **We listen to your concerns** connects concerns, difficult listening situations, and everyday goals to personalized recommendations.
 2. **We check your hearing** explains painless, non-invasive tone and speech tests and middle-ear checks. Preserve all four test descriptions in the expandable disclosure.
 3. **We explain your results** emphasizes same-visit discussion and appropriate next steps, which may include hearing aids or medical follow-up.
 
-Conclude with “Ready to understand your hearing?” and Book Appointment, plus the supplied tracking number for scheduling assistance. The completed Evaluation section was approved and locked December 5, 2026.
+Conclude with “Ready to understand your hearing?” and Book Appointment, plus the supplied tracking number for scheduling assistance. The user reopened Evaluation on December 5, 2026 to request a more compact treatment. The revision awaits review and lock.

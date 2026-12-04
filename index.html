@@ -327,32 +327,33 @@ section[id]{scroll-margin-top:calc(var(--header-h) + 16px)}
 }
 
 /* ---------- Evaluation steps ---------- */
-.eval-heading {max-width:760px;margin:0 auto;text-align:center}
+#evaluation {padding:40px 0}
+.eval-heading {max-width:960px;margin:0 auto;text-align:center}
 #evaluation h2 {
-  max-width:28ch;
+  max-width:40ch;
   margin:0 auto;
   font-family:"Cormorant Garamond", Georgia, serif;
-  font-size:clamp(2.25rem,1.6rem + 2.1vw,3.5rem);
+  font-size:clamp(2rem,1.5rem + 1.6vw,2.75rem);
   line-height:1.08;
   font-weight:600;
   text-wrap:balance;
 }
-#evaluation .section-intro {max-width:40em;margin:20px auto 0;font-size:17px;line-height:1.7}
+#evaluation .section-intro {max-width:40em;margin:14px auto 0;font-size:16px;line-height:1.6}
 .eval-timing {
   display:flex;
   align-items:flex-start;
   justify-content:center;
   gap:8px;
-  margin:18px 0 0;
+  margin:12px 0 0;
   color:var(--action-dark);
   font-size:14px;
   line-height:1.5;
   font-weight:500;
 }
 .eval-timing .icon {margin-top:1px;width:18px;height:18px}
-#evaluation .steps {list-style:none;margin:44px 0 0;padding:0;display:grid;gap:28px}
-#evaluation .step {border-top:2px solid var(--border);padding-top:24px;min-width:0}
-.step-heading {display:grid;grid-template-columns:36px minmax(0,1fr);gap:14px;align-items:start;margin-bottom:16px}
+#evaluation .steps {list-style:none;margin:28px 0 0;padding:0;display:grid;gap:28px}
+#evaluation .step {border-top:2px solid var(--border);padding-top:18px;min-width:0}
+.step-heading {display:grid;grid-template-columns:36px minmax(0,1fr);gap:14px;align-items:start;margin-bottom:12px}
 #evaluation .step-num {
   display:grid;place-items:center;
   width:36px;height:36px;border-radius:50%;
@@ -363,9 +364,9 @@ section[id]{scroll-margin-top:calc(var(--header-h) + 16px)}
   font-size:20px;
   line-height:1;
 }
-#evaluation .step h3 {font-size:22px;line-height:1.3}
-#evaluation .step > p {font-size:16px;line-height:1.7}
-#evaluation .tests {margin-top:22px;border-top:1px solid var(--border);padding-top:4px}
+#evaluation .step h3 {font-size:20px;line-height:1.3}
+#evaluation .step > p {font-size:16px;line-height:1.6}
+#evaluation .tests {margin-top:16px;border-top:1px solid var(--border);padding-top:4px}
 #evaluation .tests summary {
   cursor:pointer;list-style:none;
   display:flex;align-items:center;justify-content:space-between;gap:12px;
@@ -378,26 +379,29 @@ section[id]{scroll-margin-top:calc(var(--header-h) + 16px)}
 #evaluation .tests dt {font-weight:600;color:var(--text)}
 #evaluation .tests dd {margin:3px 0 0;color:var(--muted)}
 .eval-cta {
-  margin-top:40px;padding:28px;border-radius:16px;
+  margin-top:28px;padding:18px 22px;border-radius:16px;
   border:1px solid var(--pale-border);background:var(--pale);
-  display:flex;flex-wrap:wrap;gap:20px 32px;align-items:center;justify-content:space-between;
+  display:flex;flex-wrap:wrap;gap:16px 24px;align-items:center;justify-content:space-between;
 }
-.eval-cta-copy {max-width:38em}
-.eval-cta h3 {margin-bottom:8px;font-size:24px;line-height:1.3}
-.eval-cta p {margin:0;font-size:15px;line-height:1.65}
+.eval-cta-copy {flex:1;min-width:0;max-width:38em}
+.eval-cta h3 {margin-bottom:6px;font-size:22px;line-height:1.3}
+.eval-cta p {margin:0;font-size:15px;line-height:1.6}
+.eval-cta a[href^="tel:"] {white-space:nowrap}
 @media (min-width:960px) {
-  #evaluation .steps {grid-template-columns:repeat(3,minmax(0,1fr));gap:36px}
-  .step-heading {min-height:60px}
+  #evaluation {padding:48px 0}
+  #evaluation .steps {grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+  .step-heading {min-height:52px}
 }
 @media (max-width:639px) {
-  #evaluation h2 {font-size:clamp(2.125rem,8.5vw,2.75rem)}
+  #evaluation h2 {font-size:clamp(1.875rem,7.5vw,2.25rem)}
   #evaluation .section-intro {font-size:16px}
-  #evaluation .steps {margin-top:32px;gap:24px}
-  #evaluation .step {padding-top:20px}
+  #evaluation .steps {margin-top:24px;gap:20px}
+  #evaluation .step {padding-top:16px}
   .step-heading {gap:12px;margin-bottom:12px}
   #evaluation .step h3 {font-size:20px}
   #evaluation .step > p {font-size:15px}
-  .eval-cta {padding:24px 20px;margin-top:32px}
+  .eval-cta {padding:20px;margin-top:24px}
+  .eval-cta-copy {flex-basis:100%}
   .eval-cta .btn {width:100%}
 }
 
@@ -701,7 +705,7 @@ section[id]{scroll-margin-top:calc(var(--header-h) + 16px)}
   <div class="container">
     <div class="eval-heading">
       <h2 id="eval-title">Your Hearing Evaluation, Step by Step</h2>
-      <p class="section-intro">Your visit starts with a conversation about what you’ve noticed. We’ll check your hearing, explain your results, and help you understand the options available to you.</p>
+      <p class="section-intro">Understand your hearing and explore your next steps in one visit.</p>
       <p class="eval-timing"><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg><span>Typically 30–60 minutes, depending on the tests</span></p>
     </div>
 
@@ -709,16 +713,16 @@ section[id]{scroll-margin-top:calc(var(--header-h) + 16px)}
       <li class="step">
         <div class="step-heading">
           <span class="step-num" aria-hidden="true">1</span>
-          <h3><span class="sr-only">Step 1: </span>We listen to what matters to you</h3>
+          <h3><span class="sr-only">Step 1: </span>We listen to your concerns</h3>
         </div>
-        <p>Tell your audiologist about your hearing concerns, the situations you find difficult, and your everyday goals. Understanding your needs helps guide the recommendations.</p>
+        <p>Share your hearing concerns, difficult listening situations, and everyday goals so your audiologist can tailor recommendations to your needs.</p>
       </li>
       <li class="step">
         <div class="step-heading">
           <span class="step-num" aria-hidden="true">2</span>
           <h3><span class="sr-only">Step 2: </span>We check your hearing</h3>
         </div>
-        <p>Painless, non-invasive tests check how well you hear tones and understand speech, along with how your middle ear is working.</p>
+        <p>Painless, non-invasive tests check tones, speech understanding, and how your middle ear is working.</p>
         <!-- CONFIRM: plain-language test descriptions below are general explanations; check wording against familyhearingpractice.com/hearing-tests/ -->
         <details class="tests">
           <summary>What the tests check<svg class="icon chev" aria-hidden="true"><use href="#i-chev"/></svg></summary>
@@ -735,14 +739,14 @@ section[id]{scroll-margin-top:calc(var(--header-h) + 16px)}
           <span class="step-num" aria-hidden="true">3</span>
           <h3><span class="sr-only">Step 3: </span>We explain your results</h3>
         </div>
-        <p>Your audiologist reviews your results with you during the same visit and explains what they mean. Together, you’ll discuss appropriate next steps, which may include hearing aids or medical follow-up.</p>
+        <p>Review your results with your audiologist during the same visit and discuss next steps, including hearing aid options or medical follow-up when appropriate.</p>
       </li>
     </ol>
 
     <div class="eval-cta">
       <div class="eval-cta-copy">
         <h3>Ready to understand your hearing?</h3>
-        <p>Book a hearing evaluation in Flower Mound, or call <a href="tel:+18177617586">(817) 761-7586</a> if you’d like help scheduling.</p>
+        <p>Book in Flower Mound, or call <a href="tel:+18177617586">(817) 761-7586</a> for help scheduling.</p>
       </div>
       <a class="btn btn-primary btn-lg" href="https://myhearingportal.com/?clinic=P2FwaUtleT1Fa3NNbHhqaDZubkEmY2xpbmljTmFtZT1UWF9maHA==" target="_blank" rel="noopener" data-book aria-haspopup="dialog">Book Appointment</a>
     </div>
