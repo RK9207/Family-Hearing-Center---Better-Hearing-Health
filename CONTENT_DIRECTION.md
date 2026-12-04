@@ -59,7 +59,7 @@ The selected H1 is “Let’s Make Hearing Easier, Together in Flower Mound.” 
 
 ## Step 5 Signs implementation
 
-The user selected “Missing Words—or More of the Conversation?” as the section headline. Lead with missed words, a louder TV, and asking for repeats, then connect an evaluation to understanding the change and exploring next steps. The approved editorial-list direction groups the original examples into four situations.
+The current section headline is “Everyday Signs of Hearing Difficulty”, following the user’s request to make its problem-recognition role explicit. Lead with missed words, a louder TV, and asking for repeats, then connect an evaluation to understanding the change and exploring next steps. The approved editorial-list direction groups the original examples into four situations.
 
 - Effortful conversations includes repetition, noisy environments, phone calls, and the impression that others mumble.
 - Rising TV or radio volume remains a distinct, familiar experience.
