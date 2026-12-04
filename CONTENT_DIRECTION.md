@@ -43,7 +43,7 @@ Use daily situations such as listening across a dinner table or following a conv
 ## CTA and form copy
 
 - **Book Appointment** is the primary button label throughout. It opens the booking widget. Nearby copy should tell the visitor what they can book and why it’s worth doing. Keep the ad’s action and the first screen consistent once the actual ads are supplied.
-- **Call or Text [confirmed number]** is the secondary button label from the brief. Confirm the campaign number and SMS capability before publishing it. The brief’s number ends in 994-4084 and the clinic site’s number ends in 997-4084.
+- **Call or Text [confirmed number]** is the secondary button label from the brief. Use the user-supplied campaign tracking number **(817) 761-7586** for all phone displays and call actions. Use **Call Us** while SMS capability remains unconfirmed.
 - **Read all our Google reviews** and **Get Directions** are supporting actions. Give them a secondary visual weight.
 - **Request an Appointment** introduces the separate inline form. A single line should tell visitors that the practice will follow up about scheduling. Describe the result of submission as a request. Use the form’s actual behavior to guide success and error copy. Add a reply-time statement only if confirmed by the practice.
 - **Closing CTA.** Bring the visitor back to the value of getting their hearing checked and discussing the results in Flower Mound. Lead with the booking button and then introduce the request form for people who would like the practice to follow up.

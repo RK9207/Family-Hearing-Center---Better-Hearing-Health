@@ -94,7 +94,7 @@ The Approved Step 5 decisions below record the revised target order and implemen
 
 ## Confirmation still needed
 
-- Confirm which campaign phone number should be used and that it accepts texts. The brief lists **(817) 994-4084**. The clinic website lists **(817) 997-4084**.
+- Use the user-supplied campaign tracking number **(817) 761-7586** for page phone displays and call links, including the locked Hero. The user explicitly requested this replacement on December 5, 2026. Confirm SMS capability before offering texting.
 - Compare the approved intent with live ads when supplied. Verify the Google rating and count, location hours, and any office imagery before publishing. Confirm clinic answers for cost, insurance, and Flower Mound provider assignments before using them.
 - Validate booking and request as separate flows. Test the supplied widget and embed behavior on mobile and desktop. Record a completed booking only when the widget or a supported integration can confirm completion.
 
