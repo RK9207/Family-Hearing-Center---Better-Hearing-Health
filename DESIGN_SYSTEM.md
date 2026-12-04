@@ -83,6 +83,6 @@ The user requested a stronger editorial Hero using a supplied reference on Decem
 - Set the welcoming Hero H1 in Cormorant Garamond 600, with “Together” in italic sand. Use roughly 44–72 px on larger screens and 42–60 px on narrow screens, with a tight 1.04 line height and balanced wrapping. Outfit and Montserrat continue to govern the rest of the page.
 - Keep service and Flower Mound explicit in a small introductory line above the H1. Use the existing source-backed supporting copy and compact timing line.
 - Use the brand action blue for a pill-shaped booking button, with a light blue border. Treat the desktop phone action as a cream underlined link.
-- Show Google proof directly on the navy background. Use cream rating text, golden stars in #E3A21A, and white supporting text.
+- Show Google proof directly on the navy background. Use cream rating text with a large 4.9 and a baseline-aligned /5 at half its size, golden stars in #E3A21A, and white supporting text.
 - Preserve the supplied image's natural 1402:1122 ratio with a 24 px radius on larger screens and 16 px on mobile. Keep all four people and the sign visible.
 - Stack message, booking/proof, and image on narrow screens. The existing sticky phone action remains accessible. Use a sand focus indicator inside the Hero.
