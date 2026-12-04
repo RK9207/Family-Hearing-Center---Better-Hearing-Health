@@ -88,13 +88,14 @@ The user requested a stronger editorial Hero using a supplied reference on Decem
 - Stack message, booking/proof, and image on narrow screens. The existing sticky phone action remains accessible. Use a sand focus indicator inside the Hero.
 
 
-## Step 5 Signs editorial pattern
+## Step 5 Signs scenario-card pattern
 
-The user approved the editorial-list direction on December 5, 2026 and subsequently requested a problem-focused headline. The implementation applies to the Signs section and awaits final visual approval.
+The user selected the centered introduction and four scenario cards on December 5, 2026. This replaces the previous split editorial-list format. The section awaits final visual approval.
 
-- Use the warm tint #F7F2EB for visual relief after the locked navy Hero.
-- Set the section headline in Cormorant Garamond 600, approximately 36–56 px on desktop and 34–44 px on narrow screens. Use brown text and balanced wrapping.
-- At 960 px and above, use a 5:7 split with a 72 px gap. The left column contains the headline, brief introduction, and caregiver note. The right column contains four editorial rows followed by family history.
-- Give each row an Outfit heading and Montserrat supporting copy with light dividers. Use spacing and type hierarchy to distinguish ideas. Keep the section text-led.
-- On mobile, stack the introduction and caregiver note, four rows, family history, and qualification. Use 20 px row spacing, 20 px row headings, and 15 px descriptions.
-- Place the medical qualification beneath both columns with a quiet top divider. Retain the existing section anchor, header, and mobile sticky conversion controls.
+- Use warm ivory #F7F2EB as the section background and white cards with quiet borders and 16 px corner radii.
+- Center the headline and introduction within a 760 px width. Set “Everyday Signs of Hearing Difficulty” in Cormorant Garamond 600 at approximately 36–56 px on larger screens and 34–44 px on mobile.
+- Set the grid to a maximum width of 1040 px, two columns at 640 px and above, and one column below 640 px. Use 20 px desktop gaps and 14 px mobile gaps.
+- Each card has a blue conversation, TV, social, or hearing icon in a pale-blue circular field, a navy Outfit heading, and a Montserrat description. Keep text left-aligned and let headings wrap naturally.
+- Use 28 px desktop padding and 22 px by 20 px mobile padding. Set card headings at 22 px on desktop and 20 px on mobile, with 16 px and 15 px descriptions respectively.
+- Place caregiver guidance, family history, and the medical qualification beneath the grid in a readable-width support area. Center this area on desktop and left-align it on mobile.
+- Preserve the existing section anchor and the transition from the locked navy Hero. This pattern applies to Signs.
