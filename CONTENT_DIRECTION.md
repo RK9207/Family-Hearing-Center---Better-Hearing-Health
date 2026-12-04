@@ -67,3 +67,14 @@ The current section headline is “Everyday Signs of Hearing Difficulty”, foll
 - Ringing or buzzing remains a concern to mention at an evaluation.
 
 A brief caregiver acknowledgment stays near the introduction. Family history is a supporting reason to consider evaluation after the list. Preserve the medical qualification in plain language by explaining that different causes may call for medical follow-up. This section supports recognition and leads to the evaluation walkthrough. The restored numbered section was approved and locked December 5, 2026.
+
+
+## Step 5 Evaluation implementation
+
+The user approved “Your Hearing Evaluation, Step by Step” and the open three-column walkthrough. Start with a reassurance that the visit includes discussing concerns, checking hearing, explaining results, and exploring options. Keep typical 30–60 minute timing, qualified by the tests, beside the introduction.
+
+1. **We listen to what matters to you** connects concerns, difficult listening situations, and everyday goals to personalized recommendations.
+2. **We check your hearing** explains painless, non-invasive tone and speech tests and middle-ear checks. Preserve all four test descriptions in the expandable disclosure.
+3. **We explain your results** emphasizes same-visit discussion and appropriate next steps, which may include hearing aids or medical follow-up.
+
+Conclude with “Ready to understand your hearing?” and Book Appointment, plus the supplied tracking number for scheduling assistance. The rebuild awaits section approval and lock.

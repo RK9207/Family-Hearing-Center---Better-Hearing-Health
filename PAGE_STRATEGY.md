@@ -36,12 +36,12 @@ The Approved Step 5 decisions below record the revised target order and implemen
 - **Emotional and trust role.** Normalize the experience with respectful, specific language grounded in the clinic’s hearing test guidance. Avoid diagnosing from a symptom list.
 - **Visual and transitions.** Follow the navy Hero with a warm ivory, text-led section. Use the selected conversational serif heading and lightly divided editorial rows. Keep the introduction and caregiver note before the rows on mobile, followed by family history and the medical qualification. The examples lead into what a visit can clarify. The header and mobile sticky action provide access to conversion.
 
-### 3. What happens at the evaluation
+### 3. Your Hearing Evaluation, Step by Step
 
 - **Purpose and visitor question.** Remove uncertainty and prompt booking. “Will it hurt, how long will it take, and when will I get answers?”
 - **Message and content.** Describe discussing concerns, completing a painless hearing evaluation that typically takes 30–60 minutes depending on the tests, and talking through results and next steps during the visit. Repeat **Book Appointment** here.
 - **Emotional and trust role.** Give visitors a predictable experience and a reason to act even if they are unsure whether they need hearing aids.
-- **Visual and transitions.** Use a compact three-step sequence, with timing and same-visit results easy to spot. Move from recognizing a problem to understanding it, then explain the support available if hearing aids are appropriate or already in use.
+- **Visual and transitions.** Use a centered serif headline and reassuring introduction, then an open three-column sequence on desktop with numbers attached to step headings. Stack the steps on mobile. Put typical timing near the introduction and preserve test details in a disclosure under step 2. Move from recognizing a concern to understanding the visit, offer booking, and prepare for the founder and patient-proof sections in the target sequence.
 
 ### 4. Hearing aid care
 
@@ -111,9 +111,11 @@ The user approved the overall audit direction and the proposed order on December
 | Signs | Rebuild with the problem-focused headline “Everyday Signs of Hearing Difficulty”, and the editorial-list layout. Consolidate eight items into four situations, retain family history as a supporting note, and preserve caregiver guidance and medical qualification. | User approved the editorial direction, then requested a headline explicitly introducing hearing problems. The user approved the restored numbered section on December 5, 2026. Signs is locked. | index.html, PAGE_STRATEGY.md, CONTENT_DIRECTION.md, DESIGN_SYSTEM.md |
 | Signs format restoration | Undo the scenario-card alternative and restore the previous split editorial list with native numbered points 1–4. Preserve the problem-focused headline, supporting content, and all four situations. | Explicit restoration and numbering requested December 5, 2026. The user approved this section on December 5, 2026. Signs is locked. | index.html, PAGE_STRATEGY.md, CONTENT_DIRECTION.md, DESIGN_SYSTEM.md |
 
-Locked final sequence — 1. Hero, 2. Signs (both approved December 5, 2026). Remaining existing sections are Evaluation, Founder, Reviews, Hearing aid care, FAQ, Location, Closing booking, Request form, and Footer. Header and mobile contact controls remain subject to their responsive review. Approved additions and removals — none.
+| Evaluation | Rebuild as an open three-column walkthrough with the headline “Your Hearing Evaluation, Step by Step.” Attach numbers to headings, consolidate timing reassurance, retain expandable test details, and conclude with a compact booking panel. | User approved the recommended headline and layout with “okay” on December 5, 2026. Rebuild awaits section review and lock. | index.html, PAGE_STRATEGY.md, CONTENT_DIRECTION.md, DESIGN_SYSTEM.md |
+
+Locked final sequence — 1. Hero, 2. Signs (both approved December 5, 2026). Evaluation is rebuilt and in review. Remaining existing sections are Founder, Reviews, Hearing aid care, FAQ, Location, Closing booking, Request form, and Footer. Header and mobile contact controls remain subject to their responsive review. Approved additions and removals — none.
 
 
 ### Current section checkpoint
 
-The user approved and locked the restored numbered Signs section on December 5, 2026. The selected next section is the existing “What happens at your hearing evaluation” section. It answers what the visitor can expect after recognizing a hearing difficulty, reduces uncertainty, and leads to the next booking opportunity. The intended transition moves from recognition on warm ivory to a clear visit walkthrough on a light surface, with consistent typography and readable mobile stacking. Request its current desktop and mobile screenshots, including the bottom of Signs where possible, before individual assessment or edits. No Evaluation redesign is approved yet.
+The user supplied desktop and mobile Evaluation screenshots and approved the recommended headline and open three-column walkthrough. The section is rebuilt directly after locked Signs. Desktop and mobile review of the new result is pending user approval. The next section will be selected after Evaluation is approved and locked. The target sequence introduces the founder next, with screenshot and approval checkpoints required before redesign or repositioning.

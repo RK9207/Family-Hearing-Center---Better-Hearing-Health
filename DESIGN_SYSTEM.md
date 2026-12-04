@@ -98,3 +98,15 @@ The user approved the editorial-list direction on December 5, 2026 and subsequen
 - Number the four points using a semantic ordered list with blue Outfit markers 1–4. Give each row an Outfit heading and Montserrat supporting copy with light dividers. Use spacing and type hierarchy to distinguish ideas. Keep the section text-led.
 - On mobile, stack the introduction and caregiver note, four rows, family history, and qualification. Use 20 px row spacing, 20 px row headings, and 15 px descriptions.
 - Place the medical qualification beneath both columns with a quiet top divider. Retain the existing section anchor, header, and mobile sticky conversion controls.
+
+
+## Step 5 Evaluation walkthrough
+
+The user approved this treatment on December 5, 2026. The rebuilt section awaits final visual approval.
+
+- Keep a light surface after the warm ivory Signs section. Center a Cormorant Garamond 600 heading and Montserrat introduction within 760 px, with typical visit timing in a compact line below.
+- Use three open columns at 960 px and above and a single-column ordered sequence below. Give each step a quiet top divider and attach its number to the heading in a 36 px pale-blue circle.
+- Use 22 px Outfit step headings and 16 px descriptions, reducing to 20 px and 15 px on mobile. Keep numbers and headings together in the stacking order.
+- Retain the native test-details disclosure under the second step, including a visible keyboard focus state and a 44 px summary target. Its expansion should flow with the document.
+- Finish with a pale-blue booking panel containing a short heading, supporting copy, the tracking-number link, and Book Appointment. Let the button span the panel width on mobile.
+- This pattern applies to Evaluation. Preserve the locked Hero and Signs treatments and all existing booking integration hooks.
