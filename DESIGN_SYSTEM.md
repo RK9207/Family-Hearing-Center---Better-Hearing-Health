@@ -90,7 +90,7 @@ The user requested a stronger editorial Hero using a supplied reference on Decem
 
 ## Step 5 Signs editorial pattern
 
-The user approved the editorial-list direction on December 5, 2026 and subsequently requested a problem-focused headline. The implementation applies to the Signs section and awaits final visual approval.
+The user approved the editorial-list direction on December 5, 2026 and subsequently requested a problem-focused headline. The restored numbered Signs section was approved and locked December 5, 2026.
 
 - Use the warm tint #F7F2EB for visual relief after the locked navy Hero.
 - Set the section headline in Cormorant Garamond 600, approximately 36–56 px on desktop and 34–44 px on narrow screens. Use brown text and balanced wrapping.

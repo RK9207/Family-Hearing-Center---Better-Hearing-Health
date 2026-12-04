@@ -66,4 +66,4 @@ The current section headline is “Everyday Signs of Hearing Difficulty”, foll
 - Avoiding social plans captures the everyday effect of listening effort.
 - Ringing or buzzing remains a concern to mention at an evaluation.
 
-A brief caregiver acknowledgment stays near the introduction. Family history is a supporting reason to consider evaluation after the list. Preserve the medical qualification in plain language by explaining that different causes may call for medical follow-up. This section supports recognition and leads to the evaluation walkthrough. The rebuild awaits user approval and lock.
+A brief caregiver acknowledgment stays near the introduction. Family history is a supporting reason to consider evaluation after the list. Preserve the medical qualification in plain language by explaining that different causes may call for medical follow-up. This section supports recognition and leads to the evaluation walkthrough. The restored numbered section was approved and locked December 5, 2026.
