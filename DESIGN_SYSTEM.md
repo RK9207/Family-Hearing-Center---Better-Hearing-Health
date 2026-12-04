@@ -77,7 +77,7 @@ Use a vertically centered split at 900 px and above, with roughly equal columns 
 
 ## Step 5 editorial Hero refinement
 
-The user requested a stronger editorial Hero using a supplied reference on December 5, 2026. The following implementation choices apply to the Hero and await visual approval.
+The user requested a stronger editorial Hero using a supplied reference on December 5, 2026. The following Hero treatment was approved and locked December 5, 2026.
 
 - Use a deep navy surface, `#142F40`, cream headline text, `#FFF9EF`, white supporting text, `#FFFFFF`, and sand emphasis, `#E9CFA5`.
 - Set the welcoming Hero H1 in Cormorant Garamond 600, with “Together” in italic sand. Use roughly 44–72 px on larger screens and 42–60 px on narrow screens, with a tight 1.04 line height and balanced wrapping. Outfit and Montserrat continue to govern the rest of the page.

@@ -58,7 +58,7 @@ The user explicitly requested this image for the Hero on December 4, 2026.
 - Placement — vertically centered right column within the navy editorial Hero on desktop, after copy, booking, and Google proof in the stacked layout. Use a 24 px corner radius on larger screens and 16 px on mobile.
 - Alt text — “Group portrait outside Family Hearing Practice.”
 - Visual role — introduce the practice visually alongside the evaluation message. The copy explains the appointment.
-- State — image replacement authorized. Hero awaits final visual approval and lock.
+- State — Hero image and complete section approved and locked December 5, 2026.
 
 This replaces the provisional hearing-test photograph and earlier Hero scene prompts. Use the supplied URL directly so the image resolves when the HTML is pasted into the page builder.
 
