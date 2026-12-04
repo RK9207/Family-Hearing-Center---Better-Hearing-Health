@@ -86,3 +86,15 @@ The user requested a stronger editorial Hero using a supplied reference on Decem
 - Show Google proof directly on the navy background. Use cream rating text with a large 4.9 and a baseline-aligned /5 at half its size, golden stars in #E3A21A, and white supporting text.
 - Preserve the supplied image's natural 1402:1122 ratio with a 24 px radius on larger screens and 16 px on mobile. Keep all four people and the sign visible.
 - Stack message, booking/proof, and image on narrow screens. The existing sticky phone action remains accessible. Use a sand focus indicator inside the Hero.
+
+
+## Step 5 Signs editorial pattern
+
+The user approved headline option 4 and the editorial-list direction on December 5, 2026. The implementation applies to the Signs section and awaits final visual approval.
+
+- Use the warm tint #F7F2EB for visual relief after the locked navy Hero.
+- Set the section headline in Cormorant Garamond 600, approximately 36–56 px on desktop and 34–44 px on narrow screens. Use brown text and balanced wrapping.
+- At 960 px and above, use a 5:7 split with a 72 px gap. The left column contains the headline, brief introduction, and caregiver note. The right column contains four editorial rows followed by family history.
+- Give each row an Outfit heading and Montserrat supporting copy with light dividers. Use spacing and type hierarchy to distinguish ideas. Keep the section text-led.
+- On mobile, stack the introduction and caregiver note, four rows, family history, and qualification. Use 20 px row spacing, 20 px row headings, and 15 px descriptions.
+- Place the medical qualification beneath both columns with a quiet top divider. Retain the existing section anchor, header, and mobile sticky conversion controls.

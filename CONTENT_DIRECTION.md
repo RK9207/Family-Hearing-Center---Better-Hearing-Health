@@ -55,3 +55,15 @@ Compare the supplied ad’s service, geography, benefit, offer, and action again
 ## Step 5 Hero implementation
 
 The selected H1 is “Let’s Make Hearing Easier, Together in Flower Mound.” An introductory line reads “Hearing evaluations · Flower Mound, TX” so the service remains immediately clear. Give “Together” italic emphasis in the Hero. Supporting copy opens with “At Family Hearing Practice, we start by listening to you.” It connects the welcoming headline and group photo with attentive care, same-visit results, personalized guidance, and meaningful everyday conversations. Existing hearing aid support remains detailed farther down the page. A compact line carries painless testing and the typical 30–60 minute duration. Booking and Google proof follow immediately. The Hero badge displays “600+ Google reviews” with the rating displayed as “4.9/5”. Retain the source screenshot count in the research as provenance. Under 640 px the Hero phone button is hidden while the existing mobile sticky contact route remains available. The complete Hero was approved and locked December 5, 2026.
+
+
+## Step 5 Signs implementation
+
+The user selected “Missing Words—or More of the Conversation?” as the section headline. Lead with missed words, a louder TV, and asking for repeats, then connect an evaluation to understanding the change and exploring next steps. The approved editorial-list direction groups the original examples into four situations.
+
+- Effortful conversations includes repetition, noisy environments, phone calls, and the impression that others mumble.
+- Rising TV or radio volume remains a distinct, familiar experience.
+- Avoiding social plans captures the everyday effect of listening effort.
+- Ringing or buzzing remains a concern to mention at an evaluation.
+
+A brief caregiver acknowledgment stays near the introduction. Family history is a supporting reason to consider evaluation after the list. Preserve the medical qualification in plain language by explaining that different causes may call for medical follow-up. This section supports recognition and leads to the evaluation walkthrough. The rebuild awaits user approval and lock.

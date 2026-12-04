@@ -29,12 +29,12 @@ The Approved Step 5 decisions below record the revised target order and implemen
 - **Emotional and trust role.** Replace uncertainty with a specific next step. Use the Flower Mound Google listing as the first trust signal.
 - **Visual and transitions.** Continue the service and location expectation from the ad or search. Use the user-selected group image to introduce the practice visually, with the complete frame visible. On mobile, the message, CTA, and proof precede the image. The next section helps the visitor recognize their own reason to book.
 
-### 2. Signs it may be time for an evaluation
+### 2. Missing Words—or More of the Conversation?
 
 - **Purpose and visitor question.** Help visitors decide whether the service is relevant. “Do the changes I’m noticing warrant a hearing check?”
-- **Message and content.** Use a few familiar experiences such as missing words in noisy rooms, asking for repeats, or turning up the TV. Include a brief acknowledgment of family members noticing changes. These are reasons to consider an evaluation.
+- **Message and content.** Use four recognizable situations covering effortful conversations, rising TV or radio volume, avoiding social plans, and ringing or buzzing. Preserve asking for repeats, difficulty in noise or on calls, and perceived mumbling within the conversation row. Keep a brief caregiver acknowledgment beside the introduction and a family-history note after the list. Explain that an evaluation can guide next steps, including medical follow-up when appropriate.
 - **Emotional and trust role.** Normalize the experience with respectful, specific language grounded in the clinic’s hearing test guidance. Avoid diagnosing from a symptom list.
-- **Visual and transitions.** Follow the hero with a short, text-led section and no standalone CTA. The examples lead directly into what a visit can clarify.
+- **Visual and transitions.** Follow the navy Hero with a warm ivory, text-led section. Use the selected conversational serif heading and lightly divided editorial rows. Keep the introduction and caregiver note before the rows on mobile, followed by family history and the medical qualification. The examples lead into what a visit can clarify. The header and mobile sticky action provide access to conversion.
 
 ### 3. What happens at the evaluation
 
@@ -109,9 +109,11 @@ The user approved the overall audit direction and the proposed order on December
 | Hero image | Replace the provisional evaluation photograph with the user-supplied hosted group image. Preserve the full frame on desktop and mobile. | Explicit image replacement requested December 4, 2026. Hero approved and locked December 5, 2026. | index.html, IMAGE_PROMPTS.md, DESIGN_SYSTEM.md, PAGE_STRATEGY.md |
 | Hero visual refinement | Implement the user-requested editorial treatment using a deep navy background, cream serif headline, sand emphasis, open review proof, and the supplied full-frame group image. Retain the chosen welcoming headline and service/location line. | Redesign requested with a visual reference on December 5, 2026. The user approved the editorial direction, then requested a different headline font. The user approved Cormorant Garamond 600 and requested white supporting text. The user approved the complete Hero and requested the next section on December 5, 2026. Hero is locked. | index.html, PAGE_STRATEGY.md, CONTENT_DIRECTION.md, DESIGN_SYSTEM.md, IMAGE_PROMPTS.md |
 
-Locked final sequence — 1. Hero (approved December 5, 2026). Remaining existing sections are Signs, Evaluation, Founder, Reviews, Hearing aid care, FAQ, Location, Closing booking, Request form, and Footer. Header and mobile contact controls remain subject to their responsive review. Approved additions and removals — none.
+| Signs | Rebuild with headline option 4, “Missing Words—or More of the Conversation?”, and the editorial-list layout. Consolidate eight items into four situations, retain family history as a supporting note, and preserve caregiver guidance and medical qualification. | User explicitly approved headline 4 and the recommended direction on December 5, 2026. Rebuild is in review and awaits section approval. | index.html, PAGE_STRATEGY.md, CONTENT_DIRECTION.md, DESIGN_SYSTEM.md |
+
+Locked final sequence — 1. Hero (approved December 5, 2026). Signs is rebuilt and in review. Remaining existing sections are Evaluation, Founder, Reviews, Hearing aid care, FAQ, Location, Closing booking, Request form, and Footer. Header and mobile contact controls remain subject to their responsive review. Approved additions and removals — none.
 
 
-### Next section checkpoint
+### Current section checkpoint
 
-The selected next section is the existing “Signs it may be time for a hearing evaluation” section, directly after the locked Hero, as agreed in the target sequence. It connects the promise of easier conversations to experiences the visitor may recognize, preparing for the evaluation walkthrough. The intended transition moves from the image-led navy Hero to a quieter recognition section with clearer content hierarchy. Desktop and mobile screenshots of the current Signs section are required before its individual assessment or redesign. No Signs changes are approved yet.
+The user supplied desktop and mobile Signs screenshots, reviewed the proposed content and design, and selected headline 4 with the editorial-list direction. The section is rebuilt directly after the locked Hero. Desktop and mobile review of the new result is pending user approval. The Evaluation section follows in the target sequence and requires its screenshot and approval checkpoints before individual redesign.

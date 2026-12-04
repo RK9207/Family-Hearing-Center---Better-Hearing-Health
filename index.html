@@ -273,19 +273,57 @@ section[id]{scroll-margin-top:calc(var(--header-h) + 16px)}
 .stars svg{width:16px;height:16px}
 
 /* ---------- Signs ---------- */
-.signs-grid{display:grid;gap:32px}
-@media (min-width:960px){.signs-grid{grid-template-columns:5fr 7fr;gap:64px;align-items:start}}
-.family-note{margin-top:24px;padding-left:18px;border-left:3px solid var(--blue);color:var(--text)}
-.sign-list{list-style:none;margin:0;padding:0;display:grid;gap:12px}
-@media (min-width:640px){.sign-list{grid-template-columns:1fr 1fr}}
-.sign-list li{
-  display:flex;gap:12px;align-items:flex-start;padding:16px 18px;
-  background:var(--white);border:1px solid var(--border);border-radius:12px;
-  font-weight:500;line-height:1.45;font-size:16px;
+#signs {background:var(--tint)}
+.signs-grid {display:grid;gap:32px}
+#signs h2 {
+  max-width:15ch;
+  font-family:"Cormorant Garamond", Georgia, serif;
+  font-size:clamp(2.25rem,1.6rem + 2.1vw,3.5rem);
+  line-height:1.08;
+  font-weight:600;
+  letter-spacing:-.02em;
+  text-wrap:balance;
 }
-.sign-list .icon{color:var(--action);margin-top:1px}
-.signs-caveat{margin-top:20px;font-size:15px;color:var(--muted)}
-@media (max-width:639px){.sign-list{gap:8px}.sign-list li{padding:12px 14px}}
+#signs .section-intro {margin-top:22px;max-width:34em;font-size:17px;line-height:1.7}
+#signs .family-note {
+  margin-top:28px;
+  padding-left:18px;
+  border-left:2px solid var(--action);
+  color:var(--text);
+  font-size:15px;
+  line-height:1.65;
+  max-width:34em;
+}
+.signs-history {margin-top:24px;max-width:34em;font-size:14px;line-height:1.65;color:var(--muted)}
+.signs-history strong {color:var(--brown);font-weight:600}
+#signs .sign-list {list-style:none;margin:0;padding:0;display:grid}
+#signs .sign-list li {padding:22px 0;border-top:1px solid var(--border)}
+#signs .sign-list li:first-child {padding-top:0;border-top:0}
+#signs .sign-list li:last-child {padding-bottom:0}
+#signs .sign-list h3 {font-size:22px;line-height:1.3;margin-bottom:8px}
+#signs .sign-list p {font-size:16px;line-height:1.65;max-width:40em}
+#signs .signs-caveat {
+  grid-column:1/-1;
+  margin:0;
+  padding-top:22px;
+  border-top:1px solid var(--border);
+  font-size:14px;
+  line-height:1.65;
+  color:var(--muted);
+  max-width:72em;
+}
+@media (min-width:960px) {
+  .signs-grid {grid-template-columns:5fr 7fr;column-gap:72px;row-gap:36px;align-items:start}
+}
+@media (max-width:639px) {
+  #signs h2 {font-size:clamp(2.125rem,8.5vw,2.75rem);max-width:18ch}
+  #signs .section-intro {margin-top:18px;font-size:16px}
+  #signs .family-note {margin-top:22px}
+  .signs-history {margin-top:18px}
+  #signs .sign-list li {padding:20px 0}
+  #signs .sign-list h3 {font-size:20px}
+  #signs .sign-list p {font-size:15px}
+}
 
 /* ---------- Evaluation steps ---------- */
 .steps{list-style:none;margin:44px 0 0;padding:0;display:grid;gap:28px}
@@ -588,26 +626,37 @@ section[id]{scroll-margin-top:calc(var(--header-h) + 16px)}
 </section>
 
 <!-- ================= 2. SIGNS ================= -->
-<section class="section" id="signs" aria-labelledby="signs-title" style="border-top:1px solid var(--border)">
+<section class="section" id="signs" aria-labelledby="signs-title">
   <div class="container signs-grid">
-    <div>
-      <h2 id="signs-title">Signs it may be time for a hearing evaluation</h2>
-      <p class="section-intro">Hearing usually changes gradually, so early signs are easy to miss or explain away. If any of these sound familiar, an evaluation can show what’s going on.</p>
-      <p class="family-note">Sometimes the people around you notice first. If a spouse, friend, or adult child has mentioned the TV volume or missed conversations, it’s worth taking seriously. The same applies if you’re noticing these changes in a parent.</p>
+    <div class="signs-copy">
+      <h2 id="signs-title">Missing Words—or More of the Conversation?</h2>
+      <p class="section-intro">It may start with missed words, a louder TV, or asking someone to repeat themselves. A hearing evaluation can help you understand what’s changed and explore your next steps.</p>
+      <p class="family-note">Noticing these changes in a parent or loved one? An evaluation can help you understand their hearing needs.</p>
     </div>
-    <div>
+
+    <div class="signs-experiences">
       <ul class="sign-list">
-        <li><svg class="icon" aria-hidden="true"><use href="#i-ear"/></svg>You often ask people to repeat themselves</li>
-        <li><svg class="icon" aria-hidden="true"><use href="#i-ear"/></svg>Conversations are hard to follow in restaurants and other noisy places</li>
-        <li><svg class="icon" aria-hidden="true"><use href="#i-ear"/></svg>Others say the TV or radio is louder than they’d like</li>
-        <li><svg class="icon" aria-hidden="true"><use href="#i-ear"/></svg>Phone calls are harder to hear clearly</li>
-        <li><svg class="icon" aria-hidden="true"><use href="#i-ear"/></svg>You notice ringing or buzzing in your ears</li>
-        <li><svg class="icon" aria-hidden="true"><use href="#i-ear"/></svg>It seems like people mumble more than they used to</li>
-        <li><svg class="icon" aria-hidden="true"><use href="#i-ear"/></svg>You skip social plans because listening takes so much effort</li>
-        <li><svg class="icon" aria-hidden="true"><use href="#i-ear"/></svg>Hearing loss runs in your family</li>
+        <li>
+          <h3>Conversations take more effort</h3>
+          <p>You ask people to repeat themselves, struggle in noisy places or on phone calls, or feel that others are mumbling.</p>
+        </li>
+        <li>
+          <h3>The volume keeps creeping up</h3>
+          <p>Others notice that the TV or radio is louder than they’d prefer.</p>
+        </li>
+        <li>
+          <h3>You’re pulling back from social plans</h3>
+          <p>Following conversations takes enough effort that you sometimes avoid getting together.</p>
+        </li>
+        <li>
+          <h3>You notice ringing or buzzing</h3>
+          <p>Ringing or buzzing in your ears is another hearing concern worth mentioning at an evaluation.</p>
+        </li>
       </ul>
-      <p class="signs-caveat">These experiences are reasons to consider an evaluation, not a diagnosis. Some hearing concerns need medical attention rather than hearing aids, and an evaluation helps determine which.</p>
+      <p class="signs-history"><strong>Hearing loss in the family?</strong> Family history is another reason to consider a hearing evaluation.</p>
     </div>
+
+    <p class="signs-caveat">These experiences can have different causes. An evaluation can help guide next steps, including medical follow-up when appropriate.</p>
   </div>
 </section>
 
