@@ -59,11 +59,11 @@ The selected H1 is “Let’s Make Hearing Easier, Together in Flower Mound.” 
 
 ## Step 5 Signs implementation
 
-The current section headline is “Everyday Signs of Hearing Difficulty”, following the user’s request to make its problem-recognition role explicit. Lead with missed words, a louder TV, and asking for repeats, then connect an evaluation to understanding the change and exploring next steps. The approved scenario-card direction groups the original examples into four situations beneath a centered headline and introduction.
+The current section headline is “Everyday Signs of Hearing Difficulty”, following the user’s request to make its problem-recognition role explicit. Lead with missed words, a louder TV, and asking for repeats, then connect an evaluation to understanding the change and exploring next steps. The editorial-list direction groups the original examples into four numbered situations. The user requested restoring this format after reviewing the card alternative.
 
 - Effortful conversations includes repetition, noisy environments, phone calls, and the impression that others mumble.
 - Rising TV or radio volume remains a distinct, familiar experience.
 - Avoiding social plans captures the everyday effect of listening effort.
 - Ringing or buzzing remains a concern to mention at an evaluation.
 
-Place the brief caregiver acknowledgment and family-history guidance beneath the four cards. Keep the introduction focused on recognizing listening difficulties and understanding the value of an evaluation. Preserve the medical qualification in plain language by explaining that different causes may call for medical follow-up. This section supports recognition and leads to the evaluation walkthrough. The rebuild awaits user approval and lock.
+A brief caregiver acknowledgment stays near the introduction. Family history is a supporting reason to consider evaluation after the list. Preserve the medical qualification in plain language by explaining that different causes may call for medical follow-up. This section supports recognition and leads to the evaluation walkthrough. The rebuild awaits user approval and lock.

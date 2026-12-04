@@ -274,11 +274,9 @@ section[id]{scroll-margin-top:calc(var(--header-h) + 16px)}
 
 /* ---------- Signs ---------- */
 #signs {background:var(--tint)}
-.signs-header {max-width:760px;margin:0 auto;text-align:center}
+.signs-grid {display:grid;gap:32px}
 #signs h2 {
-  max-width:24ch;
-  margin:0 auto;
-  color:#142F40;
+  max-width:15ch;
   font-family:"Cormorant Garamond", Georgia, serif;
   font-size:clamp(2.25rem,1.6rem + 2.1vw,3.5rem);
   line-height:1.08;
@@ -286,67 +284,46 @@ section[id]{scroll-margin-top:calc(var(--header-h) + 16px)}
   letter-spacing:-.02em;
   text-wrap:balance;
 }
-#signs .section-intro {margin:20px auto 0;max-width:40em;font-size:17px;line-height:1.7}
-#signs .sign-list {
-  list-style:none;
-  margin:36px auto 0;
-  padding:0;
-  max-width:1040px;
-  display:grid;
-  gap:20px;
+#signs .section-intro {margin-top:22px;max-width:34em;font-size:17px;line-height:1.7}
+#signs .family-note {
+  margin-top:28px;
+  padding-left:18px;
+  border-left:2px solid var(--action);
+  color:var(--text);
+  font-size:15px;
+  line-height:1.65;
+  max-width:34em;
 }
-#signs .sign-list li {
-  display:grid;
-  grid-template-columns:48px minmax(0,1fr);
-  align-content:start;
-  gap:16px;
-  padding:28px;
-  background:var(--white);
-  border:1px solid var(--border);
-  border-radius:16px;
-}
-.sign-icon {
-  display:flex;
-  align-items:center;
-  justify-content:center;
-  width:48px;
-  height:48px;
-  border-radius:50%;
-  background:var(--pale);
-  color:var(--action);
-}
-.sign-icon .icon {width:24px;height:24px}
-#signs .sign-list h3 {color:#142F40;font-size:22px;line-height:1.3;margin-bottom:10px}
-#signs .sign-list p {font-size:16px;line-height:1.65}
-.signs-support {
-  max-width:820px;
-  margin:28px auto 0;
-  text-align:center;
-}
-#signs .family-note {margin:0;font-size:15px;line-height:1.65;color:var(--text)}
-.signs-history {margin:12px 0 0;font-size:14px;line-height:1.65;color:var(--muted)}
-.signs-history strong {color:#142F40;font-weight:600}
+.signs-history {margin-top:24px;max-width:34em;font-size:14px;line-height:1.65;color:var(--muted)}
+.signs-history strong {color:var(--brown);font-weight:600}
+#signs .sign-list {list-style:decimal;margin:0;padding:0 0 0 2.25rem;display:grid}
+#signs .sign-list li::marker {color:var(--action);font-family:var(--font-head);font-size:22px;font-weight:600}
+#signs .sign-list li {padding:22px 0 22px 10px;border-top:1px solid var(--border)}
+#signs .sign-list li:first-child {padding-top:0;border-top:0}
+#signs .sign-list li:last-child {padding-bottom:0}
+#signs .sign-list h3 {font-size:22px;line-height:1.3;margin-bottom:8px}
+#signs .sign-list p {font-size:16px;line-height:1.65;max-width:40em}
 #signs .signs-caveat {
-  margin:22px 0 0;
-  padding-top:20px;
+  grid-column:1/-1;
+  margin:0;
+  padding-top:22px;
   border-top:1px solid var(--border);
   font-size:14px;
   line-height:1.65;
   color:var(--muted);
+  max-width:72em;
 }
-@media (min-width:640px) {
-  #signs .sign-list {grid-template-columns:repeat(2,minmax(0,1fr))}
+@media (min-width:960px) {
+  .signs-grid {grid-template-columns:5fr 7fr;column-gap:72px;row-gap:36px;align-items:start}
 }
 @media (max-width:639px) {
-  #signs h2 {font-size:clamp(2.125rem,8.5vw,2.75rem)}
+  #signs h2 {font-size:clamp(2.125rem,8.5vw,2.75rem);max-width:18ch}
   #signs .section-intro {margin-top:18px;font-size:16px}
-  #signs .sign-list {margin-top:28px;gap:14px}
-  #signs .sign-list li {padding:22px 20px;grid-template-columns:40px minmax(0,1fr);gap:14px}
-  .sign-icon {width:40px;height:40px}
-  .sign-icon .icon {width:22px;height:22px}
-  #signs .sign-list h3 {font-size:20px;margin-bottom:8px}
+  #signs .family-note {margin-top:22px}
+  .signs-history {margin-top:18px}
+  #signs .sign-list li {padding:20px 0 20px 8px}
+  #signs .sign-list h3 {font-size:20px}
   #signs .sign-list p {font-size:15px}
-  .signs-support {margin-top:24px;text-align:left}
 }
 
 /* ---------- Evaluation steps ---------- */
@@ -651,62 +628,36 @@ section[id]{scroll-margin-top:calc(var(--header-h) + 16px)}
 
 <!-- ================= 2. SIGNS ================= -->
 <section class="section" id="signs" aria-labelledby="signs-title">
-  <div class="container signs-layout">
-    <div class="signs-header">
+  <div class="container signs-grid">
+    <div class="signs-copy">
       <h2 id="signs-title">Everyday Signs of Hearing Difficulty</h2>
       <p class="section-intro">It may start with missed words, a louder TV, or asking someone to repeat themselves. A hearing evaluation can help you understand what’s changed and explore your next steps.</p>
+      <p class="family-note">Noticing these changes in a parent or loved one? An evaluation can help you understand their hearing needs.</p>
     </div>
 
-    <ul class="sign-list">
-      <li>
-        <span class="sign-icon" aria-hidden="true">
-          <svg class="icon"><use href="#i-chat"/></svg>
-        </span>
-        <div>
+    <div class="signs-experiences">
+      <ol class="sign-list">
+        <li>
           <h3>Conversations take more effort</h3>
           <p>You ask people to repeat themselves, struggle in noisy places or on phone calls, or feel that others are mumbling.</p>
-        </div>
-      </li>
-      <li>
-        <span class="sign-icon" aria-hidden="true">
-          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-            <rect x="3" y="4" width="18" height="13" rx="2"/>
-            <path d="M8 21h8m-4-4v4m-5-9 2-2 2 2 3-4"/>
-          </svg>
-        </span>
-        <div>
+        </li>
+        <li>
           <h3>The volume keeps creeping up</h3>
           <p>Others notice that the TV or radio is louder than they’d prefer.</p>
-        </div>
-      </li>
-      <li>
-        <span class="sign-icon" aria-hidden="true">
-          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-            <circle cx="9" cy="8" r="3"/>
-            <path d="M3 20v-2a6 6 0 0 1 12 0v2m2-15a3 3 0 0 1 0 6m2 9v-2a6 6 0 0 0-2-4.5"/>
-          </svg>
-        </span>
-        <div>
+        </li>
+        <li>
           <h3>You’re pulling back from social plans</h3>
           <p>Following conversations takes enough effort that you sometimes avoid getting together.</p>
-        </div>
-      </li>
-      <li>
-        <span class="sign-icon" aria-hidden="true">
-          <svg class="icon"><use href="#i-ear"/></svg>
-        </span>
-        <div>
+        </li>
+        <li>
           <h3>You notice ringing or buzzing</h3>
           <p>Ringing or buzzing in your ears is another hearing concern worth mentioning at an evaluation.</p>
-        </div>
-      </li>
-    </ul>
-
-    <div class="signs-support">
-      <p class="family-note">Noticing these changes in a parent or loved one? An evaluation can help you understand their hearing needs.</p>
+        </li>
+      </ol>
       <p class="signs-history"><strong>Hearing loss in the family?</strong> Family history is another reason to consider a hearing evaluation.</p>
-      <p class="signs-caveat">These experiences can have different causes. An evaluation can help guide next steps, including medical follow-up when appropriate.</p>
     </div>
+
+    <p class="signs-caveat">These experiences can have different causes. An evaluation can help guide next steps, including medical follow-up when appropriate.</p>
   </div>
 </section>
 
