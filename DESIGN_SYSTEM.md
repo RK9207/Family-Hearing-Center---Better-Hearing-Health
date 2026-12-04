@@ -102,7 +102,7 @@ The user approved the editorial-list direction on December 5, 2026 and subsequen
 
 ## Step 5 Evaluation walkthrough
 
-The user approved this treatment on December 5, 2026. The rebuilt section awaits final visual approval.
+The user approved this treatment on December 5, 2026. The completed Evaluation section was approved and locked December 5, 2026.
 
 - Keep a light surface after the warm ivory Signs section. Center a Cormorant Garamond 600 heading and Montserrat introduction within 760 px, with typical visit timing in a compact line below.
 - Use three open columns at 960 px and above and a single-column ordered sequence below. Give each step a quiet top divider and attach its number to the heading in a 36 px pale-blue circle.
