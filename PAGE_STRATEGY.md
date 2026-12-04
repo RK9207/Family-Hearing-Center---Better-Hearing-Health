@@ -25,7 +25,7 @@ The Approved Step 5 decisions below record the revised target order and implemen
 ### 1. Hero
 
 - **Purpose and visitor question.** Confirm the search match and let ready visitors act. “Is this a hearing evaluation in Flower Mound, and can I book it here?”
-- **Message and content.** Use “Let’s Make Hearing Easier, Together in Flower Mound” as the H1, with “Hearing evaluations · Flower Mound, TX” as a small introductory line. Explain same-visit results and options for visitors who have noticed changes or already wear hearing aids. Add a compact painless-testing and typical 30–60 minute reassurance line, show the Google rating and count, and offer **Book Appointment**. The practice identity remains in the header logo.
+- **Message and content.** Use “Let’s Make Hearing Easier, Together in Flower Mound” as the H1, with “Hearing evaluations · Flower Mound, TX” as a small introductory line. Connect the welcoming headline and group image with listening to the visitor, same-visit results, personalized guidance, and the conversations they value. Add a compact painless-testing and typical 30–60 minute reassurance line, show the Google rating and count, and offer **Book Appointment**. The practice identity remains in the header logo.
 - **Emotional and trust role.** Replace uncertainty with a specific next step. Use the Flower Mound Google listing as the first trust signal.
 - **Visual and transitions.** Continue the service and location expectation from the ad or search. Use the user-selected group image to introduce the practice visually, with the complete frame visible. On mobile, the message, CTA, and proof precede the image. The next section helps the visitor recognize their own reason to book.
 
