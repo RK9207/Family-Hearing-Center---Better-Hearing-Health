@@ -51,7 +51,7 @@ The medium blue is from the brief. The darker action blue is the approved access
 
 ## Imagery
 
-- For the **hero**, prefer a genuine evaluation image if the clinic supplies one. A licensed editorial photograph can illustrate an evaluation while avoiding any suggestion that models are clinic staff or patients. A roughly 4:3 crop on desktop and a shorter landscape crop on mobile should preserve the visual point of the interaction, such as the audiologist explaining the test. Use natural expressions, warm light, and a realistic clinical setting.
+- For the **hero**, use the group image explicitly selected by the user on December 4, 2026. Show the entire 1402 × 1122 frame on desktop and mobile so all four people and the practice sign remain visible. Use the hosted URL recorded in IMAGE_PROMPTS.md.
 - Give **hearing aid care** a single image if it illustrates fit, use, or adjustment. Keep the image secondary to the explanation and make sure any pictured equipment accurately represents what the copy discusses.
 - Show the practice’s genuine **founder headshot** in a 4:5 or square crop. Keep the eyes and face clear at smaller sizes. Confirm publishing rights for the chosen assets.
 - For the **location section**, use confirmed Flower Mound clinic or Google Business Profile photography if supplied and authorized, particularly if it helps identify the entrance. The map is sufficient while those images are pending.
@@ -61,7 +61,7 @@ The medium blue is from the brief. The darker action blue is the approved access
 
 | Scroll moment | Image role and rhythm | What the visitor should take away |
 |---|---|---|
-| Hero | The first and largest image establishes the evaluation context. Keep the copy and booking action in a clean column. | I can book a hearing evaluation in Flower Mound and discuss the results during my visit. |
+| Hero | The first and largest image introduces the practice visually. Keep the copy and booking action in a clean column. | I can book a hearing evaluation in Flower Mound and discuss the results during my visit. |
 | Recognition and visit walkthrough | Set both sections mostly in type. Move from familiar listening experiences into a clear, compact process. Let the post-process CTA stand out. | This fits what I’m noticing, and I understand what the appointment involves. |
 | Hearing aid support | Use a short editorial block and a callout for existing devices. Add a photo only if it explains the support. | I can ask about options or get help with aids I already own. |
 | Founder and reviews | Move from a genuine portrait to a tinted, text-led review section. Let testimonials carry their own emphasis without additional stock photos. | I know who leads the practice and can read how patients describe their care. |
@@ -72,4 +72,4 @@ On mobile, preserve the same order while shortening crops and using stacked layo
 
 ## Approved Step 5 Hero pattern
 
-Use a top-aligned split at 900 px and above, with roughly equal columns and a 48 px gap. Below that width, stack message, appointment details, booking, proof, and image. Keep the additional Hero phone action on desktop and hide it below 640 px. Keep the supplied mobile sticky contact route accessible. Use a 4:3 image at desktop and a centered 3:2 crop in the stacked layout. The provisional image depicts a hearing test, with the subject and testing context retained in both crops. Verify reusable stock rights before publication.
+Use a top-aligned split at 900 px and above, with roughly equal columns and a 48 px gap. Below that width, stack message, appointment details, booking, proof, and image. Keep the additional Hero phone action on desktop and hide it below 640 px. Keep the supplied mobile sticky contact route accessible. Use the user-selected group image at its natural 1402:1122 aspect ratio at every width, preserving the full scene. This image choice supersedes the earlier Hero evaluation photograph and its crop guidance.

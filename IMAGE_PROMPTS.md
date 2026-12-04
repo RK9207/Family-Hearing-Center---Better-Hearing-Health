@@ -5,7 +5,7 @@
 **Step:** 4B, image prompts for the placeholders in `index.html` (Step 4A draft)
 **Prepared:** November 27, 2026
 
-This file covers the four image slots in the draft. The Hero now has a provisional photograph, and the other three slots remain placeholders. The Signs, Evaluation, Reviews, FAQ, booking panel and request form sections have no placeholders by design, so they have no prompts here.
+This file covers the four image slots in the draft. The Hero now has a user-selected group image, and the other three slots remain placeholders. The Signs, Evaluation, Reviews, FAQ, booking panel and request form sections have no placeholders by design, so they have no prompts here.
 
 > **Keep this file in sync.** If Step 5 changes a section's layout, crop or visual purpose, update that section's entry here, including the composition notes, prompts and recommendation. Don't leave it stale.
 
@@ -15,7 +15,7 @@ This file covers the four image slots in the draft. The Hero now has a provision
 
 | Placeholder | Section | Source type | Recommended option | AI use |
 |---|---|---|---|---|
-| IMG-HERO-01 | Hero | Provisional evaluation photograph from clinic website; reuse rights pending | Current testing image, or genuine clinic results discussion when available | Use genuine or licensed editorial photography |
+| IMG-HERO-01 | Hero | User-supplied hosted group image | Full-frame image at its natural aspect ratio | User selected this asset |
 | IMG-HEARINGAID-01 | Hearing aid care | AI-generated lifestyle/editorial image appropriate | Option 1: Fitting close-up | ✅ Allowed, the device must be accurate |
 | IMG-PROVIDER-01 | Owner-led practice | Real provider/team image preferred | Option 1: Refresh the existing headshot | ❌ No AI person. AI only as a neutral background plate |
 | IMG-CLINIC-01 | Location (optional) | Real clinic/GBP image preferred | Option 1: Entrance approach | ❌ No AI. Remove the placeholder if no real photo exists |
@@ -48,21 +48,19 @@ These rules come from DESIGN_SYSTEM.md and CONTENT_DIRECTION.md.
 
 ## IMG-HERO-01 - Hero
 
-### Step 5 approved direction and current asset
+### Current user-selected image
 
-The Hero uses a top-aligned split with a service/location headline and compact booking/proof group. The image makes the hearing evaluation tangible and supplies a human moment after the message and CTA on mobile.
+The user explicitly requested this image for the Hero on December 4, 2026.
 
-The current review asset is the evaluation photograph already used on the clinic’s hearing-test page. It shows a person wearing audiometric headphones with a clinician visible through the booth window. It illustrates testing. It carries no claim that the depicted people or room belong to Family Hearing Practice.
+- Source — https://files.leadconnectorhq.com/file/6b12dac39ae4244c85380cdc/team-photo.jpg
+- Intrinsic dimensions — 1402 × 1122 px.
+- Desktop and mobile — show the complete frame at its natural aspect ratio. Keep all four people and the practice sign visible.
+- Placement — top-aligned right column on desktop, after copy, booking, and Google proof in the stacked layout.
+- Alt text — “Group portrait outside Family Hearing Practice.”
+- Visual role — introduce the practice visually alongside the evaluation message. The copy explains the appointment.
+- State — image replacement authorized. Hero awaits final visual approval and lock.
 
-- Source page — https://familyhearingpractice.com/hearing-tests/
-- Source image — https://familyhearingpractice.com/wp-content/uploads/2026/06/AdobeStock_527674545-1024x932.jpeg
-- Local asset — assets/hearing-evaluation.jpeg
-- Rights status — reuse permission for this landing page needs confirmation. The asset is provisional for design review.
-- Desktop — 4:3, subject and testing context visible, top-aligned with the copy.
-- Stacked layout — 3:2, centered crop retaining the headphones and the clinician through the window.
-- Alt text — “A person wearing headphones during a hearing test.”
-
-Prefer a genuine clinic results-discussion image if supplied. Otherwise source a licensed editorial evaluation or results-discussion photograph with comparable composition. Check permission before publication. The approved design system guides source selection. This Hero entry replaces the earlier AI scene prompts for IMG-HERO-01.
+This replaces the provisional hearing-test photograph and earlier Hero scene prompts. Use the supplied URL directly so the image resolves when the HTML is pasted into the page builder.
 
 ---
 

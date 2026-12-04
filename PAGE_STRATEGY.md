@@ -27,7 +27,7 @@ The Approved Step 5 decisions below record the revised target order and implemen
 - **Purpose and visitor question.** Confirm the search match and let ready visitors act. “Is this a hearing evaluation in Flower Mound, and can I book it here?”
 - **Message and content.** Use “Hearing Evaluations in Flower Mound” as the H1. Explain same-visit results and options for visitors who have noticed changes or already wear hearing aids. Add a compact painless-testing and typical 30–60 minute reassurance line, show the Google rating and count, and offer **Book Appointment**. The practice identity remains in the header logo.
 - **Emotional and trust role.** Replace uncertainty with a specific next step. Use the Flower Mound Google listing as the first trust signal.
-- **Visual and transitions.** Continue the service and location expectation from the ad or search. Use one evaluation image to make the service tangible. On mobile, the message, CTA, and proof precede the image. The next section helps the visitor recognize their own reason to book.
+- **Visual and transitions.** Continue the service and location expectation from the ad or search. Use the user-selected group image to introduce the practice visually, with the complete frame visible. On mobile, the message, CTA, and proof precede the image. The next section helps the visitor recognize their own reason to book.
 
 ### 2. Signs it may be time for an evaluation
 
@@ -106,5 +106,7 @@ The user approved the overall audit direction and the proposed order on December
 |---|---|---|---|
 | Whole page | Move founder and reviews ahead of hearing aid care so personal trust follows the visit explanation. | Direction approved December 4, 2026. DOM placement pending section review. | PAGE_STRATEGY.md |
 | Hero | Rebuild with the service/location H1, shorter explanation, compact timing reassurance, grouped booking/proof, and a top-aligned split image. Hide the additional Hero phone button under 640 px, retaining the sticky phone route. | Implementation approved with “Okay, proceed.” Rebuilt Hero awaits visual approval and lock. | index.html, CONTENT_DIRECTION.md, DESIGN_SYSTEM.md, IMAGE_PROMPTS.md |
+
+| Hero image | Replace the provisional evaluation photograph with the user-supplied hosted group image. Preserve the full frame on desktop and mobile. | Explicit image replacement requested December 4, 2026. Hero awaits visual approval and lock. | index.html, IMAGE_PROMPTS.md, DESIGN_SYSTEM.md, PAGE_STRATEGY.md |
 
 Locked sections — none. Hero is in review. Remaining existing sections are Signs, Evaluation, Founder, Reviews, Hearing aid care, FAQ, Location, Closing booking, Request form, and Footer. Header and mobile contact controls remain subject to their responsive review. Approved additions and removals — none.
