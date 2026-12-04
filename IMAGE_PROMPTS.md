@@ -5,7 +5,7 @@
 **Step:** 4B, image prompts for the placeholders in `index.html` (Step 4A draft)
 **Prepared:** November 27, 2026
 
-This file covers the four image slots in the draft. The Hero now has a user-selected group image, and the other three slots remain placeholders. The Signs, Evaluation, Reviews, FAQ, booking panel and request form sections have no placeholders by design, so they have no prompts here.
+This file covers the four image slots in the draft. The Hero has a user-selected group image and the Founder profile uses the user-approved clinic-site headshot. Hearing aid care and the optional clinic exterior remain placeholders. The Signs, Evaluation, Reviews, FAQ, booking panel and request form sections have no placeholders by design, so they have no prompts here.
 
 > **Keep this file in sync.** If Step 5 changes a section's layout, crop or visual purpose, update that section's entry here, including the composition notes, prompts and recommendation. Don't leave it stale.
 
@@ -17,7 +17,7 @@ This file covers the four image slots in the draft. The Hero now has a user-sele
 |---|---|---|---|---|
 | IMG-HERO-01 | Hero | User-supplied hosted group image | Full-frame image at its natural aspect ratio | User selected this asset |
 | IMG-HEARINGAID-01 | Hearing aid care | AI-generated lifestyle/editorial image appropriate | Option 1: Fitting close-up | ✅ Allowed, the device must be accurate |
-| IMG-PROVIDER-01 | Owner-led practice | Real provider/team image preferred | Option 1: Refresh the existing headshot | ❌ No AI person. AI only as a neutral background plate |
+| IMG-PROVIDER-01 | Founder profile | User-approved clinic-site headshot | Use original portrait at natural aspect ratio | Use the supplied real portrait |
 | IMG-CLINIC-01 | Location (optional) | Real clinic/GBP image preferred | Option 1: Entrance approach | ❌ No AI. Remove the placeholder if no real photo exists |
 
 ---
@@ -96,39 +96,23 @@ Either real or AI works here. If the clinic can supply a genuine fitting photo, 
 
 ---
 
-## IMG-PROVIDER-01 - Owner-led practice
+## IMG-PROVIDER-01 - Founder profile
 
-### Placeholder purpose
-The image has to give the practice a human face and back up the founder profile of Dr. Allison Liberio: owner, five years in a DFW ENT practice, and audiology teaching at UNT. Visitors should see the real person who leads the practice. This is trust proof, so authenticity matters more than polish.
+### Approved asset and visual role
 
-### Recommended source type
-**Real provider/team image preferred.**
+The user approved the existing clinic-site headshot for “Meet Dr. Allison Liberio” on December 5, 2026. It identifies the founder visually and supports the profile’s practice-level credibility immediately after Evaluation.
 
-**REAL CLINIC / GBP IMAGE PREFERRED.** A named provider must never be represented by an AI-generated person. That would be misleading, and it undermines the trust this section exists to build. A genuine headshot is already on the client site (`New-headshot.jpg`, per RESEARCH.md §9). Confirm publishing rights before use. The research also flagged the site's group photo as likely AI-generated, so do not use it.
+- Source page — https://familyhearingpractice.com/about-us/
+- Source image — https://familyhearingpractice.com/wp-content/uploads/2026/06/New-headshot.jpg
+- Intrinsic dimensions — 933 × 1200 px.
+- Desktop — full portrait, maximum 300 px wide, to the left of the profile.
+- Stacked layout — full portrait, maximum 240 px wide, after the name and role and before the biography.
+- Image treatment — natural aspect ratio, 18 px corners, full face and headroom preserved.
+- Alt text — “Dr. Allison Liberio.”
+- Loading — lazy-load this below-fold image with explicit dimensions.
+- State — image use approved, profile awaits final visual approval and lock.
 
-### Recommended composition
-- **Orientation:** 4:5 portrait on desktop (about 1200 × 1500 px minimum). Mobile uses a centered 1:1 square crop.
-- **Subject placement:** Head and shoulders, with the eyes on the upper-third line and the face horizontally centered so the square crop keeps the full face and shoulders.
-- **Negative space:** A modest, even margin above the head. Nothing needs to overlay the image.
-- **Crop considerations:** Don't crop the top of the head on mobile. Keep the eyes sharp and the face clearly lit at about 300 px display size.
-- **Desktop/mobile:** On desktop the image is about 380–440 px wide beside the bio. On mobile it's a square of up to 360 px above the bio.
-
-> The three options below are **real-photo directions** (Options 1–2) and an **AI background plate only** (Option 3). None of them generates a person.
-
-### Option 1 - Refresh the existing headshot (editing brief)
-Use the client's existing real headshot of Dr. Allison Liberio (`New-headshot.jpg`). Re-crop it to 4:5 portrait with her face centered horizontally and her eyes on the upper-third line. Leave about 10–12% headroom above her hair and include her shoulders to mid-chest. Check that a centered 1:1 square crop keeps her full head and shoulders. Make light, natural corrections only: balance exposure, set a warm white balance (no cooler than 5000K) and add slight clarity to the eyes. Use no skin smoothing or reshaping, and don't alter her features, hair or clothing. If the original background is distracting or cool-toned, adjust it slightly toward a warm neutral cream or soft grey, or use Option 3's background plate. Export at a minimum of 1200 × 1500 px in sRGB, saved as WebP or JPG at about 80% quality.
-
-### Option 2 - Environmental portrait shoot (photographer brief)
-A real photo session with Dr. Allison Liberio at the Flower Mound office. Vertical 4:5 portrait in a consultation room with soft natural window light from one side, plus a gentle fill. Waist-up or chest-up, seated or standing at a slight angle to the camera with her shoulders turned about 20 degrees. She makes warm, direct eye contact with a natural, relaxed, closed or slight smile, like a professional welcoming a patient. Use a softly blurred background of the real room (warm wood, plants, a hint of equipment), but nothing branded or cluttered. Wardrobe is solid business-casual in a mid-tone, ideally a muted blue or warm neutral that harmonizes with brand blue #197FC4 and brown #4E3110, with no busy patterns and no white coat unless that is her normal practice attire. 85 mm lens at f/2.2–2.8 with her eyes in sharp focus. Keep the face horizontally centered so a square mobile crop works. Also capture a horizontal variant and a few candid shots of her explaining results to a consenting patient, for possible use in IMG-HERO-01 or IMG-HEARINGAID-01. Get written consent for any patient who appears.
-
-### Option 3 - AI background plate for the real headshot
-**Use only as a backdrop behind a cut-out of the real headshot. Never generate a person.** Prompt: Soft, out-of-focus background plate for a professional portrait, 4:5 portrait, 2400 × 3000 px. A warm, calm private audiology office, heavily blurred as if shot at f/1.8: cream wall, a hint of warm walnut shelving on one side, a soft green plant shape on the other, and gentle natural window light falling from the left. The colors are warm neutrals with a subtle muted-blue tone in one blurred object. The center of the frame is empty and evenly lit for a person to be composited in later. No people, no faces, no text, no logos, no equipment details and no recognizable objects. Smooth bokeh, no hard edges, photographic realism. Before compositing, match the plate's light direction and color temperature to the real headshot. Disclose internally that the background is synthetic.
-
-### Recommended option
-**Option 1 - Refresh the existing headshot.** It's the fastest path to a genuine, rights-checkable image and keeps the section truthful. Commission **Option 2** if the existing headshot is low-resolution, dated or tightly cropped. That shoot can also supply real images for the hero and hearing aid placeholders. Use **Option 3** only to rescue a usable real headshot that has a poor background.
-
-### Real-image note
-**REAL CLINIC / GBP IMAGE PREFERRED.** This section is about proving who leads the practice. Only a real photo of Dr. Liberio can do that, and an AI likeness would be deceptive.
+Use the hosted source directly for page-builder compatibility. This entry replaces the earlier placeholder and headshot-editing options. Preserve the original portrait.
 
 ---
 

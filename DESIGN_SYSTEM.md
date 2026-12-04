@@ -53,7 +53,7 @@ The medium blue is from the brief. The darker action blue is the approved access
 
 - For the **hero**, use the group image explicitly selected by the user on December 4, 2026. Show the entire 1402 × 1122 frame on desktop and mobile so all four people and the practice sign remain visible. Use the hosted URL recorded in IMAGE_PROMPTS.md.
 - Give **hearing aid care** a single image if it illustrates fit, use, or adjustment. Keep the image secondary to the explanation and make sure any pictured equipment accurately represents what the copy discusses.
-- Show the practice’s genuine **founder headshot** in a 4:5 or square crop. Keep the eyes and face clear at smaller sizes. Confirm publishing rights for the chosen assets.
+- Show the user-approved clinic-site **founder headshot** at its natural 933:1200 aspect ratio, preserving the full portrait. Use a maximum width of 300 px on desktop and 240 px on stacked layouts.
 - For the **location section**, use confirmed Flower Mound clinic or Google Business Profile photography if supplied and authorized, particularly if it helps identify the entrance. The map is sufficient while those images are pending.
 - Reserve **illustrative AI imagery** for a generic lifestyle concept, such as conversation at home, if the concept adds something the available photography cannot. Review for visual and clinical plausibility. Use real assets for anyone presented as a provider or patient and for any depiction of the actual clinic. The research flagged the existing group image as likely AI-generated, so use the known authentic headshot for practice proof.
 
@@ -111,3 +111,14 @@ The user approved this treatment on December 5, 2026. The user reopened the sect
 - Retain the native test-details disclosure under the second step, including a visible keyboard focus state and a 44 px summary target. Its expansion should flow with the document.
 - Finish with a compact navy booking panel with cream heading, white copy and phone link, and a blue pill-shaped booking button with a light-blue border. Use 18 px by 22 px desktop padding and 20 px mobile padding. Let the button span the panel width on mobile.
 - This pattern applies to Evaluation. Preserve the locked Hero and Signs treatments and all existing booking integration hooks.
+
+
+## Step 5 Founder profile
+
+The user approved this compact portrait-led direction on December 5, 2026. The implementation awaits section review and lock.
+
+- Use warm ivory after the light Evaluation section and navy booking panel. At 900 px and above, put a portrait up to 300 px wide on the left and the heading, introduction, and credentials on the right, separated by 64 px.
+- Set “Meet Dr. Allison Liberio” in navy Cormorant Garamond 600 at approximately 32–48 px. Place the founder/owner/audiologist role beneath it in action blue.
+- Below 900 px, show heading and role first, then a centered portrait up to 240 px wide, followed by profile copy and credentials. Preserve the portrait’s natural aspect ratio.
+- Use a single care-focused paragraph and a lightly divided three-point credential list with small check icons. Keep body copy 16 px on desktop and 15 px on mobile, and qualification text at 14 px and 13 px respectively.
+- Use 48 px section padding, reduced to 40 px on mobile. Keep team credentials in one supporting paragraph framed across the practice’s locations.

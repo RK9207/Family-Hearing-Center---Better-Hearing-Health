@@ -447,17 +447,50 @@ section[id]{scroll-margin-top:calc(var(--header-h) + 16px)}
 .callout .callout-link{display:inline-flex;align-items:center;gap:8px;margin-top:12px;font-weight:600;min-height:44px}
 
 /* ---------- Owner ---------- */
-.owner-grid{display:grid;gap:36px;align-items:center}
-@media (min-width:900px){.owner-grid{grid-template-columns:4fr 7fr;gap:64px}}
-.ph-provider{aspect-ratio:4/5;width:100%;max-width:440px}
-@media (max-width:899px){.ph-provider{aspect-ratio:1/1;max-width:360px}}
-.owner-role{margin-top:8px;font-weight:600;color:var(--action-dark)}
-.owner-copy{margin-top:20px;max-width:38em}
-.creds{list-style:none;margin:28px 0 0;padding:0;display:grid;gap:12px}
-@media (min-width:640px){.creds{grid-template-columns:repeat(3,1fr)}}
-.creds li{padding:18px;border-radius:12px;border:1px solid var(--border);background:var(--bg);font-size:15px;line-height:1.5}
-.creds strong{display:block;font-family:var(--font-head);font-size:1.1rem;color:var(--brown);margin-bottom:4px;line-height:1.3}
-.practice-facts{margin-top:24px;font-size:15.5px;color:var(--muted);max-width:40em}
+#about {background:var(--tint);padding:48px 0}
+.owner-grid {display:grid;gap:24px}
+.owner-heading {grid-area:heading}
+#about h2 {
+  color:#142F40;
+  font-family:"Cormorant Garamond", Georgia, serif;
+  font-size:clamp(2rem,1.5rem + 1.8vw,3rem);
+  font-weight:600;
+  line-height:1.1;
+  text-wrap:balance;
+}
+.owner-role {margin-top:10px;font-size:14px;font-weight:600;color:var(--action-dark)}
+.owner-portrait {grid-area:portrait;margin:0;width:100%;max-width:300px;justify-self:center}
+.owner-portrait img {width:100%;height:auto;aspect-ratio:933/1200;border-radius:18px;display:block}
+.owner-details {grid-area:details}
+.owner-copy {max-width:43em;font-size:16px;line-height:1.7}
+#about .creds {list-style:none;margin:22px 0 0;padding:18px 0 0;border-top:1px solid var(--border);display:grid;gap:12px}
+#about .creds li {display:flex;align-items:flex-start;gap:10px;font-size:15px;line-height:1.6}
+#about .creds .icon {color:var(--action);margin-top:2px;width:18px;height:18px}
+.practice-facts {margin-top:22px;max-width:48em;font-size:14px;line-height:1.65;color:var(--muted)}
+@media (min-width:900px) {
+  .owner-grid {
+    grid-template-columns:minmax(220px,300px) minmax(0,1fr);
+    grid-template-areas:"portrait heading" "portrait details";
+    column-gap:64px;
+    row-gap:18px;
+    align-items:start;
+  }
+  .owner-portrait {align-self:center}
+}
+@media (max-width:899px) {
+  .owner-grid {grid-template-areas:"heading" "portrait" "details";max-width:740px}
+  .owner-heading {text-align:center}
+  .owner-portrait {max-width:240px}
+}
+@media (max-width:639px) {
+  #about {padding:40px 0}
+  .owner-grid {gap:22px}
+  #about h2 {font-size:clamp(2rem,8vw,2.5rem)}
+  .owner-copy {font-size:15px}
+  #about .creds {margin-top:18px;padding-top:16px}
+  #about .creds li {font-size:14px}
+  .practice-facts {margin-top:18px;font-size:13px}
+}
 
 /* ---------- Reviews ---------- */
 .reviews{background:var(--tint)}
@@ -765,7 +798,33 @@ section[id]{scroll-margin-top:calc(var(--header-h) + 16px)}
   </div>
 </section>
 
-<!-- ================= 4. HEARING AID CARE ================= -->
+<!-- ================= 4. OWNER-LED PRACTICE ================= -->
+<section class="section" id="about" aria-labelledby="about-title">
+  <div class="container owner-grid">
+    <div class="owner-heading">
+      <h2 id="about-title">Meet Dr. Allison Liberio</h2>
+      <p class="owner-role">Founder, Owner, and Audiologist</p>
+    </div>
+
+    <figure class="owner-portrait" data-image-id="IMG-PROVIDER-01">
+      <img src="https://familyhearingpractice.com/wp-content/uploads/2026/06/New-headshot.jpg"
+           width="933" height="1200" alt="Dr. Allison Liberio" loading="lazy" decoding="async">
+    </figure>
+
+    <div class="owner-details">
+      <p class="owner-copy">Dr. Liberio’s approach centers on understanding each patient’s needs, preserving their hearing, and building lasting relationships. She works with patients and their primary care doctors to support personalized care.</p>
+      <ul class="creds">
+        <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><span>Bachelor’s and doctoral degrees from the University of North Texas.</span></li>
+        <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><span>Five years at a DFW ENT practice before founding Family Hearing Practice.</span></li>
+        <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><span>Audiology teaching, guest lectures, and student mentoring at UNT.</span></li>
+      </ul>
+      <!-- Practice-wide credentials. Confirm Flower Mound provider assignments before making location-specific availability claims. -->
+      <p class="practice-facts">Across its locations, Family Hearing Practice has five audiologists, four with a Doctor of Audiology degree, and provides care for patients of all ages.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 5. HEARING AID CARE ================= -->
 <section class="section" id="hearing-aids" aria-labelledby="ha-title">
   <div class="container ha-grid">
     <div class="ha-media">
@@ -822,33 +881,6 @@ section[id]{scroll-margin-top:calc(var(--header-h) + 16px)}
           <a class="callout-link" href="https://myhearingportal.com/?clinic=P2FwaUtleT1Fa3NNbHhqaDZubkEmY2xpbmljTmFtZT1UWF9maHA==" target="_blank" rel="noopener" data-book aria-haspopup="dialog">Book a hearing aid check</a>
         </div>
       </div>
-    </div>
-  </div>
-</section>
-
-<!-- ================= 5. OWNER-LED PRACTICE ================= -->
-<section class="section section-white" id="about" aria-labelledby="about-title">
-  <div class="container owner-grid">
-    <!-- Real asset available on client site: New-headshot.jpg (Dr. Liberio). Confirm usage rights before swapping in. -->
-    <figure class="ph ph-provider" data-placeholder="IMG-PROVIDER-01" role="img" aria-label="Image placeholder: Dr. Allison Liberio headshot">
-      <svg class="ph-icon" aria-hidden="true"><use href="#i-photo"/></svg>
-      <figcaption class="ph-label"><strong>IMG-PROVIDER-01</strong>Genuine headshot of Dr. Allison Liberio (client site: New-headshot.jpg). 4:5 desktop, 1:1 mobile.</figcaption>
-    </figure>
-
-    <div>
-      <h2 id="about-title">An owner-led practice, founded by Dr. Allison Liberio</h2>
-      <p class="owner-role">Founder, Owner, and Audiologist</p>
-      <div class="owner-copy">
-        <p>Dr. Allison Liberio founded Family Hearing Practice after five years at an ENT practice in the Dallas–Fort Worth area. She earned her bachelor’s and doctoral degrees at the University of North Texas, where she has since taught audiology, given guest lectures, and mentored students.</p>
-        <p>Her focus is preserving the hearing patients still have and building long-term relationships with them, working alongside each patient and their primary care doctor. The practice’s goal is better hearing and a better quality of life through care built around each person.</p>
-      </div>
-      <ul class="creds">
-        <li><strong>5 years in ENT</strong>at a Dallas–Fort Worth ENT practice before founding her own</li>
-        <li><strong>UNT-trained</strong>bachelor’s and doctoral degrees from the University of North Texas</li>
-        <li><strong>Audiology educator</strong>has taught audiology and mentored students at UNT</li>
-      </ul>
-      <!-- CONFIRM: Flower Mound provider roster before naming individual audiologists for this office -->
-      <p class="practice-facts">The practice’s team includes five audiologists, four of whom hold a Doctor of Audiology degree, and cares for patients of every age, from young children to older adults.</p>
     </div>
   </div>
 </section>

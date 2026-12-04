@@ -78,3 +78,10 @@ The user approved “Your Hearing Evaluation, Step by Step” and the open three
 3. **We explain your results** emphasizes same-visit discussion and appropriate next steps, which may include hearing aids or medical follow-up.
 
 Conclude with “Ready to understand your hearing?” and Book Appointment, plus the supplied tracking number for scheduling assistance. The user reopened Evaluation on December 5, 2026 to request a more compact treatment. The compact version and visual polish were subsequently approved and locked December 5, 2026.
+
+
+## Step 5 Founder implementation
+
+The user approved “Meet Dr. Allison Liberio,” the compact portrait-led layout, and her existing clinic-site headshot. Place this section after Evaluation. Identify her as founder, owner, and audiologist, then explain her emphasis on understanding patient needs, preserving hearing, lasting relationships, and coordination with primary care doctors.
+
+Present credentials once in three compact points covering her UNT bachelor’s and doctoral degrees, five years at a DFW ENT practice before founding the practice, and audiology teaching, guest lectures, and student mentoring at UNT. Frame the five-audiologist team, four doctoral degrees, and all-ages care as practice-wide information across locations. This profile builds trust in the practice. Location-specific provider assignments still require confirmation. The rebuilt profile awaits visual approval and lock.

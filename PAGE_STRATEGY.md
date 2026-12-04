@@ -18,9 +18,9 @@ The primary audience includes adults noticing a change in their hearing, adults 
 
 Use a medium-length page with short sections. Prompt action when the visitor first recognizes the service, after they understand the visit, and after logistics and objections have been addressed. The Google rating establishes early trust. The founder’s credentials and specific patient experiences supply deeper proof farther down. Keep **Book Appointment** prominent in the sticky header. Desktop navigation should anchor to the evaluation, reviews, FAQ, and location. Mobile needs the logo and booking button in the header plus a secondary sticky phone action.
 
-## Section sequence — Step 3 baseline
+## Section sequence — current implementation
 
-The Approved Step 5 decisions below record the revised target order and implementation status.
+The Approved Step 5 decisions below record the target order and implementation status. The current DOM order is Hero → Signs → Evaluation → Founder → Hearing aid care → Reviews → FAQ → Location → Closing booking → Request form → Footer. Reviews is scheduled before hearing aid care in the target sequence, pending its review and approved move.
 
 ### 1. Hero
 
@@ -43,19 +43,19 @@ The Approved Step 5 decisions below record the revised target order and implemen
 - **Emotional and trust role.** Give visitors a predictable experience and a reason to act even if they are unsure whether they need hearing aids.
 - **Visual and transitions.** Use a centered serif headline and reassuring introduction, then an open three-column sequence on desktop with numbers attached to step headings. Stack the steps on mobile. Put typical timing near the introduction and preserve test details in a disclosure under step 2. Move from recognizing a concern to understanding the visit, offer booking, and prepare for the founder and patient-proof sections in the target sequence.
 
-### 4. Hearing aid care
-
-- **Purpose and visitor question.** Show the scope of support and keep existing wearers in the journey. “Can you help me decide what I need or adjust what I already have?”
-- **Message and content.** Lead with personalized selection, fitting, and follow-up, then make help with existing devices easy to find. Connect adjustments to goals such as comfort and following conversation. Keep the benefits conditional on the person and their needs.
-- **Emotional and trust role.** Make hearing aid care feel like ongoing support and a discussion about options. Ground reassurance in the practice’s published services.
-- **Visual and transitions.** Use a compact editorial block with a distinct line for existing wearers. A device or fitting photo is optional if it clarifies the service. The sticky header carries the booking action. The next section introduces the practice behind the care.
-
-### 5. Owner-led practice
+### 4. Meet Dr. Allison Liberio
 
 - **Purpose and visitor question.** Establish who is responsible for the care. “Who leads this practice, and what experience do they bring?”
 - **Message and content.** Introduce founder and audiologist Dr. Allison Liberio. Her five years at a DFW ENT practice and audiology teaching at the University of North Texas are the two most useful details. Describe her as the founder. Confirm the Flower Mound roster before stating who sees patients there.
 - **Emotional and trust role.** Give the practice a human face and substantiate its expertise.
-- **Visual and transitions.** Use a genuine founder portrait and a short profile. The service section explains the care, the profile establishes credibility, and reviews show how patients experienced it. Use the persistent booking action.
+- **Visual and transitions.** Place the founder profile immediately after Evaluation. Use the genuine clinic-site headshot, a short care-focused paragraph, and one compact credential list. On mobile, show her name and role, then a smaller portrait and the supporting content. Frame team figures across the practice’s locations. Patient reviews follow in the target sequence, with their move pending section review. Use the persistent booking action.
+
+### 5. Hearing aid care
+
+- **Purpose and visitor question.** Show the scope of support and keep existing wearers in the journey. “Can you help me decide what I need or adjust what I already have?”
+- **Message and content.** Lead with personalized selection, fitting, and follow-up, then make help with existing devices easy to find. Connect adjustments to goals such as comfort and following conversation. Keep the benefits conditional on the person and their needs.
+- **Emotional and trust role.** Make hearing aid care feel like ongoing support and a discussion about options. Ground reassurance in the practice’s published services.
+- **Visual and transitions.** Use a compact editorial block with a distinct line for existing wearers. A device or fitting photo is optional if it clarifies the service. The sticky header carries the booking action. Connect this support to the patient experiences in the reviews section.
 
 ### 6. Google reviews
 
@@ -114,9 +114,11 @@ The user approved the overall audit direction and the proposed order on December
 | Evaluation compact revision | Reopen the approved Evaluation section at the user’s request. Tighten section spacing, headline wrapping, step copy, and the booking panel while retaining all clinical details in the disclosure, same-visit results, and conversion hooks. | User explicitly requested a compact section on December 5, 2026. The user approved the compact, polished Evaluation section on December 5, 2026. Evaluation is locked. | index.html, PAGE_STRATEGY.md, CONTENT_DIRECTION.md, DESIGN_SYSTEM.md |
 | Evaluation visual polish | Refine the compact walkthrough with navy step markers, blue italic headline emphasis, a timing pill, and a navy booking panel. Preserve its compact spacing, copy, three-step sequence, and expandable test details. | User requested stronger visual styling on December 5, 2026. The user approved the polished section on December 5, 2026. Evaluation is locked. | index.html, PAGE_STRATEGY.md, DESIGN_SYSTEM.md |
 
-Locked final sequence — 1. Hero, 2. Signs, 3. Evaluation (approved December 5, 2026). Evaluation includes the approved compact spacing and visual polish. Remaining existing sections are Founder, Reviews, Hearing aid care, FAQ, Location, Closing booking, Request form, and Footer. Header and mobile contact controls remain subject to their responsive review. Approved additions and removals — none.
+| Founder | Move the existing owner-led profile immediately after Evaluation. Use “Meet Dr. Allison Liberio,” the clinic-site headshot, a compact care-focused introduction, one credential list, and practice-wide team context. | User approved the recommended headline, portrait-led layout, and headshot on December 5, 2026. Rebuilt profile awaits section approval and lock. | index.html, PAGE_STRATEGY.md, CONTENT_DIRECTION.md, DESIGN_SYSTEM.md, IMAGE_PROMPTS.md |
+
+Locked final sequence — 1. Hero, 2. Signs, 3. Evaluation (approved December 5, 2026). Evaluation includes the approved compact spacing and visual polish. Founder is rebuilt and in review. Remaining existing sections are Reviews, Hearing aid care, FAQ, Location, Closing booking, Request form, and Footer. Header and mobile contact controls remain subject to their responsive review. Approved additions and removals — none.
 
 
 ### Current section checkpoint
 
-The user approved and locked the compact, polished Evaluation section on December 5, 2026. The selected next section is the existing owner-led practice profile, “An owner-led practice, founded by Dr. Allison Liberio,” currently below hearing aid care. In the approved target sequence, Founder belongs immediately after Evaluation. The visit walkthrough answers what will happen. The founder profile can now establish who leads the practice and substantiate the care before patient reviews. The intended transition moves from structured steps and the navy booking panel to a portrait-led introduction. Request current desktop and mobile screenshots of the founder section before individual assessment, redesign, or repositioning. Founder remains pending review and approval.
+The user supplied desktop and mobile Founder screenshots and approved the compact profile, “Meet Dr. Allison Liberio,” and the clinic-site headshot. The rebuilt Founder section sits immediately after locked Evaluation. Its new desktop and mobile renders await user approval and lock. The next section will be selected after approval. Reviews is the approved target successor and requires its screenshot and approval checkpoints before individual redesign or repositioning.
