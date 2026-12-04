@@ -79,7 +79,7 @@ Use a vertically centered split at 900 px and above, with roughly equal columns 
 
 The user requested a stronger editorial Hero using a supplied reference on December 5, 2026. The following implementation choices apply to the Hero and await visual approval.
 
-- Use a deep navy surface, `#142F40`, cream headline text, `#FFF9EF`, muted light body text, `#D5E2EA`, and sand emphasis, `#E9CFA5`.
+- Use a deep navy surface, `#142F40`, cream headline text, `#FFF9EF`, white supporting text, `#FFFFFF`, and sand emphasis, `#E9CFA5`.
 - Set the welcoming Hero H1 in Cormorant Garamond 600, with “Together” in italic sand. Use roughly 44–72 px on larger screens and 42–60 px on narrow screens, with a tight 1.04 line height and balanced wrapping. Outfit and Montserrat continue to govern the rest of the page.
 - Keep service and Flower Mound explicit in a small introductory line above the H1. Use the existing source-backed supporting copy and compact timing line.
 - Use the brand action blue for a pill-shaped booking button, with a light blue border. Treat the desktop phone action as a cream underlined link.
