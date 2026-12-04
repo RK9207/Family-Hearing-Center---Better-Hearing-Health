@@ -55,7 +55,7 @@ The user explicitly requested this image for the Hero on December 4, 2026.
 - Source — https://files.leadconnectorhq.com/file/6b12dac39ae4244c85380cdc/team-photo.jpg
 - Intrinsic dimensions — 1402 × 1122 px.
 - Desktop and mobile — show the complete frame at its natural aspect ratio. Keep all four people and the practice sign visible.
-- Placement — top-aligned right column on desktop, after copy, booking, and Google proof in the stacked layout.
+- Placement — vertically centered right column within the navy editorial Hero on desktop, after copy, booking, and Google proof in the stacked layout. Use a 24 px corner radius on larger screens and 16 px on mobile.
 - Alt text — “Group portrait outside Family Hearing Practice.”
 - Visual role — introduce the practice visually alongside the evaluation message. The copy explains the appointment.
 - State — image replacement authorized. Hero awaits final visual approval and lock.

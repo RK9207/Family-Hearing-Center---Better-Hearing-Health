@@ -9,6 +9,8 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Outfit:wght@500;600;700&display=swap" rel="stylesheet">
 
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+
 <!--
   FAMILY HEARING PRACTICE · BETTER HEARING HEALTH · FLOWER MOUND, TX
   Step 4A first draft.
@@ -134,28 +136,121 @@ section[id]{scroll-margin-top:calc(var(--header-h) + 16px)}
 .ph-label strong{display:block;font-family:var(--font-head);font-size:14px;color:var(--brown)}
 
 /* ---------- Hero ---------- */
-.hero{padding:32px 0 48px}
-.hero-grid{display:grid;gap:28px;align-items:start}
-.hero h1{max-width:16ch;font-size:clamp(2.1rem,1.5rem + 2.4vw,3.25rem);line-height:1.1}
-.hero-lede{margin-top:20px;max-width:34em;font-size:17px;line-height:1.65}
-.hero-details{display:flex;align-items:flex-start;gap:10px;margin-top:20px;font-size:15px;font-weight:500;line-height:1.5}
-.hero-details .icon{color:var(--action);margin-top:1px}
-.hero-actions{margin-top:24px}
-.hero .g-badge{margin-top:18px;max-width:100%}
-.hero-media{margin:0}
-.hero-photo{display:block;width:100%;height:auto;aspect-ratio:1402/1122;border-radius:16px}
-@media (min-width:900px){
-  .hero-grid{grid-template-columns:1.05fr 1fr;gap:48px}
-  .hero-media{margin-top:6px}
+.hero {
+  --hero-cream: #FFF9EF;
+  --hero-sand: #E9CFA5;
+  --hero-muted: #D5E2EA;
+  background: #142F40;
+  color: var(--hero-cream);
+  padding: 48px 0 56px;
 }
-@media (min-width:1024px){.hero{padding:48px 0 64px}}
-@media (max-width:639px){
-  .hero{padding-top:28px}
-  .hero-lede{margin-top:16px}
-  .hero-actions .btn{width:100%}
-  .hero-actions .hero-phone{display:none}
-  .hero .g-badge{gap:10px;padding:12px}
-  .hero .g-badge-meta{font-size:13px}
+.hero-grid {display:grid;gap:36px;align-items:center}
+.hero-eyebrow {
+  margin:0 0 22px;
+  color:var(--hero-sand);
+  font-size:13px;
+  font-weight:600;
+  letter-spacing:.06em;
+  line-height:1.5;
+}
+.hero h1 {
+  max-width:16ch;
+  color:var(--hero-cream);
+  font-family:"Instrument Serif", Georgia, serif;
+  font-size:clamp(2.75rem,2.1rem + 2.6vw,4.5rem);
+  font-weight:400;
+  letter-spacing:-.025em;
+  line-height:1.04;
+  text-wrap:balance;
+}
+.hero h1 em {color:var(--hero-sand);font-weight:400}
+.hero-lede {
+  margin-top:24px;
+  max-width:34em;
+  color:var(--hero-muted);
+  font-size:17px;
+  line-height:1.75;
+}
+.hero-details {
+  display:flex;align-items:flex-start;gap:10px;
+  margin-top:20px;
+  color:var(--hero-muted);
+  font-size:14px;
+  line-height:1.5;
+}
+.hero-details .icon {color:var(--hero-sand);margin-top:1px}
+.hero-actions {margin-top:28px;gap:20px}
+.hero .btn-primary {
+  border-radius:999px;
+  border-color:#91C8ED;
+  padding:15px 26px;
+  background:var(--action);
+  color:#FFF;
+}
+.hero .btn-primary:hover {background:var(--action-dark);border-color:#FFF}
+.hero-actions .hero-phone {
+  min-height:48px;
+  padding:10px 0;
+  border:0;
+  background:transparent;
+  color:var(--hero-cream);
+  font-size:15px;
+  text-decoration:underline;
+  text-underline-offset:5px;
+  border-radius:4px;
+}
+.hero-actions .hero-phone:hover {color:var(--hero-sand)}
+.hero :focus-visible {outline-color:var(--hero-sand)}
+.hero .g-badge {
+  margin-top:28px;
+  max-width:100%;
+  padding:0;
+  gap:12px;
+  background:transparent;
+  border:0;
+  border-radius:4px;
+  color:var(--hero-muted);
+  text-decoration:none;
+}
+.hero .g-badge:hover {color:var(--hero-cream)}
+.hero .g-badge-score {
+  color:var(--hero-cream);
+  font-family:var(--font-head);
+  font-size:36px;
+  font-weight:500;
+}
+.hero .g-badge-meta {font-size:12px;line-height:1.5}
+.hero .g-badge .stars {color:var(--hero-sand)}
+.hero-media {margin:0}
+.hero-photo {
+  display:block;
+  width:100%;
+  height:auto;
+  aspect-ratio:1402/1122;
+  border-radius:24px;
+  border:1px solid rgba(255,255,255,.16);
+}
+@media (min-width:900px) {
+  .hero-grid {grid-template-columns:1.08fr 1fr;gap:56px}
+}
+@media (min-width:1024px) {
+  .hero {padding:64px 0 72px}
+}
+@media (max-width:639px) {
+  .hero {padding:32px 0 40px}
+  .hero-grid {gap:32px}
+  .hero-eyebrow {margin-bottom:18px;font-size:12px;letter-spacing:.035em}
+  .hero h1 {font-size:clamp(2.625rem,10.8vw,3.75rem);max-width:17ch}
+  .hero-lede {margin-top:20px;font-size:16px;line-height:1.7}
+  .hero-details {font-size:13px;margin-top:18px}
+  .hero-actions {margin-top:24px}
+  .hero-actions .btn {width:100%}
+  .hero-actions .hero-phone {display:none}
+  .hero .g-badge {margin-top:24px;gap:10px}
+  .hero .g-badge-meta {font-size:12px}
+  .hero .g-badge-score {font-size:32px}
+  .hero .g-logo {width:26px;height:26px}
+  .hero-photo {border-radius:16px}
 }
 
 /* Google badge */
@@ -460,7 +555,8 @@ section[id]{scroll-margin-top:calc(var(--header-h) + 16px)}
 <section class="hero" aria-labelledby="hero-title">
   <div class="container hero-grid">
     <div class="hero-copy">
-      <h1 id="hero-title">Hearing Evaluations in Flower Mound</h1>
+      <p class="hero-eyebrow">Hearing evaluations · Flower Mound, TX</p>
+      <h1 id="hero-title">Let’s Make Hearing Easier, <em>Together</em> in Flower Mound</h1>
       <p class="hero-lede">Meet with an audiologist who reviews your results during the same visit and explains your next steps. Whether you’ve noticed a change or already wear hearing aids, we can help you understand your options.</p>
       <p class="hero-details"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><span>Painless testing · Typically 30–60 minutes</span></p>
       <div class="btn-row hero-actions">

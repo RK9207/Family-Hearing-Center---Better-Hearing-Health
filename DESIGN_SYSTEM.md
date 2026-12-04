@@ -72,4 +72,17 @@ On mobile, preserve the same order while shortening crops and using stacked layo
 
 ## Approved Step 5 Hero pattern
 
-Use a top-aligned split at 900 px and above, with roughly equal columns and a 48 px gap. Below that width, stack message, appointment details, booking, proof, and image. Keep the additional Hero phone action on desktop and hide it below 640 px. Keep the supplied mobile sticky contact route accessible. Use the user-selected group image at its natural 1402:1122 aspect ratio at every width, preserving the full scene. This image choice supersedes the earlier Hero evaluation photograph and its crop guidance.
+Use a vertically centered split at 900 px and above, with roughly equal columns and a 56 px gap. Below that width, stack message, appointment details, booking, proof, and image. Keep the additional Hero phone action on desktop and hide it below 640 px. Keep the supplied mobile sticky contact route accessible. Use the user-selected group image at its natural 1402:1122 aspect ratio at every width, preserving the full scene. This image choice supersedes the earlier Hero evaluation photograph and its crop guidance.
+
+
+## Step 5 editorial Hero refinement
+
+The user requested a stronger editorial Hero using a supplied reference on December 5, 2026. The following implementation choices apply to the Hero and await visual approval.
+
+- Use a deep navy surface, `#142F40`, cream headline text, `#FFF9EF`, muted light body text, `#D5E2EA`, and sand emphasis, `#E9CFA5`.
+- Set the welcoming Hero H1 in Instrument Serif 400, with “Together” in italic sand. Use roughly 44–72 px on larger screens and 42–60 px on narrow screens, with a tight 1.04 line height and balanced wrapping. Outfit and Montserrat continue to govern the rest of the page.
+- Keep service and Flower Mound explicit in a small introductory line above the H1. Use the existing source-backed supporting copy and compact timing line.
+- Use the brand action blue for a pill-shaped booking button, with a light blue border. Treat the desktop phone action as a cream underlined link.
+- Show Google proof directly on the navy background. Use cream rating text, sand stars, and light supporting text.
+- Preserve the supplied image's natural 1402:1122 ratio with a 24 px radius on larger screens and 16 px on mobile. Keep all four people and the sign visible.
+- Stack message, booking/proof, and image on narrow screens. The existing sticky phone action remains accessible. Use a sand focus indicator inside the Hero.
