@@ -77,4 +77,4 @@ The user approved “Your Hearing Evaluation, Step by Step” and the open three
 2. **We check your hearing** explains painless, non-invasive tone and speech tests and middle-ear checks. Preserve all four test descriptions in the expandable disclosure.
 3. **We explain your results** emphasizes same-visit discussion and appropriate next steps, which may include hearing aids or medical follow-up.
 
-Conclude with “Ready to understand your hearing?” and Book Appointment, plus the supplied tracking number for scheduling assistance. The user reopened Evaluation on December 5, 2026 to request a more compact treatment. The revision awaits review and lock.
+Conclude with “Ready to understand your hearing?” and Book Appointment, plus the supplied tracking number for scheduling assistance. The user reopened Evaluation on December 5, 2026 to request a more compact treatment. The compact version and visual polish were subsequently approved and locked December 5, 2026.

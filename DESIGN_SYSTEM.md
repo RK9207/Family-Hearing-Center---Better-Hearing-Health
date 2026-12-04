@@ -102,7 +102,7 @@ The user approved the editorial-list direction on December 5, 2026 and subsequen
 
 ## Step 5 Evaluation walkthrough
 
-The user approved this treatment on December 5, 2026. The user reopened the section on December 5, 2026 to request a compact treatment. The user requested further visual polish after the compact revision. The refined section awaits visual approval.
+The user approved this treatment on December 5, 2026. The user reopened the section on December 5, 2026 to request a compact treatment. The user requested further visual polish after the compact revision. The compact, polished Evaluation section was approved and locked December 5, 2026.
 
 - Use 48 px section padding on desktop and 40 px on smaller screens. Set the heading at approximately 32–44 px on desktop and 30–36 px on mobile, with enough width for a single line where space allows.
 - Keep a light surface after the warm ivory Signs section. Center a Cormorant Garamond 600 heading and Montserrat introduction within 960 px, with “Step by Step” in italic action blue and typical visit timing in a compact pale-blue pill below.
