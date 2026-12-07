@@ -184,3 +184,5 @@ The user explicitly approved removing Request an Appointment December 7, 2026. T
 ## Step 5 Footer refinement
 
 The user approved and locked the Footer December 7, 2026. Use deep navy #102735, cream/white copy, the existing white logo, three desktop columns at 768 px and above, and a compact mobile stack. Use 40 px top/24 px bottom padding on desktop and 30 px top/24 px bottom on mobile. Logo height is 68 px desktop and 60 px mobile. Office/site/policy links have at least 44 px hit targets and visible white focus outlines. Separate 12 px copyright text with a quiet top rule. Retain the existing body safe-area clearance for the mobile call bar. Preserve business details, destination URLs, and the supplied copyright token; verify its deployment substitution during final QA.
+
+Footer refinement requested December 7, 2026: add “Personalized hearing care and compassionate support for every age in Flower Mound.” beneath the white logo. Use a compact 13 px supporting line with comfortable spacing and muted light text.

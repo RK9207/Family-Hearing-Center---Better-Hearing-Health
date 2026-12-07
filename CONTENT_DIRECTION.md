@@ -132,3 +132,5 @@ The user explicitly approved removing Request an Appointment December 7, 2026. T
 ## Step 5 Footer refinement
 
 The user approved a compact deep-navy footer December 7, 2026. Preserve the white logo, Flower Mound address/hours, campaign tracking number, Visit Our Website and Privacy Policy destinations, and supplied copyright treatment. Add no headline, promise, or conversion button. The user approved and locked the refined footer December 7, 2026.
+
+Footer refinement requested December 7, 2026: add “Personalized hearing care and compassionate support for every age in Flower Mound.” beneath the white logo. Use a compact 13 px supporting line with comfortable spacing and muted light text.
