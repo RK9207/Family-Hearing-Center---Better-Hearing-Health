@@ -35,7 +35,7 @@
   --star:#E3A21A;
   --font-head:"Outfit", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
   --font-body:"Montserrat", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
-  --header-h:84px;
+  --header-h:134px;
   --r-btn:10px;
   color-scheme: light;
 }
@@ -92,29 +92,46 @@ section[id]{scroll-margin-top:calc(var(--header-h) + 16px)}
 .btn-row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
 
 /* ---------- Header ---------- */
-.site-header{
-  position:sticky;top:0;z-index:50;background:rgba(255,253,252,.97);
-  border-bottom:1px solid var(--border);
-  -webkit-backdrop-filter:saturate(1.2) blur(6px);backdrop-filter:saturate(1.2) blur(6px);
+.site-header {position:sticky;top:0;z-index:50;background:rgba(255,253,252,.98);border-bottom:1px solid #D5DFE4;-webkit-backdrop-filter:saturate(1.2) blur(6px);backdrop-filter:saturate(1.2) blur(6px)}
+.header-inner {display:flex;align-items:center;justify-content:space-between;gap:24px;height:80px}
+.logo {display:inline-flex;flex:none;border-radius:6px}
+.logo img {height:60px;width:auto}
+.header-ctas {display:flex;align-items:center;gap:12px;flex:none}
+.header-ctas .btn {min-height:46px;padding:10px 20px;font-size:15px;border-radius:999px}
+.header-ctas .header-phone {border:0;background:transparent;color:#142F40;padding-left:10px;padding-right:10px}
+.header-phone .icon {color:var(--action)}
+.main-nav {border-top:1px solid #E3E9ED}
+.main-nav ul {display:flex;align-items:center;justify-content:space-between;gap:4px;list-style:none;margin:0;padding:5px 0}
+.main-nav a {display:flex;align-items:center;justify-content:center;min-height:44px;padding:0 14px;border-radius:999px;color:#142F40;text-decoration:none;font-size:14px;font-weight:500;white-space:nowrap}
+.main-nav a:hover,.main-nav a[aria-current="location"] {color:var(--action-dark);background:#EAF4FB}
+.main-nav a[aria-current="location"] {box-shadow:inset 0 -2px var(--action)}
+.site-header :focus-visible {outline-color:var(--action-dark);outline-offset:3px}
+.nav-toggle {display:none;align-items:center;justify-content:center;gap:10px;min-height:44px;min-width:44px;padding:10px 14px;border:1px solid #CAD9E3;border-radius:999px;background:#F3F8FB;color:#142F40;font-family:var(--font-body);font-size:14px;font-weight:600;cursor:pointer}
+.nav-toggle-lines {position:relative;width:18px;height:14px;border-top:2px solid currentColor;border-bottom:2px solid currentColor}
+.nav-toggle-lines::before {content:"";position:absolute;left:0;right:0;top:4px;border-top:2px solid currentColor}
+.nav-toggle[aria-expanded="true"] .nav-toggle-lines {border-color:transparent}
+.nav-toggle[aria-expanded="true"] .nav-toggle-lines::before,.nav-toggle[aria-expanded="true"] .nav-toggle-lines::after {content:"";position:absolute;left:0;right:0;top:4px;border-top:2px solid currentColor;transform:rotate(45deg)}
+.nav-toggle[aria-expanded="true"] .nav-toggle-lines::after {transform:rotate(-45deg)}
+@media (max-width:1099px) {
+  :root {--header-h:76px}
+  .header-inner {height:76px;gap:16px}
+  .logo img {height:52px}
+  .nav-toggle {display:inline-flex}
+  .main-nav {display:none;position:absolute;top:100%;left:0;right:0;background:#FFFDFC;border-bottom:1px solid #D5DFE4;box-shadow:0 12px 20px #142F4012;max-height:calc(100dvh - var(--header-h) - 72px);overflow-y:auto;overscroll-behavior:contain}
+  .site-header[data-menu-open="true"] .main-nav {display:block}
+  .main-nav ul {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 12px;padding:12px 0 16px}
+  .main-nav a {justify-content:flex-start;border-radius:10px;min-height:46px;font-size:15px;padding:0 14px}
 }
-.header-inner{display:flex;align-items:center;justify-content:space-between;gap:24px;height:var(--header-h)}
-.logo{display:inline-flex;flex:none;border-radius:6px}
-.logo img{height:64px;width:auto}
-.main-nav{flex:1;display:flex;justify-content:center}
-.main-nav ul{list-style:none;display:flex;gap:2px;margin:0;padding:0}
-.main-nav a{
-  display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border-radius:8px;
-  color:var(--text);text-decoration:none;font-weight:500;font-size:15.5px;
-}
-.main-nav a:hover{color:var(--action-dark);background:var(--pale)}
-.header-ctas{display:flex;align-items:center;gap:10px;flex:none}
-.header-ctas .btn{min-height:46px;padding:10px 18px;font-size:15.5px}
-@media (max-width:1099px){.main-nav{display:none}}
-@media (max-width:639px){
-  :root{--header-h:68px}
-  .logo img{height:48px}
-  .header-phone{display:none}
-  .header-ctas .btn{min-height:44px;padding:10px 16px;font-size:15px}
+@media (max-width:639px) {
+  :root {--header-h:68px}
+  .header-inner {height:68px;gap:8px}
+  .logo img {height:40px}
+  .header-phone {display:none!important}
+  .header-ctas {gap:8px}
+  .header-ctas .btn {min-height:44px;padding:10px 12px;font-size:13px;white-space:nowrap}
+  .nav-toggle {padding:10px;min-width:44px}
+  .nav-toggle-label {display:none}
+  .main-nav a {font-size:14px;padding:0 10px}
 }
 
 /* ---------- Hero ---------- */
@@ -878,21 +895,26 @@ section[id]{scroll-margin-top:calc(var(--header-h) + 16px)}
     <a class="logo" href="https://familyhearingpractice.com/" aria-label="Family Hearing Practice home">
       <img src="https://files.leadconnectorhq.com/file/653975156a376482eea3c57b/logo-300x189.png" alt="Family Hearing Practice" width="300" height="189">
     </a>
-    <nav class="main-nav" aria-label="Page sections">
-      <ul>
-        <li><a href="#evaluation">Your Evaluation</a></li>
-        <li><a href="#reviews">Reviews</a></li>
-        <li><a href="#faq">FAQ</a></li>
-        <li><a href="#location">Location</a></li>
-      </ul>
-    </nav>
     <div class="header-ctas">
       <a class="btn btn-outline header-phone" href="tel:+18177617586" aria-label="Call Us at (817) 761-7586">
         <svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg>(817) 761-7586
       </a>
       <a class="btn btn-primary" href="https://myhearingportal.com/?clinic=P2FwaUtleT1Fa3NNbHhqaDZubkEmY2xpbmljTmFtZT1UWF9maHA==" target="_blank" rel="noopener" data-book aria-haspopup="dialog">Book Appointment</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="header-navigation" aria-label="Open navigation menu"><span class="nav-toggle-lines" aria-hidden="true"></span><span class="nav-toggle-label">Menu</span></button>
     </div>
   </div>
+  <nav class="main-nav" id="header-navigation" aria-label="Page sections">
+    <div class="container"><ul>
+      <li><a href="#signs">Signs</a></li>
+      <li><a href="#evaluation">Your Visit</a></li>
+      <li><a href="#practice-videos">Videos</a></li>
+      <li><a href="#about">Our Team</a></li>
+      <li><a href="#reviews">Reviews</a></li>
+      <li><a href="#hearing-aids">Hearing Aid Care</a></li>
+      <li><a href="#faq">FAQs</a></li>
+      <li><a href="#location">Location</a></li>
+    </ul></div>
+  </nav>
 </header>
 
 <main id="main">
@@ -1731,6 +1753,56 @@ document.addEventListener("DOMContentLoaded", function () {
       status.textContent = 'Selected: ' + video.title + '. Press play to watch.';
     });
   });
+})();
+</script>
+
+<script>
+(function () {
+  var header = document.querySelector('.site-header');
+  var toggle = header && header.querySelector('.nav-toggle');
+  var nav = document.getElementById('header-navigation');
+  if (!header || !toggle || !nav) return;
+  var desktop = window.matchMedia('(min-width:1100px)');
+  function closeMenu(restoreFocus) {
+    header.removeAttribute('data-menu-open');
+    toggle.setAttribute('aria-expanded', 'false');
+    toggle.setAttribute('aria-label', 'Open navigation menu');
+    if (restoreFocus) toggle.focus();
+  }
+  toggle.addEventListener('click', function () {
+    if (toggle.getAttribute('aria-expanded') === 'true') { closeMenu(false); return; }
+    header.setAttribute('data-menu-open', 'true');
+    toggle.setAttribute('aria-expanded', 'true');
+    toggle.setAttribute('aria-label', 'Close navigation menu');
+  });
+  nav.addEventListener('click', function (event) {
+    if (event.target.closest('a')) closeMenu(false);
+  });
+  document.addEventListener('keydown', function (event) {
+    if (event.key === 'Escape' && toggle.getAttribute('aria-expanded') === 'true') closeMenu(true);
+  });
+  document.addEventListener('click', function (event) {
+    if (!header.contains(event.target)) closeMenu(false);
+  });
+  function resize() { closeMenu(false); }
+  if (desktop.addEventListener) desktop.addEventListener('change', resize);
+  else desktop.addListener(resize);
+  var links = Array.from(nav.querySelectorAll('a[href^="#"]'));
+  var sections = links.map(function (link) { return document.getElementById(link.hash.slice(1)); });
+  var scheduled = false;
+  function updateCurrent() {
+    scheduled = false;
+    var current = -1;
+    var limit = header.getBoundingClientRect().height + 32;
+    sections.forEach(function (section, index) { if (section && section.getBoundingClientRect().top <= limit) current = index; });
+    links.forEach(function (link, index) {
+      if (index === current) link.setAttribute('aria-current', 'location');
+      else link.removeAttribute('aria-current');
+    });
+  }
+  window.addEventListener('scroll', function () { if (!scheduled) { scheduled = true; requestAnimationFrame(updateCurrent); } }, {passive:true});
+  window.addEventListener('resize', updateCurrent);
+  updateCurrent();
 })();
 </script>
 </body>
