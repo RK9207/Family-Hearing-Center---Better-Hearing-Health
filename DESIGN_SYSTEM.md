@@ -158,3 +158,5 @@ Direction approved December 7, 2026; implementation awaits visual approval.
 - Give existing wearers a navy panel with 20 px corners, cream serif heading, white copy, sand icon/eyebrow, and a full-width blue pill booking button. Place the panel after the care list on mobile.
 - Native expandable device details retain a 52 px summary target, keyboard behavior, visible focus, and a rotating chevron. Keep the non-cure and variable-benefit note visible below the layout.
 - Remove the large image placeholder. Authentic fitting photography may be reconsidered with the user if a suitable source becomes available.
+
+On December 7, 2026, the user requested that the right panel follow scrolling. Group the heading and stages in the left column so the navy panel has a natural scroll range. At desktop widths of 900 px and above and viewport heights above 700 px, use CSS sticky positioning 24 px below the header, bounded by the care layout. Retain normal flow on mobile and shorter desktop viewports so the whole panel stays accessible. No scripted parallax or transform animation is required.

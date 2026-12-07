@@ -450,7 +450,13 @@ section[id]{scroll-margin-top:calc(var(--header-h) + 16px)}
 .ha-existing > p:not(.ha-panel-eyebrow) {font-size:14px;line-height:1.7;margin:0 0 16px}
 .ha-existing .btn {width:100%;font-size:14px;min-height:48px;margin-top:6px;border-radius:999px;border:1px solid #86BDE0}
 #hearing-aids .ha-note {font-size:12px;line-height:1.65;color:var(--muted);margin:24px 0 0;max-width:90ch}
-@media (min-width:900px) {.ha-layout {grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:48px}}
+@media (min-width:900px) {
+  .ha-layout {grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:48px}
+  .ha-existing {position:sticky;top:calc(var(--header-h) + 24px)}
+}
+@media (min-width:900px) and (max-height:700px) {
+  .ha-existing {position:static}
+}
 @media (max-width:639px) {
   #hearing-aids {padding:40px 0}
   .ha-heading {margin-bottom:24px}
@@ -1073,13 +1079,13 @@ Roger the roofer”</p></blockquote>
 <!-- ================= 6. HEARING AID CARE ================= -->
 <section class="section" id="hearing-aids" aria-labelledby="ha-title">
   <div class="container">
+    <div class="ha-layout">
+      <div class="ha-care">
     <div class="ha-heading">
       <p class="ha-eyebrow">PERSONALIZED FITTING · ONGOING SUPPORT</p>
       <h2 id="ha-title">Hearing Aid Care,<br><em>Built Around You</em></h2>
       <p class="ha-intro">If your evaluation shows hearing aids may help, we’ll guide you through your options and stay involved after the fitting—with care shaped around your hearing and everyday life.</p>
     </div>
-    <div class="ha-layout">
-      <div class="ha-care">
         <ol class="ha-stages">
           <li><div><h3>Find the right fit</h3><p>Your hearing results, lifestyle, and the places you find difficult to hear guide the choice of device and features.</p></div></li>
           <li><div><h3>Make the sound yours</h3><p>Personalized fitting and programming tailor the settings to your hearing. Follow-up fine-tuning helps with comfort and sound as you adjust.</p></div></li>
