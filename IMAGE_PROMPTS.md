@@ -134,7 +134,7 @@ Use real headshots from these URLs, with explicit source dimensions, lazy loadin
 
 ---
 
-## IMG-CLINIC-01 - Location (optional)
+## IMG-CLINIC-01 - Location (optional, removed in Step 5)
 
 ### Placeholder purpose
 The image should help visitors recognize the Flower Mound office when they arrive, confirming they're booking the right place and reducing first-visit anxiety. PAGE_STRATEGY.md marks it as optional: the map and "Get Directions" are enough on their own. It only earns its place if it is genuinely the office at 4491 Long Prairie Rd #400.
@@ -187,3 +187,7 @@ The user’s subsequent reference calls for a large pale-blue featured quote car
 ## FAQ visual role
 
 The user approved a typography-led FAQ redesign December 7, 2026. Use hierarchy, quiet rules, and pale-blue open-answer surfaces after the Hearing Aid Care section. No photo or generated artwork is needed.
+
+## Step 5 Location visual update
+
+The user approved removing the oversized exterior-image placeholder December 7, 2026. The supplied OAP map replaces the Google Maps iframe and becomes the primary wayfinding visual, beside a compact information panel. No new clinic photo or AI image is needed. The authentic exterior-photo guidance above remains available for a future user-approved addition.

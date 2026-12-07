@@ -116,3 +116,7 @@ Consolidate the source-backed five-stage pathway into three visitor-facing stage
 ## Step 5 FAQ implementation
 
 The user approved “A Few Answers Before Your Visit” and the supporting line “What to expect, how we can help, and what to ask before scheduling” on December 7, 2026. The user approved and locked the complete FAQ section December 7, 2026. Prioritize whether hearing aids are automatic, cost/insurance, existing devices, visit duration, painless testing, and same-day results. Retain the other six questions in a native “More questions” disclosure, initially closed. Keep all twelve answers and their links intact. Open the first priority answer initially to make evaluation-led recommendations and possible medical follow-up visible. Pricing and plan acceptance remain unconfirmed; preserve the call route without introducing coverage claims.
+
+## Step 5 Location implementation
+
+On December 7, 2026, the user approved “Visit Us in Flower Mound” with “Family Hearing Practice · Long Prairie Road” and the compact information/map composition. The user explicitly supplied an OAP map to replace the Google Maps iframe. Preserve the address 4491 Long Prairie Rd #400, Flower Mound, TX 75028; Mon–Fri 9:00 AM–5:00 PM; first Saturday of the month; Sunday closed; and the user’s (817) 761-7586 tracking number. Do not infer Saturday opening times or parking/accessibility information. Put Get Directions under the address and retain the supplied map-card Directions route. The heading and location section await final visual approval.

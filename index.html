@@ -636,23 +636,42 @@ section[id]{scroll-margin-top:calc(var(--header-h) + 16px)}
 }
 
 /* ---------- Location ---------- */
-.loc-grid{display:grid;gap:32px;margin-top:36px}
-@media (min-width:960px){.loc-grid{grid-template-columns:5fr 7fr;gap:48px;align-items:start}}
-.info-card{padding:28px;border-radius:var(--r-card);background:var(--bg);border:1px solid var(--border)}
-.info-row{display:grid;grid-template-columns:auto 1fr;gap:14px;align-items:start}
-.info-row + .info-row{margin-top:22px;padding-top:22px;border-top:1px solid var(--border)}
-.info-row > .icon{color:var(--action);width:22px;height:22px;margin-top:3px}
-.info-row h3{font-size:1.1rem;margin-bottom:4px}
-.info-row address{font-style:normal}
-.hours{margin:0;display:grid;grid-template-columns:auto 1fr;gap:4px 16px;font-size:16px}
-.hours dt{font-weight:600}
-.hours dd{margin:0}
-.ph-clinic{aspect-ratio:3/2;margin-top:24px}
-.map-frame{position:relative;aspect-ratio:4/3;border-radius:var(--r-card);overflow:hidden;border:1px solid var(--border);background:var(--tint)}
-.map-frame iframe{position:absolute;inset:0;width:100%!important;height:100%!important;border:0}
-@media (max-width:639px){.map-frame{aspect-ratio:1/1}}
-.directions{margin-top:16px}
-@media (max-width:639px){.directions .btn{width:100%}}
+#location {background:var(--tint);padding:52px 0}
+#location h2 {font-family:"Cormorant Garamond",Georgia,serif;font-size:clamp(2.25rem,2rem + 1.4vw,3.1rem);font-weight:600;line-height:1.1;color:#142F40}
+#location .section-intro {margin-top:14px;font-size:15px;line-height:1.6}
+.loc-grid {display:grid;gap:24px;margin-top:28px;align-items:start}
+.info-card {padding:28px;border-radius:18px;background:#fff;border:1px solid var(--border)}
+.info-row {display:grid;grid-template-columns:auto minmax(0,1fr);gap:14px;align-items:start}
+.info-row + .info-row {margin-top:22px;padding-top:22px;border-top:1px solid var(--border)}
+.info-row > .icon {color:var(--action);width:21px;height:21px;margin-top:3px}
+.info-row h3 {font-size:18px;color:#142F40;margin-bottom:6px}
+.info-row address {font-style:normal;font-size:15px;line-height:1.65}
+.hours {margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 14px;font-size:14px;line-height:1.6}
+.hours dt {font-weight:600}
+.hours dd {margin:0}
+.info-row a:not(.btn) {font-size:15px;line-height:1.6}
+.loc-directions {margin-top:16px;border-radius:999px;font-size:14px}
+#location .map-container {position:relative;min-width:0;border:1px solid #CED8DF;border-radius:18px;overflow:hidden;background:#E3ECEF}
+#location-flower-mound-map {width:100%;height:450px}
+#location .map-status {position:absolute;left:24px;right:24px;bottom:60px;font-size:14px;line-height:1.6;color:#142F40}
+#location .map-card {position:absolute;top:12px;left:12px;max-width:calc(100% - 24px);background:#fff;padding:12px 14px;border-radius:8px;box-shadow:0 1px 4px rgba(0,0,0,.15)}
+#location .map-card p,#location .map-card a {font-size:14px;line-height:1.5;margin:0}
+#location .map-card p {margin-bottom:8px}
+#location .map-card a {display:inline-flex;align-items:center;gap:8px;color:var(--action-dark);font-weight:600;min-height:44px;text-decoration:none}
+#location .map-card a:hover,#location .map-card a:focus {text-decoration:underline}
+#location .maplibregl-popup {z-index:3}
+#location .maplibregl-popup-content {padding:10px 14px;font-size:14px;line-height:1.4;color:#142F40}
+#location .maplibregl-popup-close-button {padding:4px 8px;color:#000;font-size:18px;min-width:32px;min-height:32px}
+#location .maplibregl-popup-close-button:hover {color:#000;background:rgba(0,0,0,.05)}
+@media (min-width:960px) {.loc-grid {grid-template-columns:minmax(0,1fr) minmax(0,1.45fr);gap:32px}}
+@media (max-width:639px) {
+  #location {padding:40px 0}
+  .info-card {padding:22px}
+  .info-row {gap:12px}
+  .hours {gap:6px 12px;font-size:13px}
+  #location-flower-mound-map {height:350px}
+  #location .map-card {top:8px;left:8px;right:8px;max-width:calc(100% - 16px);padding:10px 12px}
+}
 
 /* ---------- Closing booking band ---------- */
 .book-band{padding:56px 0 0}
@@ -735,6 +754,9 @@ section[id]{scroll-margin-top:calc(var(--header-h) + 16px)}
   *,*::before,*::after{transition:none!important;animation:none!important}
 }
 </style>
+<link href="https://unpkg.com/maplibre-gl@4/dist/maplibre-gl.css" rel="stylesheet">
+<script defer src="https://unpkg.com/maplibre-gl@4/dist/maplibre-gl.js"></script>
+<script defer src="https://cdn.onspireanalytics.com/latest/maps.min.js"></script>
 </head>
 <body>
 
@@ -1242,8 +1264,8 @@ Roger the roofer”</p></blockquote>
 <!-- ================= 8. LOCATION ================= -->
 <section class="section section-white" id="location" aria-labelledby="loc-title">
   <div class="container">
-    <h2 id="loc-title">Visit our Flower Mound office</h2>
-    <p class="section-intro">You’ll find us on Long Prairie Road in Flower Mound.</p>
+    <h2 id="loc-title">Visit Us in Flower Mound</h2>
+    <p class="section-intro">Family Hearing Practice · Long Prairie Road</p>
 
     <div class="loc-grid">
       <div class="info-card">
@@ -1252,6 +1274,7 @@ Roger the roofer”</p></blockquote>
           <div>
             <h3>Address</h3>
             <address>Family Hearing Practice<br>4491 Long Prairie Rd #400<br>Flower Mound, TX 75028</address>
+            <a class="btn btn-outline loc-directions" href="https://www.google.com/maps/place/Family+Hearing+Practice/@33.0466857,-97.0709189,17z/data=!3m1!4b1!4m6!3m5!1s0x864c2d5e0c146e0d:0x622de3cf6a6af62c!8m2!3d33.0466857!4d-97.0709189!16s%2Fg%2F11bwc0n6k_?entry=ttu&amp;g_ep=EgoyMDI2MTIwMi4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg>Get Directions<span class="sr-only"> (opens Google Maps in a new tab)</span></a>
           </div>
         </div>
         <div class="info-row">
@@ -1274,20 +1297,13 @@ Roger the roofer”</p></blockquote>
           </div>
         </div>
 
-        <figure class="ph ph-clinic" data-placeholder="IMG-CLINIC-01" role="img" aria-label="Image placeholder: Flower Mound office exterior and entrance">
-          <svg class="ph-icon" aria-hidden="true"><use href="#i-photo"/></svg>
-          <figcaption class="ph-label"><strong>IMG-CLINIC-01</strong>Optional. Genuine Flower Mound exterior or entrance (GBP photo if authorized). 3:2.</figcaption>
-        </figure>
       </div>
 
-      <div>
-        <div class="map-frame">
-          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3344.371475239276!2d-97.07091890000001!3d33.0466857!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x864c2d5e0c146e0d%3A0x622de3cf6a6af62c!2sFamily%20Hearing%20Practice!5e0!3m2!1sen!2sin!4v1795713052056!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" title="Map showing Family Hearing Practice, 4491 Long Prairie Rd #400, Flower Mound, TX"></iframe>
-        </div>
-        <div class="directions">
-          <a class="btn btn-outline" href="https://maps.app.goo.gl/BQ5WpUHKeXvXgpUD7" target="_blank" rel="noopener">
-            <svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg>Get Directions<span class="sr-only"> (opens Google Maps in a new tab)</span>
-          </a>
+      <div class="map-container">
+        <div id="location-flower-mound-map" role="region" aria-label="Interactive map showing Family Hearing Practice in Flower Mound"><p class="map-status" role="status">Loading map. You can also use the Directions link.</p></div>
+        <div class="map-card">
+          <p><strong>Family Hearing Practice</strong><br>4491 Long Prairie Rd #400,<br>Flower Mound, TX 75028</p>
+          <a aria-label="Get directions to this location on Google Maps (opens in a new tab)" target="_blank" href="https://www.google.com/maps/place/Family+Hearing+Practice/@33.0466857,-97.0709189,17z/data=!3m1!4b1!4m6!3m5!1s0x864c2d5e0c146e0d:0x622de3cf6a6af62c!8m2!3d33.0466857!4d-97.0709189!16s%2Fg%2F11bwc0n6k_?entry=ttu&amp;g_ep=EgoyMDI2MTIwMi4wIKXMDSoASAFQAw%3D%3D" rel="noopener">Directions <span aria-hidden="true">↗</span></a>
         </div>
       </div>
     </div>
@@ -1440,6 +1456,39 @@ Roger the roofer”</p></blockquote>
   var y = document.getElementById('year');
   if (y) y.textContent = new Date().getFullYear();
 })();
+</script>
+
+<script>
+// OAP map supplied for the Flower Mound location.
+document.addEventListener("DOMContentLoaded", function () {
+  var container = document.getElementById("location-flower-mound-map");
+  if (!container) return;
+  var status = container.querySelector(".map-status");
+  function unavailable() {
+    if (status) status.textContent = "Map unavailable. Use Directions to find our Flower Mound office.";
+  }
+  if (!window.OapMaps || !window.maplibregl) { unavailable(); return; }
+  try {
+    OapMaps.init({ proxyUrl: "https://oap-prod-maps-proxy-rakvtqapla-ue.a.run.app" });
+    var center = [-97.07089744232843, 33.0469509988412];
+    var map = new maplibregl.Map(Object.assign(
+      OapMaps.mapOptions(container.id),
+      { center: center, zoom: 13, cooperativeGestures: true }
+    ));
+    // MapLibre clears its container during setup; retain the status for load errors.
+    container.appendChild(status);
+    map.addControl(new maplibregl.NavigationControl(), "bottom-right");
+    new maplibregl.Marker({ color: "#EA4335" })
+      .setLngLat(center)
+      .setPopup(new maplibregl.Popup({ offset: 25 }).setHTML(
+        "<div><strong>Family Hearing Practice, Flower Mound, TX</strong></div>"
+      ))
+      .addTo(map);
+    OapMaps.initTracking(map);
+    map.on("load", function () { if (status) status.remove(); });
+    map.on("error", function () { if (!map.loaded()) unavailable(); });
+  } catch (error) { unavailable(); }
+});
 </script>
 </body>
 </html>
