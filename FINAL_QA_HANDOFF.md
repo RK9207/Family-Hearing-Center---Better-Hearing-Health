@@ -68,3 +68,7 @@ Cleanup verification: before/after screenshots are pixel-identical at seven widt
 ## Approved final order refinement — December 8, 2026
 
 User-authorized move only: Hero → Signs → Evaluation → Practice videos → Founder/team → Reviews → Hearing aid care → FAQ → Location → Closing booking → Footer. The video section is unchanged and now bridges the appointment explanation and provider profiles. This supersedes earlier order lists. All section markup, styles, and scripts compare unchanged apart from the section’s position and its descriptive HTML comment.
+
+## Approved final readability and focus refinements — December 8, 2026
+
+The user approved final-review recommendations 1, 2 and 4, explicitly excluding resource-loading changes. Replace the footer location-name token with literal Family Hearing Practice. Increase small helper/qualification text to 14 px for Hero review proof and timing, video instructions/transcript/direct links, hearing aid qualification, mobile practice facts/team role, review attribution/rating context, hours, footer reassurance/hours/copyright. Add a white 3 px keyboard-focus outline with 5 px offset to the navy hearing-aid panel’s booking button. Preserve existing script behavior, external URLs, iframe source/loading, map initialization timing, typography hierarchy and section order. This supersedes prior instructions to retain the footer token and earlier 12–13 px helper-text specs. Published map/tracking/booking verification is still outstanding.
