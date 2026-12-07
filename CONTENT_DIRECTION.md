@@ -97,3 +97,12 @@ On December 7, 2026, the user requested cards for the other audiologists. Their 
 - Dr. Sara Ennis — Clinical Audiologist. Personalized solutions and a special interest in adult hearing aid technology.
 
 Use brief factual profiles beneath the founder introduction. Frame them as clinicians across Family Hearing Practice and direct visitors to the supplied tracking number to ask about Flower Mound provider availability. Scott’s name and title follow the clinic site. The complete expanded section was approved and locked December 7, 2026.
+
+
+## Step 5 Reviews implementation
+
+The user selected “Patient Stories, in Their Own Words” with the compact editorial quote direction on December 7, 2026. Lead with Peter Taurchini, Deb Bean, and Shannon Primer. Retain James Kluth, Krohn Family, and Roger Preble as the additional desktop/tablet reviews.
+
+Use 4.9/5 with a smaller /5 and “600+ Google reviews” for the Flower Mound rating summary. Preserve the screenshot figure of 655 in the research as source provenance, and check the current listing before publication.
+
+Use exact source fragments with ellipses for omissions. Five longer reviews have native “Read full review” disclosures that expose the complete transcription. Shannon Primer’s short review is shown in full. Preserve original spelling, punctuation, and line breaks in full quotations, including Peter’s “kinr” and James’s “the. best.” Keep attribution and five-star individual ratings with each review, and retain “Read all our Google reviews” with the supplied destination. The rebuilt section awaits approval and lock.

@@ -515,29 +515,48 @@ section[id]{scroll-margin-top:calc(var(--header-h) + 16px)}
 }
 
 /* ---------- Reviews ---------- */
-.reviews{background:var(--tint)}
-.reviews-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:24px}
-.rating-summary{display:flex;align-items:center;gap:16px;margin-top:20px}
-.rating-num{font-family:var(--font-head);font-weight:700;font-size:56px;line-height:1;color:var(--brown)}
-.rating-summary .stars svg{width:22px;height:22px}
-.rating-summary p{margin:4px 0 0;font-size:15px}
-.review-grid{display:grid;gap:20px;margin-top:40px}
-@media (min-width:640px){.review-grid{grid-template-columns:repeat(2,1fr)}}
-@media (min-width:1024px){.review-grid{grid-template-columns:repeat(3,1fr)}}
-@media (max-width:639px){.review-card:nth-child(n+4){display:none}}
-@media (min-width:640px) and (max-width:1023px){.review-card:nth-child(n+5){display:none}}
-.review-card{
-  margin:0;padding:26px;border-radius:var(--r-card);background:var(--white);border:1px solid var(--border);
-  display:flex;flex-direction:column;gap:14px;
+#reviews {background:var(--white);padding:48px 0}
+.reviews-head {display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:24px}
+#reviews h2 {max-width:22ch;color:#142F40;font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;font-size:clamp(2rem,1.5rem + 1.8vw,3rem);line-height:1.1;text-wrap:balance}
+.rating-summary {display:flex;align-items:center;gap:12px}
+.rating-summary > .g-logo {width:30px;height:30px}
+.rating-num {color:#142F40;font-family:var(--font-head);font-weight:600;font-size:44px;line-height:1;white-space:nowrap}
+.rating-scale {font-size:.5em}
+.rating-summary .stars svg {width:18px;height:18px}
+.rating-summary p {margin:4px 0 0;font-size:14px;line-height:1.5}
+.review-grid {display:grid;gap:26px 30px;margin-top:32px;align-items:start}
+.review-card {margin:0;padding:20px 0 0;border-top:1px solid var(--border);display:flex;flex-direction:column;gap:14px;min-width:0}
+.review-card blockquote {margin:0;font-size:16px;line-height:1.65}
+.review-card blockquote p {margin:0}
+.review-card figcaption {display:flex;align-items:center;gap:10px;font-size:14px;line-height:1.5}
+.review-card figcaption strong {display:block;font-weight:600;color:#142F40}
+.review-origin {display:block;font-size:12px;color:var(--muted)}
+.review-card .g-logo {width:18px;height:18px}
+.review-full summary {display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:44px;list-style:none;cursor:pointer;color:var(--action);font-size:14px;font-weight:600}
+.review-full summary::-webkit-details-marker {display:none}
+.review-full summary .icon {width:18px;height:18px}
+.review-close-label {display:none}
+.review-full[open] .review-open-label {display:none}
+.review-full[open] .review-close-label {display:inline}
+.review-full[open] summary .icon {transform:rotate(180deg)}
+.review-full blockquote {padding-top:8px;font-size:15px;white-space:pre-line}
+.review-card:has(.review-full[open]) > .review-excerpt {display:none}
+.reviews-foot {margin-top:28px;display:flex;justify-content:center}
+.reviews-foot .btn {border-radius:999px}
+@media (min-width:640px) {.review-grid {grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (min-width:1024px) {.review-grid {grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:639px) {
+  #reviews {padding:40px 0}
+  #reviews h2 {font-size:clamp(2rem,8vw,2.5rem)}
+  .reviews-head {gap:20px}
+  .rating-num {font-size:36px}
+  .rating-summary p {font-size:13px}
+  .review-grid {margin-top:26px;gap:22px}
+  .review-card:nth-child(n+4) {display:none}
+  .review-card blockquote {font-size:15px}
+  .review-full blockquote {font-size:14px}
+  .reviews-foot .btn {width:100%}
 }
-.review-card blockquote{margin:0;font-size:16px;line-height:1.65}
-.review-card blockquote p{margin:0 0 .8em}
-.review-card figcaption{margin-top:auto;display:flex;align-items:center;gap:10px;font-size:15px}
-.review-card figcaption strong{font-weight:600;color:var(--text)}
-.review-card figcaption span{color:var(--muted)}
-.review-card .g-logo{width:20px;height:20px}
-.reviews-foot{margin-top:32px;display:flex;justify-content:center}
-@media (max-width:639px){.reviews-foot .btn{width:100%}}
 
 /* ---------- FAQ ---------- */
 .faq-wrap{max-width:740px;margin:0 auto}
@@ -888,7 +907,130 @@ section[id]{scroll-margin-top:calc(var(--header-h) + 16px)}
   </div>
 </section>
 
-<!-- ================= 5. HEARING AID CARE ================= -->
+<!-- ================= 5. GOOGLE REVIEWS ================= -->
+<section class="section reviews" id="reviews" aria-labelledby="reviews-title">
+  <div class="container">
+    <div class="reviews-head">
+      <h2 id="reviews-title">Patient Stories, in Their Own Words</h2>
+      <!-- Source screenshots show 4.9 / 655. Recheck the Flower Mound Google listing before publication. -->
+      <div class="rating-summary" role="group" aria-label="Google rating for our Flower Mound office">
+        <svg class="g-logo" aria-hidden="true"><use href="#i-google"/></svg>
+        <span class="rating-num" aria-hidden="true">4.9<span class="rating-scale">/5</span></span>
+        <div>
+          <span class="stars" role="img" aria-label="4.9 out of 5 stars"><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg></span>
+          <p><strong>600+ Google reviews</strong><br>Flower Mound office</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="review-grid">
+      <figure class="review-card" data-review-source="R7">
+        <span class="stars" role="img" aria-label="5 out of 5 stars"><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg></span>
+        <blockquote class="review-excerpt"><p>“I very much enjoyed my appointment at the Flower Mound location. … The audiologist did a great job explaining the results of my hearing evaluation and next steps. …”</p></blockquote>
+        <details class="review-full">
+          <summary>
+            <span class="review-open-label">Read full review<span class="sr-only"> by Peter Taurchini</span></span>
+            <span class="review-close-label">Show excerpt<span class="sr-only"> by Peter Taurchini</span></span>
+            <svg class="icon" aria-hidden="true"><use href="#i-chev"/></svg>
+          </summary>
+          <blockquote><p>“I very much enjoyed my appointment at the Flower Mound location. Everyone was very helpful and kinr The audiologist did a great job explaining the results of my hearing evaluation and next steps. Overall, this is an exceptional audiology practice. Look no further than the Family Hearing Practice for your hearing health.”</p></blockquote>
+        </details>
+        <figcaption>
+          <svg class="g-logo" aria-hidden="true"><use href="#i-google"/></svg>
+          <span><strong>Peter Taurchini</strong><span class="review-origin">Google review</span></span>
+        </figcaption>
+      </figure>
+
+      <figure class="review-card" data-review-source="R1">
+        <span class="stars" role="img" aria-label="5 out of 5 stars"><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg></span>
+        <blockquote class="review-excerpt"><p>“Dr. Allison Liberio, who is an audiologist and the practice owner, is nice and professional. She worked with my 99 year old mother with patience. …”</p></blockquote>
+        <details class="review-full">
+          <summary>
+            <span class="review-open-label">Read full review<span class="sr-only"> by Deb Bean</span></span>
+            <span class="review-close-label">Show excerpt<span class="sr-only"> by Deb Bean</span></span>
+            <svg class="icon" aria-hidden="true"><use href="#i-chev"/></svg>
+          </summary>
+          <blockquote><p>“Dr. Allison Liberio, who is an audiologist and the practice owner, is nice and professional. She worked with my 99 year old mother with patience. This is a follow-on review of Dr. Liberio. She gave my mother a hearing test and adjusted the hearing aids as needed. Her staff are nice and helpful. I highly recommend Dr. Liberio and her practice for your hearing health needs!”</p></blockquote>
+        </details>
+        <figcaption>
+          <svg class="g-logo" aria-hidden="true"><use href="#i-google"/></svg>
+          <span><strong>Deb Bean</strong><span class="review-origin">Google review</span></span>
+        </figcaption>
+      </figure>
+
+      <figure class="review-card" data-review-source="R2">
+        <span class="stars" role="img" aria-label="5 out of 5 stars"><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg></span>
+        <blockquote class="review-excerpt"><p>“Easy website so making the appointment was easy and the actual appointment was efficient and pleasant. The audio test was easy and well explained. Will definitely be back!”</p></blockquote>
+        <figcaption>
+          <svg class="g-logo" aria-hidden="true"><use href="#i-google"/></svg>
+          <span><strong>Shannon Primer</strong><span class="review-origin">Google review</span></span>
+        </figcaption>
+      </figure>
+
+      <figure class="review-card" data-review-source="R4">
+        <span class="stars" role="img" aria-label="5 out of 5 stars"><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg></span>
+        <blockquote class="review-excerpt"><p>“… Family is also pleased that I can hear them again without asking them to repeat themselves. …”</p></blockquote>
+        <details class="review-full">
+          <summary>
+            <span class="review-open-label">Read full review<span class="sr-only"> by James Kluth</span></span>
+            <span class="review-close-label">Show excerpt<span class="sr-only"> by James Kluth</span></span>
+            <svg class="icon" aria-hidden="true"><use href="#i-chev"/></svg>
+          </summary>
+          <blockquote><p>“Best possible first visit experience. After a full hearing exam, my audiologist coached me in regard to picking the. best product for my insurance dollar. I later got longer over-the-ear wires for better comfort and my audiologist set up my phone with the app I needed after my phone changed. Very happy with my care 😊 Family is also pleased that I can hear them again without asking them to repeat themselves. Now one year later I am still satisfied with my same appliances and the personal care during my recent annual hearing recheck.”</p></blockquote>
+        </details>
+        <figcaption>
+          <svg class="g-logo" aria-hidden="true"><use href="#i-google"/></svg>
+          <span><strong>James Kluth</strong><span class="review-origin">Google review</span></span>
+        </figcaption>
+      </figure>
+
+      <figure class="review-card" data-review-source="R10">
+        <span class="stars" role="img" aria-label="5 out of 5 stars"><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg></span>
+        <blockquote class="review-excerpt"><p>“… The audiologist (Scott O&#x27;Leary) was exceptional -- he took his time explaining, teaching how to use the new devices, and answering questions. …”</p></blockquote>
+        <details class="review-full">
+          <summary>
+            <span class="review-open-label">Read full review<span class="sr-only"> by Krohn Family</span></span>
+            <span class="review-close-label">Show excerpt<span class="sr-only"> by Krohn Family</span></span>
+            <svg class="icon" aria-hidden="true"><use href="#i-chev"/></svg>
+          </summary>
+          <blockquote><p>“We just replaced my 90+ year old mom&#x27;s hearing aids (when the old ones broke) and had great experience. The audiologist (Scott O&#x27;Leary) was exceptional -- he took his time explaining, teaching how to use the new devices, and answering questions. He was adept at handling an elderly patient who is easily confused. I appreciated how he directed his instructions to her (not me). He was respectful and kind. Thank you!”</p></blockquote>
+        </details>
+        <figcaption>
+          <svg class="g-logo" aria-hidden="true"><use href="#i-google"/></svg>
+          <span><strong>Krohn Family</strong><span class="review-origin">Google review</span></span>
+        </figcaption>
+      </figure>
+
+      <figure class="review-card" data-review-source="R5">
+        <span class="stars" role="img" aria-label="5 out of 5 stars"><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg></span>
+        <blockquote class="review-excerpt"><p>“If you have concerns about your hearing, this is the place to go… Unequivocally, the very best experience I&#x27;ve ever had…”</p></blockquote>
+        <details class="review-full">
+          <summary>
+            <span class="review-open-label">Read full review<span class="sr-only"> by Roger Preble</span></span>
+            <span class="review-close-label">Show excerpt<span class="sr-only"> by Roger Preble</span></span>
+            <svg class="icon" aria-hidden="true"><use href="#i-chev"/></svg>
+          </summary>
+          <blockquote><p>“If you have concerns about your hearing, this is the place to go… Unequivocally, the very best experience I&#x27;ve ever had… Very kind, very understanding of your individual challenges that you may be facing with your hearing
+I would highly recommend this facility
+Best regards, always
+Roger the roofer”</p></blockquote>
+        </details>
+        <figcaption>
+          <svg class="g-logo" aria-hidden="true"><use href="#i-google"/></svg>
+          <span><strong>Roger Preble</strong><span class="review-origin">Google review</span></span>
+        </figcaption>
+      </figure>
+    </div>
+
+    <div class="reviews-foot">
+      <a class="btn btn-outline" href="https://www.google.com/search?q=family+hearing+practice&amp;rlz=1C1CHBD_enIN1092IN1158&amp;oq=family+hearing+Practice&amp;gs_lcrp=EgZjaHJvbWUqBggAEEUYOzIGCAAQRRg7MgYIARAjGCcyBwgCEAAYgAQyBwgDEAAYgAQyCAgEEAAYFhgeMggIBRAAGBYYHjIICAYQABgWGB4yCAgHEAAYFhgeMggICBAAGBYYHjIICAkQABgWGB7SAQk4NTA0ajBqMTWoAgiwAgE&amp;sourceid=chrome&amp;source=chrome.rb&amp;ie=UTF-8#lrd=0x864c2d5e0c146e0d:0x622de3cf6a6af62c,1,,,," target="_blank" rel="noopener">
+        <svg class="icon" aria-hidden="true"><use href="#i-google"/></svg>Read all our Google reviews<span class="sr-only"> (opens in a new tab)</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 6. HEARING AID CARE ================= -->
 <section class="section" id="hearing-aids" aria-labelledby="ha-title">
   <div class="container ha-grid">
     <div class="ha-media">
@@ -945,71 +1087,6 @@ section[id]{scroll-margin-top:calc(var(--header-h) + 16px)}
           <a class="callout-link" href="https://myhearingportal.com/?clinic=P2FwaUtleT1Fa3NNbHhqaDZubkEmY2xpbmljTmFtZT1UWF9maHA==" target="_blank" rel="noopener" data-book aria-haspopup="dialog">Book a hearing aid check</a>
         </div>
       </div>
-    </div>
-  </div>
-</section>
-
-<!-- ================= 6. GOOGLE REVIEWS ================= -->
-<section class="section reviews" id="reviews" aria-labelledby="reviews-title">
-  <div class="container">
-    <div class="reviews-head">
-      <div>
-        <h2 id="reviews-title">What patients say about their visits</h2>
-        <!-- CONFIRM: re-check rating and count on the Flower Mound GBP listing before publishing -->
-        <div class="rating-summary">
-          <span class="rating-num">4.9</span>
-          <div>
-            <span class="stars" role="img" aria-label="4.9 out of 5 stars"><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg></span>
-            <p>Based on <strong>655 Google reviews</strong> of our Flower Mound office</p>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <div class="review-grid">
-      <!-- Priority 1-3 (shown on all sizes) -->
-      <figure class="review-card">
-        <span class="stars" role="img" aria-label="5 out of 5 stars"><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg></span>
-        <blockquote><p>“I very much enjoyed my appointment at the Flower Mound location. Everyone was very helpful and kin[d]. The audiologist did a great job explaining the results of my hearing evaluation and next steps. Overall, this is an exceptional audiology practice. Look no further than the Family Hearing Practice for your hearing health.”</p></blockquote>
-        <figcaption><svg class="g-logo" aria-hidden="true"><use href="#i-google"/></svg><strong>Peter Taurchini</strong><span>Google review</span></figcaption>
-      </figure>
-
-      <figure class="review-card">
-        <span class="stars" role="img" aria-label="5 out of 5 stars"><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg></span>
-        <blockquote><p>“Dr. Allison Liberio, who is an audiologist and the practice owner, is nice and professional. She worked with my 99 year old mother with patience. This is a follow-on review of Dr. Liberio. She gave my mother a hearing test and adjusted the hearing aids as needed. Her staff are nice and helpful. I highly recommend Dr. Liberio and her practice for your hearing health needs!”</p></blockquote>
-        <figcaption><svg class="g-logo" aria-hidden="true"><use href="#i-google"/></svg><strong>Deb Bean</strong><span>Google review</span></figcaption>
-      </figure>
-
-      <figure class="review-card">
-        <span class="stars" role="img" aria-label="5 out of 5 stars"><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg></span>
-        <blockquote><p>“Easy website so making the appointment was easy and the actual appointment was efficient and pleasant. The audio test was easy and well explained. Will definitely be back!”</p></blockquote>
-        <figcaption><svg class="g-logo" aria-hidden="true"><use href="#i-google"/></svg><strong>Shannon Primer</strong><span>Google review</span></figcaption>
-      </figure>
-
-      <!-- 4-6 (desktop only; 4 also shows on tablet) -->
-      <figure class="review-card">
-        <span class="stars" role="img" aria-label="5 out of 5 stars"><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg></span>
-        <blockquote><p>“Best possible first visit experience. After a full hearing exam, my audiologist coached me in regard to picking the best product for my insurance dollar. I later got longer over-the-ear wires for better comfort and my audiologist set up my phone with the app I needed after my phone changed. Very happy with my care 😊 Family is also pleased that I can hear them again without asking them to repeat themselves. Now one year later I am still satisfied with my same appliances and the personal care during my recent annual hearing recheck.”</p></blockquote>
-        <figcaption><svg class="g-logo" aria-hidden="true"><use href="#i-google"/></svg><strong>James Kluth</strong><span>Google review</span></figcaption>
-      </figure>
-
-      <figure class="review-card">
-        <span class="stars" role="img" aria-label="5 out of 5 stars"><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg></span>
-        <blockquote><p>“We just replaced my 90+ year old mom’s hearing aids (when the old ones broke) and had great experience. The audiologist (Scott O’Leary) was exceptional -- he took his time explaining, teaching how to use the new devices, and answering questions. He was adept at handling an elderly patient who is easily confused. I appreciated how he directed his instructions to her (not me). He was respectful and kind. Thank you!”</p></blockquote>
-        <figcaption><svg class="g-logo" aria-hidden="true"><use href="#i-google"/></svg><strong>Krohn Family</strong><span>Google review</span></figcaption>
-      </figure>
-
-      <figure class="review-card">
-        <span class="stars" role="img" aria-label="5 out of 5 stars"><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg></span>
-        <blockquote><p>“If you have concerns about your hearing, this is the place to go… Unequivocally, the very best experience I’ve ever had… Very kind, very understanding of your individual challenges that you may be facing with your hearing. I would highly recommend this facility…”</p></blockquote>
-        <figcaption><svg class="g-logo" aria-hidden="true"><use href="#i-google"/></svg><strong>Roger Preble</strong><span>Google review</span></figcaption>
-      </figure>
-    </div>
-
-    <div class="reviews-foot">
-      <a class="btn btn-outline" href="https://www.google.com/search?q=family+hearing+practice&amp;rlz=1C1CHBD_enIN1092IN1158&amp;oq=family+hearing+Practice&amp;gs_lcrp=EgZjaHJvbWUqBggAEEUYOzIGCAAQRRg7MgYIARAjGCcyBwgCEAAYgAQyBwgDEAAYgAQyCAgEEAAYFhgeMggIBRAAGBYYHjIICAYQABgWGB4yCAgHEAAYFhgeMggICBAAGBYYHjIICAkQABgWGB7SAQk4NTA0ajBqMTWoAgiwAgE&amp;sourceid=chrome&amp;source=chrome.rb&amp;ie=UTF-8#lrd=0x864c2d5e0c146e0d:0x622de3cf6a6af62c,1,,,," target="_blank" rel="noopener">
-        <svg class="icon" aria-hidden="true"><use href="#i-google"/></svg>Read all our Google reviews<span class="sr-only"> (opens in a new tab)</span>
-      </a>
     </div>
   </div>
 </section>

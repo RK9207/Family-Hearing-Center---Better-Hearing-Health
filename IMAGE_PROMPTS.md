@@ -173,3 +173,8 @@ Review the Flower Mound Google Business Profile photos and pick an owner-uploade
 2. If AI images are used in the hero or hearing aid sections, make sure the alt text and nearby copy don't present the people as Family Hearing Practice staff or patients.
 3. Decide in Step 5 whether IMG-CLINIC-01 stays or is removed, based on photo availability.
 4. Update this file if Step 5 changes any section's crop, layout or visual purpose.
+
+
+## Reviews visual role
+
+The user approved moving Reviews immediately after the founder/team section on December 7, 2026. It remains text-led, using the existing Google mark and golden star icons with source-backed quotations. The portrait imagery above establishes the practice team, and patient accounts then supply experiential proof. This section needs no new photograph or image prompt.

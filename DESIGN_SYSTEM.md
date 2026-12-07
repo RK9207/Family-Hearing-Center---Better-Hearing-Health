@@ -64,7 +64,7 @@ The medium blue is from the brief. The darker action blue is the approved access
 | Hero | The first and largest image introduces the practice visually. Keep the copy and booking action in a clean column. | I can book a hearing evaluation in Flower Mound and discuss the results during my visit. |
 | Recognition and visit walkthrough | Set both sections mostly in type. Move from familiar listening experiences into a clear, compact process. Let the post-process CTA stand out. | This fits what I’m noticing, and I understand what the appointment involves. |
 | Hearing aid support | Use a short editorial block and a callout for existing devices. Add a photo only if it explains the support. | I can ask about options or get help with aids I already own. |
-| Founder and reviews | Move from a genuine portrait to a tinted, text-led review section. Let testimonials carry their own emphasis without additional stock photos. | I know who leads the practice and can read how patients describe their care. |
+| Founder and reviews | Move from the portrait-led warm ivory team section to a white, text-led review section. Let testimonials carry their own emphasis without additional stock photos. | I know who leads the practice and can read how patients describe their care. |
 | FAQ and location | Make the FAQ the quietest reading section. Follow it with a larger map that adds practical context. | I can resolve common questions and see where I’m going. |
 | Booking and request | Use a clear closing color band for booking, followed by a calm form surface. Leave the area free of imagery. | I can book now or ask the practice to follow up. |
 
@@ -133,3 +133,16 @@ The user requested four supporting profile cards on December 7, 2026. The respon
 - Give each white card a quiet border, 16 px corners, and a real clinic-site headshot. Desktop portraits are 128 × 160 px, with centered text beneath them.
 - On mobile, use an 84 × 105 px portrait beside left-aligned name, role, and short profile. Keep heads visible with a 20% vertical focal position.
 - Use navy Outfit names, action-blue roles, and 14 px Montserrat summaries. Include a practice-wide context line and a tracking-number link for Flower Mound provider availability.
+
+
+## Step 5 Reviews editorial pattern
+
+The user approved headline option 3 and the compact editorial direction on December 7, 2026. The rebuilt section awaits visual approval.
+
+- Use a white surface after the locked ivory founder/team section, with 48 px section padding on desktop and 40 px on mobile.
+- Set “Patient Stories, in Their Own Words” in navy Cormorant Garamond 600 at approximately 32–48 px. Align the Google summary beside it where space allows and stack it below on smaller screens.
+- Display 4.9/5 with a half-sized denominator, golden stars, and 600+ Google reviews. Keep the Flower Mound context visible.
+- Use three quote columns at 1024 px and above, two from 640–1023 px, and one below 640 px. Show all six reviews on larger screens and the three priority reviews on mobile.
+- Use quiet top dividers, 16 px quote text on desktop and 15 px on mobile, and Google attribution beneath each quote. Let content determine review height.
+- Native full-review disclosures provide a 44 px summary target, visible focus, and “Read full review” / “Show excerpt” labels. Hide the excerpt while its full text is expanded. Preserve line breaks in the full transcription.
+- Retain the supplied Google reviews link in a centered outlined pill button. Use the full available button width on mobile.

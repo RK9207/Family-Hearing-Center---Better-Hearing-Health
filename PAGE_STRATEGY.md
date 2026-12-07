@@ -20,7 +20,7 @@ Use a medium-length page with short sections. Prompt action when the visitor fir
 
 ## Section sequence — current implementation
 
-The Approved Step 5 decisions below record the target order and implementation status. The current DOM order is Hero → Signs → Evaluation → Founder → Hearing aid care → Reviews → FAQ → Location → Closing booking → Request form → Footer. Reviews is scheduled before hearing aid care in the target sequence, pending its review and approved move.
+The Approved Step 5 decisions below record the target order and implementation status. The current DOM order is Hero → Signs → Evaluation → Founder → Reviews → Hearing aid care → FAQ → Location → Closing booking → Request form → Footer.
 
 ### 1. Hero
 
@@ -50,19 +50,19 @@ The Approved Step 5 decisions below record the target order and implementation s
 - **Emotional and trust role.** Give the practice a human face and substantiate its expertise.
 - **Visual and transitions.** Place the founder profile immediately after Evaluation. Use the genuine clinic-site founder headshot, a short care-focused paragraph, and one compact credential list. Add four short audiologist cards beneath the founder profile, with practice-wide context and a contact route for Flower Mound provider availability. On mobile, show her name and role, then a smaller portrait and the supporting content. Frame team figures across the practice’s locations. Patient reviews follow in the target sequence, with their move pending section review. Use the persistent booking action.
 
-### 5. Hearing aid care
+### 5. Patient Stories, in Their Own Words
+
+- **Purpose and visitor question.** Show credible patient experiences. “Do people here feel listened to and understand their options?”
+- **Message and content.** Lead with Peter Taurchini on explanations at Flower Mound, Deb Bean on patient care with her mother, and Shannon Primer on booking and the test experience. These are the first three reviews on desktop and mobile. Display 4.9/5 with a smaller denominator, golden stars, and 600+ Google reviews. Use faithful excerpts, expandable source-matched full reviews, and **Read all our Google reviews**.
+- **Emotional and trust role.** Reinforce clarity, respect, and ease through actual patient accounts. Preserve authorship and meaning. Individual experiences should remain attributable to the reviewer.
+- **Visual and transitions.** Place the white, text-led review section immediately after the locked founder/team profile. Use a serif heading beside a compact Google rating summary and open quote columns with quiet dividers. The research screenshots show 4.9 stars from 655 reviews. Check the Flower Mound listing before publication. Show six reviews at tablet/desktop widths and the three priority reviews on mobile. Provide keyboard-accessible full-review disclosures for longer quotes. Move from patient proof into ongoing hearing aid support.
+
+### 6. Hearing aid care
 
 - **Purpose and visitor question.** Show the scope of support and keep existing wearers in the journey. “Can you help me decide what I need or adjust what I already have?”
 - **Message and content.** Lead with personalized selection, fitting, and follow-up, then make help with existing devices easy to find. Connect adjustments to goals such as comfort and following conversation. Keep the benefits conditional on the person and their needs.
 - **Emotional and trust role.** Make hearing aid care feel like ongoing support and a discussion about options. Ground reassurance in the practice’s published services.
-- **Visual and transitions.** Use a compact editorial block with a distinct line for existing wearers. A device or fitting photo is optional if it clarifies the service. The sticky header carries the booking action. Connect this support to the patient experiences in the reviews section.
-
-### 6. Google reviews
-
-- **Purpose and visitor question.** Show credible patient experiences. “Do people here feel listened to and understand their options?”
-- **Message and content.** Lead with Peter Taurchini on explanations at Flower Mound, Deb Bean on patient care with her mother, and Shannon Primer on booking and the test experience. These are the first three reviews on desktop and mobile. Display the local Google rating and review count, with **Read all our Google reviews**.
-- **Emotional and trust role.** Reinforce clarity, respect, and ease through actual patient accounts. Preserve authorship and meaning. Individual experiences should remain attributable to the reviewer.
-- **Visual and transitions.** Give reviews a dedicated section with readable text and a quieter background. The research screenshots show 4.9 stars from 655 reviews. Check the Flower Mound listing before publication. Show up to six reviews on desktop and up to three on mobile. Move from patient proof to specific objections.
+- **Visual and transitions.** Use a compact editorial block with a distinct line for existing wearers. A device or fitting photo is optional if it clarifies the service. The sticky header carries the booking action. Build on the patient experiences already introduced and lead into practical FAQ objections.
 
 ### 7. FAQ
 
@@ -116,9 +116,11 @@ The user approved the overall audit direction and the proposed order on December
 | Founder | Move the existing owner-led profile immediately after Evaluation. Use “Meet Dr. Allison Liberio,” the clinic-site headshot, a compact care-focused introduction, one credential list, and practice-wide team context. | User approved the recommended headline, portrait-led layout, and headshot on December 5, 2026. The user approved the founder profile and supporting team cards on December 7, 2026. The complete section is locked. | index.html, PAGE_STRATEGY.md, CONTENT_DIRECTION.md, DESIGN_SYSTEM.md, IMAGE_PROMPTS.md |
 | Additional audiologists | Add short cards for Dr. Cristina Reddy, Scott O’Leary, Dr. Rachel Frederick, and Dr. Sara Ennis beneath the founder profile, using current clinic biographies and headshots. | User requested the cards December 7, 2026. The user approved the expanded section on December 7, 2026. The profile cards and practice-wide wording are locked. | index.html, PAGE_STRATEGY.md, CONTENT_DIRECTION.md, DESIGN_SYSTEM.md, IMAGE_PROMPTS.md |
 
-Locked final sequence — 1. Hero, 2. Signs, 3. Evaluation (approved December 5, 2026). Evaluation includes the approved compact spacing and visual polish. 4. Founder and audiologist cards are approved and locked December 7, 2026. Remaining existing sections are Reviews, Hearing aid care, FAQ, Location, Closing booking, Request form, and Footer. Header and mobile contact controls remain subject to their responsive review. Approved additions and removals — none.
+| Reviews | Move immediately after the founder/team section and rebuild with headline option 3, “Patient Stories, in Their Own Words,” compact editorial quote columns, 4.9/5, 600+ Google reviews, golden stars, and expandable full reviews. Restore source wording in full quotations. | User approved headline 3 and the recommended direction December 7, 2026. Rebuilt section awaits approval and lock. | index.html, PAGE_STRATEGY.md, CONTENT_DIRECTION.md, DESIGN_SYSTEM.md, IMAGE_PROMPTS.md |
+
+Locked final sequence — 1. Hero, 2. Signs, 3. Evaluation (approved December 5, 2026). Evaluation includes the approved compact spacing and visual polish. 4. Founder and audiologist cards are approved and locked December 7, 2026. Reviews is rebuilt and in review. Remaining existing sections are Hearing aid care, FAQ, Location, Closing booking, Request form, and Footer. Header and mobile contact controls remain subject to their responsive review. Approved additions and removals — none.
 
 
 ### Current section checkpoint
 
-The user approved and locked the complete founder/team section on December 7, 2026, including “Meet Our Audiologists” and the four supporting profile cards. The selected next section is Google Reviews, currently below hearing aid care. In the approved target sequence it belongs immediately after the locked team section. Clinician credentials establish expertise, and patient accounts can then substantiate explanations, patience, and the visit experience. The intended transition moves from portraits and profiles to focused patient proof. Request current desktop and mobile screenshots of the reviews section, including its heading, rating, review cards, and Google review link, before individual assessment or editing. Reviews remains pending redesign and repositioning approval.
+The user supplied desktop and mobile Reviews screenshots and selected headline option 3 with the recommended compact editorial layout and full-review disclosures. Reviews is now immediately after the locked founder/team section. Its new desktop and mobile renders await user approval and lock. The next section will be selected after approval. Hearing aid care follows in the target sequence and requires its screenshot and approval checkpoints before individual redesign.
