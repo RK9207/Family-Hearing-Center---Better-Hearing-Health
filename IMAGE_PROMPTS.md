@@ -183,3 +183,7 @@ Review the Flower Mound Google Business Profile photos and pick an owner-uploade
 The user approved moving Reviews immediately after the founder/team section on December 7, 2026. It remains text-led, using the existing Google mark and golden star icons with source-backed quotations. The portrait imagery above establishes the practice team, and patient accounts then supply experiential proof. This section needs no new photograph or image prompt.
 
 The user’s subsequent reference calls for a large pale-blue featured quote card, two smaller white cards, and three reviews behind a disclosure. Use typography and a decorative quotation mark for emphasis; keep the established Google and star icons. No new photography is required.
+
+## FAQ visual role
+
+The user approved a typography-led FAQ redesign December 7, 2026. Use hierarchy, quiet rules, and pale-blue open-answer surfaces after the Hearing Aid Care section. No photo or generated artwork is needed.

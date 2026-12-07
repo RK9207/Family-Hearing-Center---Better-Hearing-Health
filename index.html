@@ -598,20 +598,42 @@ section[id]{scroll-margin-top:calc(var(--header-h) + 16px)}
 }
 
 /* ---------- FAQ ---------- */
-.faq-wrap{max-width:740px;margin:0 auto}
-.faq-list{margin-top:32px;border-top:1px solid var(--border)}
-.faq-item{border-bottom:1px solid var(--border)}
-.faq-item summary{
-  cursor:pointer;list-style:none;display:flex;align-items:center;justify-content:space-between;gap:20px;
-  min-height:44px;padding:20px 4px;font-family:var(--font-head);font-weight:600;
-  font-size:clamp(1.06rem,1rem + .3vw,1.18rem);line-height:1.35;color:var(--brown);
+#faq {background:#fff;padding:52px 0}
+.faq-layout {display:grid;gap:28px;align-items:start}
+.faq-heading {max-width:410px}
+.faq-eyebrow {margin:0 0 14px;color:var(--action-dark);font-size:11px;font-weight:700;letter-spacing:.12em;line-height:1.5}
+#faq h2 {font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;font-size:clamp(2.25rem,2rem + 1.4vw,3.1rem);line-height:1.08;color:#142F40}
+#faq h2 em {color:var(--action-dark)}
+.faq-heading > p:last-child {margin:18px 0 0;font-size:15px;line-height:1.75;max-width:34ch}
+.faq-content {min-width:0}
+.faq-list {border-top:1px solid #D5DFE4}
+.faq-item {border-bottom:1px solid #D5DFE4}
+.faq-item > summary {cursor:pointer;list-style:none;display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:60px;padding:18px 16px;font-family:var(--font-head);font-weight:500;font-size:17px;line-height:1.4;color:#142F40}
+.faq-item > summary::-webkit-details-marker {display:none}
+.faq-item > summary:hover {color:var(--action-dark)}
+.faq-item .chev {width:19px;height:19px;flex-shrink:0;color:var(--action)}
+.faq-item[open] {background:#EEF6FC}
+.faq-item[open] .chev {transform:rotate(180deg)}
+.faq-answer {padding:0 16px 20px;max-width:65ch;font-size:14px;line-height:1.75}
+.faq-answer p {margin:0}
+.faq-answer ul {margin:0 0 1em;padding-left:1.2em}
+.faq-more {margin-top:20px}
+.faq-more > summary {cursor:pointer;display:flex;align-items:center;gap:14px;width:fit-content;min-height:44px;padding:8px 16px;border:1px solid #BDCFDB;border-radius:999px;background:#F3F8FB;color:var(--action-dark);font-size:14px;font-weight:600;list-style:none}
+.faq-more > summary::-webkit-details-marker {display:none}
+.faq-more-symbol {display:grid;place-items:center;width:24px;height:24px;border-radius:50%;background:#E1EEF6}
+.faq-more-symbol::before {content:"+";font-size:20px;line-height:1}
+.faq-more-hide {display:none}
+.faq-more[open] .faq-more-show {display:none}
+.faq-more[open] .faq-more-hide {display:inline}
+.faq-more[open] .faq-more-symbol::before {content:"−"}
+.faq-list-extra {margin-top:20px}
+@media (min-width:960px) {.faq-layout {grid-template-columns:minmax(0,.85fr) minmax(0,1.4fr);gap:72px}}
+@media (max-width:639px) {
+  #faq {padding:40px 0}
+  .faq-heading > p:last-child {max-width:38ch;margin-top:14px}
+  .faq-item > summary {font-size:16px;padding:17px 12px;gap:14px}
+  .faq-answer {padding:0 12px 18px}
 }
-.faq-item summary::-webkit-details-marker{display:none}
-.faq-item summary:hover{color:var(--action-dark)}
-.faq-item .chev{width:22px;height:22px;color:var(--action);transition:transform .2s ease}
-.faq-item[open] .chev{transform:rotate(180deg)}
-.faq-answer{padding:0 4px 22px;max-width:65ch}
-.faq-answer ul{margin:0 0 1em;padding-left:1.2em}
 
 /* ---------- Location ---------- */
 .loc-grid{display:grid;gap:32px;margin-top:36px}
@@ -1116,97 +1138,103 @@ Roger the roofer”</p></blockquote>
 
 <!-- ================= 7. FAQ ================= -->
 <section class="section" id="faq" aria-labelledby="faq-title">
-  <div class="container">
-    <div class="faq-wrap">
-      <h2 id="faq-title">Questions before you book</h2>
+  <div class="container faq-layout">
+    <div class="faq-heading">
+      <p class="faq-eyebrow">COMMON QUESTIONS</p>
+      <h2 id="faq-title">A Few Answers<br><em>Before Your Visit</em></h2>
+      <p>What to expect, how we can help, and what to ask before scheduling.</p>
+    </div>
+    <div class="faq-content">
       <div class="faq-list">
-
-        <details class="faq-item">
+<details class="faq-item" open>
           <summary>Will my evaluation automatically lead to hearing aids?<svg class="icon chev" aria-hidden="true"><use href="#i-chev"/></svg></summary>
           <div class="faq-answer">
             <p>No. Your audiologist reviews your results with you and discusses options based on what the evaluation shows. Hearing aids may be recommended when they’re likely to help. Some hearing concerns need medical attention rather than hearing aids, and the evaluation helps determine which.</p>
           </div>
         </details>
 
-        <details class="faq-item">
-          <summary>Can you help with hearing aids I already have?<svg class="icon chev" aria-hidden="true"><use href="#i-chev"/></svg></summary>
-          <div class="faq-answer">
-            <p>Yes. We work with patients who already have hearing aids. Your audiologist can check how they’re working for you and help with adjustments, cleaning, troubleshooting, or repairs as needed.</p>
-          </div>
-        </details>
-
-        <!-- CONFIRM: cost / insurance answer needs client input. Draft below makes no pricing or coverage claim. -->
-        <details class="faq-item">
+<!-- CONFIRM: cost / insurance answer needs client input; no pricing or coverage claim. -->
+<details class="faq-item">
           <summary>How much does an evaluation cost, and do you accept insurance?<svg class="icon chev" aria-hidden="true"><use href="#i-chev"/></svg></summary>
           <div class="faq-answer">
             <p>Costs and insurance coverage vary from patient to patient. If you’d like to understand your coverage before your visit, call our Flower Mound office at <a href="tel:+18177617586">(817) 761-7586</a> and ask about your plan.</p>
           </div>
         </details>
 
-        <details class="faq-item">
+<details class="faq-item">
+          <summary>Can you help with hearing aids I already have?<svg class="icon chev" aria-hidden="true"><use href="#i-chev"/></svg></summary>
+          <div class="faq-answer">
+            <p>Yes. We work with patients who already have hearing aids. Your audiologist can check how they’re working for you and help with adjustments, cleaning, troubleshooting, or repairs as needed.</p>
+          </div>
+        </details>
+
+<details class="faq-item">
           <summary>How long does a hearing evaluation take?<svg class="icon chev" aria-hidden="true"><use href="#i-chev"/></svg></summary>
           <div class="faq-answer">
             <p>Most evaluations take 30–60 minutes, depending on which tests you need.</p>
           </div>
         </details>
 
-        <details class="faq-item">
+<details class="faq-item">
           <summary>Is the hearing test painful?<svg class="icon chev" aria-hidden="true"><use href="#i-chev"/></svg></summary>
           <div class="faq-answer">
             <p>No. Hearing tests are safe, non-invasive, and painless.</p>
           </div>
         </details>
 
-        <details class="faq-item">
+<details class="faq-item">
           <summary>Will I get my results the same day?<svg class="icon chev" aria-hidden="true"><use href="#i-chev"/></svg></summary>
           <div class="faq-answer">
             <p>Yes. Your audiologist reviews your results during the same appointment and talks through next steps with you.</p>
           </div>
         </details>
-
-        <details class="faq-item">
+      </div>
+      <details class="faq-more">
+        <summary><span class="faq-more-show">More questions</span><span class="faq-more-hide">Fewer questions</span><span class="faq-more-symbol" aria-hidden="true"></span></summary>
+        <div class="faq-list faq-list-extra">
+<details class="faq-item">
           <summary>Do I still need a hearing test if I already wear hearing aids?<svg class="icon chev" aria-hidden="true"><use href="#i-chev"/></svg></summary>
           <div class="faq-answer">
             <p>Yes. Regular evaluations help monitor changes in your hearing so your hearing aids can keep working well for you.</p>
           </div>
         </details>
 
-        <details class="faq-item">
+<details class="faq-item">
           <summary>Will hearing aids restore my hearing completely?<svg class="icon chev" aria-hidden="true"><use href="#i-chev"/></svg></summary>
           <div class="faq-answer">
             <p>Hearing aids don’t cure hearing loss, but they can significantly improve hearing and communication. With proper care, most hearing aids last about four to six years.</p>
           </div>
         </details>
 
-        <details class="faq-item">
+<details class="faq-item">
           <summary>Are hearing aids hard to use?<svg class="icon chev" aria-hidden="true"><use href="#i-chev"/></svg></summary>
           <div class="faq-answer">
             <p>Modern hearing aids are designed to be user-friendly, and many offer rechargeable batteries and smartphone controls. Your audiologist shows you how to use and care for your devices and provides ongoing support.</p>
           </div>
         </details>
 
-        <details class="faq-item">
+<details class="faq-item">
           <summary>Can you help with ringing in my ears?<svg class="icon chev" aria-hidden="true"><use href="#i-chev"/></svg></summary>
           <div class="faq-answer">
             <p>Tinnitus, the ringing or buzzing some people hear, is one of the concerns the practice helps patients with. Mention it when you share your concerns at the start of your visit.</p>
           </div>
         </details>
 
-        <details class="faq-item">
+<details class="faq-item">
           <summary>Do you see children?<svg class="icon chev" aria-hidden="true"><use href="#i-chev"/></svg></summary>
           <div class="faq-answer">
             <p>Yes. Family Hearing Practice cares for patients of every age, from newborns to older adults. Children’s evaluations use age-appropriate tests in a child-friendly setting.</p>
           </div>
         </details>
 
-        <details class="faq-item">
+<details class="faq-item">
           <summary>What are your Flower Mound office hours?<svg class="icon chev" aria-hidden="true"><use href="#i-chev"/></svg></summary>
           <div class="faq-answer">
             <p>Monday through Friday, 9:00 AM to 5:00 PM. We’re also open the first Saturday of each month and closed on Sundays.</p>
           </div>
         </details>
-
-      </div>
+        </div>
+      </details>
     </div>
   </div>
 </section>
