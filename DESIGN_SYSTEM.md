@@ -137,7 +137,7 @@ The user requested four supporting profile cards on December 7, 2026. The respon
 
 ## Step 5 Reviews featured-card pattern
 
-The user approved headline option 3, then requested a featured-card composition based on a supplied screenshot on December 7, 2026. The rebuilt section awaits visual approval.
+The user approved headline option 3, then requested a featured-card composition based on a supplied screenshot on December 7, 2026. The featured-card section was approved and locked December 7, 2026.
 
 - Use a white surface after the locked ivory founder/team section, with 48 px section padding on desktop and 40 px on mobile.
 - Set “Patient Stories, in Their Own Words” in navy Cormorant Garamond 600 at approximately 32–48 px. Align the Google summary beside it where space allows and stack it below on smaller screens.
