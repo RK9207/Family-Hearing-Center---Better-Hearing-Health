@@ -207,3 +207,5 @@ The user approved retaining the supplied white practice logo against deep navy D
 ## Practice video posters — December 8, 2026
 
 The four authentic practice-video posters come from the publisher’s playlist, not generated photography. Base https://vid.hellonetcdn.com/vid/tx/southlakehellonation/biz/ with filenames txsolake26_1_vid1_iwd1.jpg through txsolake26_1_vid4_iwd1.jpg. Use each as its matching clip’s poster and thumbnail. Preserve 16:9 framing; use empty alt on thumbnails because their buttons supply the topic names. No new image-generation prompt is required. The initial featured poster is source video 3, matching the hearing evaluation topic. The new section is immediately after the Hero.
+
+Approved order refinement — December 8, 2026: move the practice videos after Evaluation and before Founder/team. The user approved this recommendation to put Signs and the visit explanation ahead of optional video viewing. This supersedes earlier second-section placement instructions. Preserve all existing content, styling, video sources, captions and controls.

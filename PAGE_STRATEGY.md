@@ -20,7 +20,7 @@ Use a medium-length page with short sections. Prompt action when the visitor fir
 
 ## Section sequence — current implementation
 
-The Approved Step 5 decisions below record the target order and implementation status. The current DOM order is Hero → Practice videos → Signs → Evaluation → Founder → Reviews → Hearing aid care → FAQ → Location → Closing booking → Footer.
+The Approved Step 5 decisions below record the target order and implementation status. The current DOM order is Hero → Signs → Evaluation → Practice videos → Founder → Reviews → Hearing aid care → FAQ → Location → Closing booking → Footer.
 
 ### 1. Hero
 
@@ -100,7 +100,7 @@ The Approved Step 5 decisions below record the target order and implementation s
 
 ## Approved Step 5 decisions
 
-The user approved the overall audit direction and the proposed order on December 4, 2026. The target sequence is Hero → Practice videos → Signs → Evaluation → Founder → Reviews → Hearing aid care → FAQ → Location → Closing booking → Footer. The section-by-section review will implement the sequence as sections are approved.
+The user approved the overall audit direction and the proposed order on December 4, 2026. The target sequence is Hero → Signs → Evaluation → Practice videos → Founder → Reviews → Hearing aid care → FAQ → Location → Closing booking → Footer. The section-by-section review will implement the sequence as sections are approved.
 
 | Section | Action and reason | Approval and state | Affected files |
 |---|---|---|---|
@@ -154,3 +154,7 @@ The user supplied desktop/mobile Footer screenshots and approved the deep-navy r
 The user explicitly requested embedding the four homepage practice-playlist videos in a new second section immediately below the Hero, with creative placement. This authorizes the addition and order change; preserve all existing locked sections. Use “A Little Clarity, From Our Team” with one large 16:9 player and four selectable topic previews on the right. Feature source video 3 (hearing test), then source 2 (hearing changes), source 1 (cost), source 4 (prescription/OTC). The hearing-test opening matches local evaluation intent and leads into the existing Signs section. Selection changes the featured clip without autoplay or page scrolling. The new section awaits visual approval and lock. All prior locked sections retain their exact markup.
 
 Practice-video refinement requested December 8, 2026: replace the headline with “Your Hearing Questions, Answered” and supporting text with “Hear from our team about hearing changes, what testing involves, and choosing hearing aids.” Remove the hard headline break and restrictive header/copy widths so text flows naturally across available space. Preserve all video controls, sources, transcripts and captions.
+
+## Approved video-section reorder — December 8, 2026
+
+The user approved the recommended order change with “Okay make the changes you see fit.” Move the intact practice-video section from directly after Hero to immediately after Evaluation and before Founder/team. Visitors now encounter problem recognition and the visit explanation before the optional videos; the clips then introduce the team before the provider profiles. Final order: Hero → Signs → Evaluation → Practice videos → Founder/team → Reviews → Hearing aid care → FAQ → Location → Closing booking → Footer. This supersedes the prior request for second-position videos. All section content, CSS, integrations, anchors, and conversion routes remain unchanged.

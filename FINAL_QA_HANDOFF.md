@@ -64,3 +64,7 @@ Video-section checks: rendered at 320, 390, 500, 768, 1024, 1440 and 1920 px wit
 At the user’s request, removed the unused .ph/.ph-icon/.ph-label placeholder styles, unused i-chat/i-ext/i-photo SVG symbols, unreferenced --pale-border/--r-card variables, and stale first-draft/placeholder comments. The reduction is 1,706 bytes. No Base64 data URIs or embedded Base64 images/videos were present. Preserve the functional encoded MyHearingPortal clinic parameter. Scripts, complete section/footer markup, and all link/media URLs compare identical to the pre-cleanup source. Dynamic MapLibre styles, dialog-open styles, and video captions/transcripts remain functional and were retained.
 
 Cleanup verification: before/after screenshots are pixel-identical at seven widths and in expanded-review/FAQ and booking-dialog states at 390/1440 px. Native video and external iframe pixels were hidden for deterministic image comparison; their URLs, markup and behavior scripts compare unchanged. No page layout or styling change was introduced.
+
+## Approved final order refinement — December 8, 2026
+
+User-authorized move only: Hero → Signs → Evaluation → Practice videos → Founder/team → Reviews → Hearing aid care → FAQ → Location → Closing booking → Footer. The video section is unchanged and now bridges the appointment explanation and provider profiles. This supersedes earlier order lists. All section markup, styles, and scripts compare unchanged apart from the section’s position and its descriptive HTML comment.
