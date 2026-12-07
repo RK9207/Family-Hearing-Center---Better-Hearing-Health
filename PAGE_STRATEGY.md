@@ -20,7 +20,7 @@ Use a medium-length page with short sections. Prompt action when the visitor fir
 
 ## Section sequence — current implementation
 
-The Approved Step 5 decisions below record the target order and implementation status. The current DOM order is Hero → Signs → Evaluation → Founder → Reviews → Hearing aid care → FAQ → Location → Closing booking → Footer.
+The Approved Step 5 decisions below record the target order and implementation status. The current DOM order is Hero → Practice videos → Signs → Evaluation → Founder → Reviews → Hearing aid care → FAQ → Location → Closing booking → Footer.
 
 ### 1. Hero
 
@@ -100,7 +100,7 @@ The Approved Step 5 decisions below record the target order and implementation s
 
 ## Approved Step 5 decisions
 
-The user approved the overall audit direction and the proposed order on December 4, 2026. The target sequence is Hero → Signs → Evaluation → Founder → Reviews → Hearing aid care → FAQ → Location → Closing booking → Footer. The section-by-section review will implement the sequence as sections are approved.
+The user approved the overall audit direction and the proposed order on December 4, 2026. The target sequence is Hero → Practice videos → Signs → Evaluation → Founder → Reviews → Hearing aid care → FAQ → Location → Closing booking → Footer. The section-by-section review will implement the sequence as sections are approved.
 
 | Section | Action and reason | Approval and state | Affected files |
 |---|---|---|---|
@@ -148,3 +148,7 @@ On December 7, 2026, the user instructed “okay remove it” after the recommen
 ## Footer checkpoint
 
 The user supplied desktop/mobile Footer screenshots and approved the deep-navy refinement December 7, 2026. Preserve all existing business copy, destinations and the brief’s copyright token. The user approved and locked the refined Footer December 7, 2026. All retained sections are locked. The final page-wide review and risk-based checks are recorded in FINAL_QA_HANDOFF.md; no locked implementation was altered.
+
+## Practice video addition — December 8, 2026
+
+The user explicitly requested embedding the four homepage practice-playlist videos in a new second section immediately below the Hero, with creative placement. This authorizes the addition and order change; preserve all existing locked sections. Use “A Little Clarity, From Our Team” with one large 16:9 player and four selectable topic previews on the right. Feature source video 3 (hearing test), then source 2 (hearing changes), source 1 (cost), source 4 (prescription/OTC). The hearing-test opening matches local evaluation intent and leads into the existing Signs section. Selection changes the featured clip without autoplay or page scrolling. The new section awaits visual approval and lock. All prior locked sections retain their exact markup.

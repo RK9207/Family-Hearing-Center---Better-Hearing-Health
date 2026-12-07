@@ -417,6 +417,60 @@ section[id]{scroll-margin-top:calc(var(--header-h) + 16px)}
   .eval-cta .btn {width:100%}
 }
 
+/* ---------- Practice video collection ---------- */
+#practice-videos {background:#fff;padding:48px 0}
+.practice-videos-heading {display:grid;gap:12px;max-width:760px;margin-bottom:28px}
+.practice-videos-eyebrow {margin:0;color:var(--action-dark);font-size:11px;font-weight:700;letter-spacing:.12em}
+#practice-videos h2 {color:#142F40;font-family:"Cormorant Garamond",Georgia,serif;font-size:clamp(2.25rem,2rem + 1.4vw,3.1rem);line-height:1.05;font-weight:600}
+#practice-videos h2 em {color:var(--action-dark)}
+.practice-videos-heading > p:last-child {font-size:15px;line-height:1.7;max-width:65ch;margin:4px 0 0}
+.practice-videos-layout {display:grid;gap:24px;align-items:start}
+.practice-video-feature {min-width:0}
+.practice-video-stage {position:relative;border-radius:20px;overflow:hidden;background:#142F40;aspect-ratio:16/9}
+.practice-video-stage video {display:block;width:100%;height:100%;object-fit:contain}
+.practice-video-play {position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:68px;height:68px;border:1px solid rgba(255,255,255,.8);border-radius:50%;background:rgba(20,47,64,.92);color:#fff;display:grid;place-items:center;cursor:pointer;box-shadow:0 4px 24px #0003}
+.practice-video-play svg {width:30px;height:30px}
+.practice-video-play:hover {background:var(--action-dark)}
+.practice-video-play[hidden] {display:none}
+.practice-video-play:focus-visible {outline-color:#fff;outline-offset:5px}
+.practice-video-caption {display:flex;align-items:baseline;gap:14px;margin-top:18px}
+.practice-video-number {font-size:12px;font-weight:600;color:var(--action-dark);white-space:nowrap}
+#practice-videos .practice-video-caption h3 {font-size:21px;line-height:1.3;font-weight:500;color:#142F40}
+.practice-video-help,.practice-video-status {font-size:12px;line-height:1.7;color:var(--muted);margin:10px 0}
+.practice-video-status:empty {display:none}
+.practice-video-transcript {border-top:1px solid #D5DFE4;margin-top:14px}
+.practice-video-transcript summary {display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:44px;list-style:none;cursor:pointer;color:var(--action-dark);font-size:13px;font-weight:600}
+.practice-video-transcript summary::-webkit-details-marker {display:none}
+.practice-video-transcript .icon {width:16px;height:16px}
+.practice-video-transcript[open] .icon {transform:rotate(180deg)}
+.practice-video-transcript p {font-size:14px;line-height:1.75;padding:10px 0;margin:0}
+.practice-video-direct {display:inline-flex;align-items:center;min-height:44px;font-size:12px}
+.practice-video-playlist {display:grid;gap:12px;min-width:0}
+.practice-video-choice {width:100%;display:flex;gap:16px;align-items:center;text-align:left;padding:12px;border:1px solid #D5DFE4;border-radius:14px;background:#fff;color:#142F40;cursor:pointer;font:inherit;min-height:96px}
+.practice-video-choice:hover {background:#F5F9FC;border-color:#A6C2D3}
+.practice-video-choice[aria-pressed="true"] {background:#EEF6FC;border-color:var(--action);box-shadow:inset 3px 0 var(--action)}
+.practice-video-thumb {position:relative;flex:0 0 108px;aspect-ratio:16/9;overflow:hidden;border-radius:8px;background:#142F40}
+.practice-video-thumb img {width:100%;height:100%;object-fit:cover}
+.practice-video-thumb > span {position:absolute;bottom:4px;left:4px;background:#142F40;color:#fff;border-radius:4px;padding:0 5px;font-size:10px;line-height:1.7}
+.practice-video-choice-copy {display:grid;gap:4px;min-width:0}
+.practice-video-choice-copy small {font-size:10px;font-weight:600;letter-spacing:.02em;color:var(--action-dark)}
+.practice-video-choice-copy strong {font-family:var(--font-head);font-size:16px;font-weight:500;line-height:1.35}
+.practice-video-selected {display:none;font-size:10px;font-weight:600;color:var(--action-dark)}
+.practice-video-choice[aria-pressed="true"] .practice-video-selected {display:block}
+@media (min-width:960px) {.practice-videos-layout {grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:32px}}
+@media (min-width:640px) and (max-width:959px) {.practice-video-playlist {grid-template-columns:repeat(2,minmax(0,1fr))}.practice-video-thumb {flex-basis:88px}}
+@media (max-width:639px) {
+  #practice-videos {padding:36px 0}
+  .practice-videos-heading {gap:10px;margin-bottom:22px}
+  .practice-video-stage {border-radius:16px}
+  .practice-video-play {width:54px;height:54px}
+  .practice-video-caption {gap:10px;margin-top:14px}
+  #practice-videos .practice-video-caption h3 {font-size:19px}
+  .practice-video-choice {gap:14px;padding:10px;min-height:88px}
+  .practice-video-thumb {flex-basis:96px}
+  .practice-video-choice-copy strong {font-size:15px}
+}
+
 /* ---------- Hearing aids ---------- */
 #hearing-aids {background:var(--tint);padding:52px 0}
 .ha-heading {max-width:760px;margin-bottom:32px}
@@ -844,6 +898,53 @@ section[id]{scroll-margin-top:calc(var(--header-h) + 16px)}
       <img class="hero-photo" src="https://files.leadconnectorhq.com/file/6b12dac39ae4244c85380cdc/team-photo.jpg" width="1402" height="1122"
            alt="Group portrait outside Family Hearing Practice" fetchpriority="high" decoding="async">
     </figure>
+  </div>
+</section>
+
+
+<!-- ================= PRACTICE VIDEOS: AFTER HERO ================= -->
+<section class="section practice-videos" id="practice-videos" aria-labelledby="practice-videos-title">
+  <div class="container">
+    <div class="practice-videos-heading">
+      <p class="practice-videos-eyebrow">A FEW MOMENTS WITH OUR TEAM</p>
+      <h2 id="practice-videos-title">A Little Clarity,<br><em>From Our Team</em></h2>
+      <p>Get to know our approach through four short videos about hearing changes, evaluations, and hearing aid options.</p>
+    </div>
+    <div class="practice-videos-layout">
+      <div class="practice-video-feature">
+        <div class="practice-video-stage">
+          <video id="practice-video-player" controls playsinline preload="none" poster="https://vid.hellonetcdn.com/vid/tx/southlakehellonation/biz/txsolake26_1_vid3_iwd1.jpg" aria-labelledby="practice-video-current-title" aria-describedby="practice-video-help">
+            <source src="https://vid.hellonetcdn.com/vid/tx/southlakehellonation/biz/txsolake26_1_vid3_iwd_xlrg_univ.mp4" type="video/mp4">
+            <track kind="captions" srclang="en" label="English">
+            Your browser does not support video. <a href="https://vid.hellonetcdn.com/vid/tx/southlakehellonation/biz/txsolake26_1_vid3_iwd_xlrg_univ.mp4">Open the featured video</a>.
+          </video>
+          <button class="practice-video-play" type="button" aria-label="Play: Why a hearing test matters"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5v14l11-7z" fill="currentColor"/></svg></button>
+        </div>
+        <div class="practice-video-caption"><span class="practice-video-number" aria-hidden="true">01 / 04</span><h3 id="practice-video-current-title">Why a hearing test matters</h3></div>
+        <p class="practice-video-help" id="practice-video-help">Choose a topic, then press play. English captions and a transcript are available.</p>
+        <p class="practice-video-status" role="status" aria-live="polite"></p>
+        <details class="practice-video-transcript"><summary>Read video transcript<svg class="icon" aria-hidden="true"><use href="#i-chev"/></svg></summary><p>High-quality hearing aids are programmed based on your specific hearing loss, and that requires a comprehensive hearing test. A hearing test typically takes about 30 minutes and includes simple listening exercises to see how well you hear different sounds and speech. These results help guide recommendations so that your hearing aids are tailored to your unique needs and daily environments. [outro music]</p></details>
+        <a class="practice-video-direct" href="https://vid.hellonetcdn.com/vid/tx/southlakehellonation/biz/txsolake26_1_vid3_iwd_xlrg_univ.mp4" target="_blank" rel="noopener">Open this video in a new tab<span class="sr-only"> (opens in a new tab)</span></a>
+      </div>
+      <div class="practice-video-playlist" role="group" aria-label="Choose one of four practice videos">
+        <button type="button" class="practice-video-choice" data-video-index="0" aria-pressed="true" aria-controls="practice-video-player">
+          <span class="practice-video-thumb"><img src="https://vid.hellonetcdn.com/vid/tx/southlakehellonation/biz/txsolake26_1_vid3_iwd1.jpg" alt="" width="160" height="90" loading="lazy"><span aria-hidden="true">01</span></span>
+          <span class="practice-video-choice-copy"><small>Hearing evaluations</small><strong>Why a hearing test matters</strong><span class="practice-video-selected">Selected <span aria-hidden="true">↗</span></span></span>
+        </button>
+        <button type="button" class="practice-video-choice" data-video-index="1" aria-pressed="false" aria-controls="practice-video-player">
+          <span class="practice-video-thumb"><img src="https://vid.hellonetcdn.com/vid/tx/southlakehellonation/biz/txsolake26_1_vid2_iwd1.jpg" alt="" width="160" height="90" loading="lazy"><span aria-hidden="true">02</span></span>
+          <span class="practice-video-choice-copy"><small>Everyday listening</small><strong>Recognizing changes in your hearing</strong><span class="practice-video-selected">Selected <span aria-hidden="true">↗</span></span></span>
+        </button>
+        <button type="button" class="practice-video-choice" data-video-index="2" aria-pressed="false" aria-controls="practice-video-player">
+          <span class="practice-video-thumb"><img src="https://vid.hellonetcdn.com/vid/tx/southlakehellonation/biz/txsolake26_1_vid1_iwd1.jpg" alt="" width="160" height="90" loading="lazy"><span aria-hidden="true">03</span></span>
+          <span class="practice-video-choice-copy"><small>Options &amp; cost</small><strong>What shapes hearing aid cost?</strong><span class="practice-video-selected">Selected <span aria-hidden="true">↗</span></span></span>
+        </button>
+        <button type="button" class="practice-video-choice" data-video-index="3" aria-pressed="false" aria-controls="practice-video-player">
+          <span class="practice-video-thumb"><img src="https://vid.hellonetcdn.com/vid/tx/southlakehellonation/biz/txsolake26_1_vid4_iwd1.jpg" alt="" width="160" height="90" loading="lazy"><span aria-hidden="true">04</span></span>
+          <span class="practice-video-choice-copy"><small>Device choices</small><strong>Prescription and over-the-counter hearing aids</strong><span class="practice-video-selected">Selected <span aria-hidden="true">↗</span></span></span>
+        </button>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -1470,6 +1571,57 @@ document.addEventListener("DOMContentLoaded", function () {
     map.on("error", function () { if (!map.loaded()) unavailable(); });
   } catch (error) { unavailable(); }
 });
+</script>
+
+<script type="application/json" id="practice-video-data">[{"title": "Why a hearing test matters", "topic": "Hearing evaluations", "src": "https://vid.hellonetcdn.com/vid/tx/southlakehellonation/biz/txsolake26_1_vid3_iwd_xlrg_univ.mp4", "poster": "https://vid.hellonetcdn.com/vid/tx/southlakehellonation/biz/txsolake26_1_vid3_iwd1.jpg", "captions": "WEBVTT \n\n00:00:00.319 --> 00:00:01.558\n High-quality hearing aids\n\n00:00:01.599 --> 00:00:03.539\n  are programmed based on your specific\n\n00:00:03.619 --> 00:00:05.359\n  hearing loss, and that requires\n\n00:00:05.419 --> 00:00:07.000\n  a comprehensive hearing test.\n\n00:00:07.599 --> 00:00:08.960\n  A hearing test typically takes\n\n00:00:09.058 --> 00:00:10.900\n  about 30 minutes and includes\n\n00:00:10.939 --> 00:00:12.618\n  simple listening exercises\n\n00:00:12.739 --> 00:00:14.798\n  to see how well you hear different sounds\n\n00:00:14.919 --> 00:00:17.039\n  and speech. These results\n\n00:00:17.138 --> 00:00:18.559\n  help guide recommendations\n\n00:00:18.939 --> 00:00:20.420\n  so that your hearing aids are tailored\n\n00:00:20.439 --> 00:00:22.179\n  to your unique needs and daily\n\n00:00:22.219 --> 00:00:22.978\n  environments. \n\n00:00:23.458 --> 00:00:25.818\n [outro music]\n\n", "transcript": "High-quality hearing aids are programmed based on your specific hearing loss, and that requires a comprehensive hearing test. A hearing test typically takes about 30 minutes and includes simple listening exercises to see how well you hear different sounds and speech. These results help guide recommendations so that your hearing aids are tailored to your unique needs and daily environments. [outro music]"}, {"title": "Recognizing changes in your hearing", "topic": "Everyday listening", "src": "https://vid.hellonetcdn.com/vid/tx/southlakehellonation/biz/txsolake26_1_vid2_iwd_xlrg_univ.mp4", "poster": "https://vid.hellonetcdn.com/vid/tx/southlakehellonation/biz/txsolake26_1_vid2_iwd1.jpg", "captions": "WEBVTT \n\n00:00:00.379 --> 00:00:01.959\n One of the earliest signs of hearing\n\n00:00:02.019 --> 00:00:03.579\n  loss is not necessarily\n\n00:00:03.619 --> 00:00:05.379\n  that things are quieter, but that\n\n00:00:05.419 --> 00:00:07.940\n  they're less clear. People will often\n\n00:00:08.079 --> 00:00:10.339\n  say, \"I can hear you, but I can't understand\n\n00:00:10.380 --> 00:00:12.698\n  what you're saying,\" or, \"I turn the TV\n\n00:00:12.798 --> 00:00:14.958\n  up, but I still miss some of the dialogue.\"\n\n00:00:15.579 --> 00:00:17.478\n  Over time, this lack of clarity\n\n00:00:17.559 --> 00:00:19.260\n  can lead people to avoid social\n\n00:00:19.318 --> 00:00:20.678\n  situations like going out\n\n00:00:20.719 --> 00:00:22.439\n  to eat, spending time with family,\n\n00:00:22.859 --> 00:00:24.618\n  or being in groups because it\n\n00:00:24.658 --> 00:00:26.798\n  becomes harder to follow conversations.\n\n00:00:27.420 --> 00:00:29.179\n  When hearing loss starts to negatively\n\n00:00:29.278 --> 00:00:31.039\n  affect your quality of life, that's\n\n00:00:31.059 --> 00:00:32.579\n  when it's time to consider treatment\n\n00:00:32.679 --> 00:00:33.959\n  options like hearing aids. \n\n00:00:34.539 --> 00:00:37.058\n [outro music]\n\n", "transcript": "One of the earliest signs of hearing loss is not necessarily that things are quieter, but that they're less clear. People will often say, \"I can hear you, but I can't understand what you're saying,\" or, \"I turn the TV up, but I still miss some of the dialogue.\" Over time, this lack of clarity can lead people to avoid social situations like going out to eat, spending time with family, or being in groups because it becomes harder to follow conversations. When hearing loss starts to negatively affect your quality of life, that's when it's time to consider treatment options like hearing aids. [outro music]"}, {"title": "What shapes hearing aid cost?", "topic": "Options & cost", "src": "https://vid.hellonetcdn.com/vid/tx/southlakehellonation/biz/txsolake26_1_vid1_iwd_xlrg_univ.mp4", "poster": "https://vid.hellonetcdn.com/vid/tx/southlakehellonation/biz/txsolake26_1_vid1_iwd1.jpg", "captions": "WEBVTT \n\n00:00:00.219 --> 00:00:01.679\n The cost of hearing aids really\n\n00:00:01.719 --> 00:00:03.698\n  depends on the level of technology.\n\n00:00:04.118 --> 00:00:05.419\n  The higher the technology,\n\n00:00:05.778 --> 00:00:07.459\n  the better you're gonna hear in extremely\n\n00:00:07.559 --> 00:00:08.819\n  noisy situations\n\n00:00:09.038 --> 00:00:10.960\n  like restaurants or group settings.\n\n00:00:11.558 --> 00:00:13.339\n  The right hearing aid for you depends\n\n00:00:13.398 --> 00:00:15.400\n  on your lifestyle, your specific\n\n00:00:15.460 --> 00:00:17.879\n  hearing loss, and your overall goals.\n\n00:00:17.920 --> 00:00:19.679\n  And just as important, having\n\n00:00:19.719 --> 00:00:21.118\n  a professional properly\n\n00:00:21.239 --> 00:00:22.620\n  fit and program your hearing\n\n00:00:22.679 --> 00:00:24.059\n  aids ensures you get the\n\n00:00:24.100 --> 00:00:25.678\n  best possible outcome\n\n00:00:25.719 --> 00:00:27.719\n  and the most value for your investment.\n\n00:00:28.518 --> 00:00:31.638\n [outro music]\n\n", "transcript": "The cost of hearing aids really depends on the level of technology. The higher the technology, the better you're gonna hear in extremely noisy situations like restaurants or group settings. The right hearing aid for you depends on your lifestyle, your specific hearing loss, and your overall goals. And just as important, having a professional properly fit and program your hearing aids ensures you get the best possible outcome and the most value for your investment. [outro music]"}, {"title": "Prescription and over-the-counter hearing aids", "topic": "Device choices", "src": "https://vid.hellonetcdn.com/vid/tx/southlakehellonation/biz/txsolake26_1_vid4_iwd_xlrg_univ.mp4", "poster": "https://vid.hellonetcdn.com/vid/tx/southlakehellonation/biz/txsolake26_1_vid4_iwd1.jpg", "captions": "WEBVTT \n\n00:00:00.239 --> 00:00:01.679\n Over-the-counter hearing aids\n\n00:00:01.719 --> 00:00:03.278\n  are designed for a more general\n\n00:00:03.619 --> 00:00:05.459\n  mild to moderate high-frequency\n\n00:00:05.559 --> 00:00:07.759\n  hearing loss, and they're not customized\n\n00:00:07.839 --> 00:00:09.239\n  for your specific needs.\n\n00:00:09.739 --> 00:00:11.320\n  They also don't come with professional\n\n00:00:11.439 --> 00:00:12.900\n  programming or ongoing\n\n00:00:13.019 --> 00:00:15.060\n  support. Prescription hearing\n\n00:00:15.099 --> 00:00:16.839\n  aids, on the other hand, are fit by\n\n00:00:16.879 --> 00:00:18.399\n  a licensed audiologist\n\n00:00:18.440 --> 00:00:19.899\n  and programmed specifically\n\n00:00:19.958 --> 00:00:21.798\n  for your hearing loss. They\n\n00:00:21.839 --> 00:00:23.219\n  can also be adjusted over\n\n00:00:23.298 --> 00:00:24.978\n  time based on your preferences,\n\n00:00:25.399 --> 00:00:26.859\n  your lifestyle, and how you're\n\n00:00:26.920 --> 00:00:28.500\n  hearing in different environments.\n\n00:00:28.879 --> 00:00:32.500\n [upbeat music]\n\n", "transcript": "Over-the-counter hearing aids are designed for a more general mild to moderate high-frequency hearing loss, and they're not customized for your specific needs. They also don't come with professional programming or ongoing support. Prescription hearing aids, on the other hand, are fit by a licensed audiologist and programmed specifically for your hearing loss. They can also be adjusted over time based on your preferences, your lifestyle, and how you're hearing in different environments. [upbeat music]"}]</script>
+<script>
+(function () {
+  var root = document.getElementById('practice-videos');
+  if (!root) return;
+  var videos = JSON.parse(document.getElementById('practice-video-data').textContent);
+  var player = root.querySelector('video');
+  var play = root.querySelector('.practice-video-play');
+  var title = root.querySelector('#practice-video-current-title');
+  var status = root.querySelector('.practice-video-status');
+  var track = player.querySelector('track');
+  var choices = root.querySelectorAll('[data-video-index]');
+  var captionUrl = null;
+  function captions(video) {
+    if (captionUrl) URL.revokeObjectURL(captionUrl);
+    captionUrl = URL.createObjectURL(new Blob([video.captions], {type:'text/vtt'}));
+    track.src = captionUrl;
+  }
+  captions(videos[0]);
+  play.addEventListener('click', function () {
+    var attempt = player.play();
+    if (attempt && attempt.catch) attempt.catch(function () { status.textContent = 'Unable to play here. Use the link below to open this video.'; });
+  });
+  player.addEventListener('play', function () { play.hidden = true; status.textContent = ''; });
+  player.addEventListener('ended', function () { play.hidden = false; });
+  player.addEventListener('error', function () { status.textContent = 'Unable to load this video. Use the link below to open it in a new tab.'; });
+  choices.forEach(function (button) {
+    button.addEventListener('click', function () {
+      if (button.getAttribute('aria-pressed') === 'true') return;
+      var index = Number(button.getAttribute('data-video-index'));
+      var video = videos[index];
+      player.pause();
+      player.querySelector('source').src = video.src;
+      player.poster = video.poster;
+      captions(video);
+      player.load();
+      title.textContent = video.title;
+      play.hidden = false;
+      play.setAttribute('aria-label', 'Play: ' + video.title);
+      root.querySelector('.practice-video-number').textContent = String(index + 1).padStart(2, '0') + ' / 04';
+      root.querySelector('.practice-video-transcript').open = false;
+      root.querySelector('.practice-video-transcript p').textContent = video.transcript;
+      root.querySelector('.practice-video-direct').href = video.src;
+      player.querySelector('a').href = video.src;
+      choices.forEach(function (choice) { choice.setAttribute('aria-pressed', String(choice === button)); });
+      status.textContent = 'Selected: ' + video.title + '. Press play to watch.';
+    });
+  });
+})();
 </script>
 </body>
 </html>

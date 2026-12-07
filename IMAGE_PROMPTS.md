@@ -203,3 +203,7 @@ The user explicitly approved removing Request an Appointment December 7, 2026. T
 ## Footer visual role
 
 The user approved retaining the supplied white practice logo against deep navy December 7, 2026. No new photography or generated image is required.
+
+## Practice video posters — December 8, 2026
+
+The four authentic practice-video posters come from the publisher’s playlist, not generated photography. Base https://vid.hellonetcdn.com/vid/tx/southlakehellonation/biz/ with filenames txsolake26_1_vid1_iwd1.jpg through txsolake26_1_vid4_iwd1.jpg. Use each as its matching clip’s poster and thumbnail. Preserve 16:9 framing; use empty alt on thumbnails because their buttons supply the topic names. No new image-generation prompt is required. The initial featured poster is source video 3, matching the hearing evaluation topic. The new section is immediately after the Hero.
