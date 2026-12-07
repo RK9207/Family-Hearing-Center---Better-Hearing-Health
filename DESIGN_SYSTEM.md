@@ -128,7 +128,7 @@ The user approved this compact portrait-led direction on December 5, 2026. The i
 
 The user requested four supporting profile cards on December 7, 2026. The following responsive treatment is an implementation choice awaiting review.
 
-- Place the cards within the Founder section, beneath a divider and the heading “More of Our Audiology Team.”
+- Place the cards within the Founder section, beneath a divider and the heading “Meet Our Audiologists.”
 - Use four columns at 1100 px and above, two columns from 640–1099 px, and one column below 640 px.
 - Give each white card a quiet border, 16 px corners, and a real clinic-site headshot. Desktop portraits are 128 × 160 px, with centered text beneath them.
 - On mobile, use an 84 × 105 px portrait beside left-aligned name, role, and short profile. Keep heads visible with a 20% vertical focal position.
