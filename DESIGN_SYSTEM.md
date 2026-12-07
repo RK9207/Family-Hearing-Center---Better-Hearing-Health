@@ -147,3 +147,14 @@ The user approved headline option 3, then requested a featured-card composition 
 - Use 18 px rounded corners, quiet borders, and subtle shadows. The large card has a pale-blue gradient, blue top edge, oversized decorative quotation mark, and 23–28 px Outfit text with the results/next-steps fragment emphasized in blue. Smaller cards use white surfaces and 15–16 px text. Put attribution below a divider.
 - Native full-review disclosures provide a 44 px summary target, visible focus, and “Read full review” / “Show excerpt” labels. Hide the excerpt while its full text is expanded. Preserve line breaks in the full transcription.
 - Retain the supplied Google reviews link in a centered outlined pill button. Use the full available button width on mobile.
+
+## Step 5 Hearing aid care pattern
+
+Direction approved December 7, 2026; implementation awaits visual approval.
+
+- Use warm ivory after white Reviews, with 52 px vertical padding (40 px below 640 px).
+- Set the navy Cormorant Garamond 600 title at 36–52 px with blue italic “Built Around You.” Add a small service eyebrow and short conditional introduction.
+- At 900 px and above, use 1.6fr/1fr columns separated by 48 px. Stack below 900 px. Use three numbered editorial rows with quiet dividers, navy Outfit headings and 15 px body text.
+- Give existing wearers a navy panel with 20 px corners, cream serif heading, white copy, sand icon/eyebrow, and a full-width blue pill booking button. Place the panel after the care list on mobile.
+- Native expandable device details retain a 52 px summary target, keyboard behavior, visible focus, and a rotating chevron. Keep the non-cure and variable-benefit note visible below the layout.
+- Remove the large image placeholder. Authentic fitting photography may be reconsidered with the user if a suitable source becomes available.

@@ -106,3 +106,9 @@ The user selected “Patient Stories, in Their Own Words” on December 7, 2026,
 Use 4.9/5 with a smaller /5 and “600+ Google reviews” for the Flower Mound rating summary. Preserve the screenshot figure of 655 in the research as source provenance, and check the current listing before publication.
 
 Use exact source fragments with ellipses for omissions. Five longer reviews have native “Read full review” disclosures that expose the complete transcription. Shannon Primer’s short review is shown in full. Preserve original spelling, punctuation, and line breaks in full quotations, including Peter’s “kinr” and James’s “the. best.” Keep attribution and five-star individual ratings with each review, and retain “Read all our Google reviews” with the supplied destination. The featured-card section was approved and locked December 7, 2026.
+
+## Step 5 Hearing aid care implementation
+
+The user approved “Hearing Aid Care, Built Around You” and the compact direction December 7, 2026. The implementation awaits visual approval and lock.
+
+Consolidate the source-backed five-stage pathway into three visitor-facing stages: Find the right fit; Make the sound yours; Keep getting support. Retain evaluation-led selection, personalized fitting/programming, follow-up fine-tuning, changing hearing needs, cleaning, troubleshooting, repairs, and guidance on using/caring for devices. Place existing-wearer discomfort and performance concerns in a prominent panel with “Book a hearing aid check,” preserving the original booking URL and data-book hook. The native styles/features disclosure retains BTE, RIC, ITE and ITC options, conditional listening benefits, wireless connectivity, rechargeability, smartphone controls, discreet designs, environment settings, and the source-backed four-to-six-year lifespan with proper care. Keep the no-cure and variable-benefit qualifications visible outside the disclosure. No guarantee, brand, pricing, or insurance claim is added.

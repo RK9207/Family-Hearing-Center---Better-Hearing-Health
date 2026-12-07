@@ -418,33 +418,49 @@ section[id]{scroll-margin-top:calc(var(--header-h) + 16px)}
 }
 
 /* ---------- Hearing aids ---------- */
-.ha-grid{display:grid;gap:36px}
-@media (min-width:960px){.ha-grid{grid-template-columns:5fr 7fr;gap:64px;align-items:start}}
-.ph-ha{aspect-ratio:4/5}
-@media (min-width:960px){.ha-media{position:sticky;top:calc(var(--header-h) + 24px)}}
-@media (max-width:959px){.ph-ha{aspect-ratio:3/2}}
-.journey{list-style:none;margin:28px 0 0;padding:0;display:grid;gap:18px;counter-reset:j}
-.journey li{position:relative;padding-left:48px;counter-increment:j}
-.journey li::before{
-  content:counter(j);position:absolute;left:0;top:0;width:32px;height:32px;border-radius:50%;
-  display:grid;place-items:center;border:2px solid var(--blue);color:var(--action-dark);
-  font-family:var(--font-head);font-weight:700;font-size:15px;
+#hearing-aids {background:var(--tint);padding:52px 0}
+.ha-heading {max-width:760px;margin-bottom:32px}
+.ha-eyebrow {margin:0 0 12px;font-size:12px;line-height:1.5;font-weight:700;letter-spacing:.1em;color:var(--action-dark)}
+#hearing-aids h2 {font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;font-size:clamp(2.25rem,2rem + 1.5vw,3.25rem);line-height:1.05;color:#142F40}
+#hearing-aids h2 em {color:var(--action-dark)}
+.ha-intro {margin:18px 0 0;font-size:16px;line-height:1.7;max-width:70ch}
+.ha-layout {display:grid;gap:28px;align-items:start}
+.ha-care {min-width:0}
+.ha-stages {margin:0;padding:0;list-style:none;counter-reset:ha}
+.ha-stages li {display:flex;gap:18px;padding:20px 0;border-top:1px solid var(--border);counter-increment:ha}
+.ha-stages li::before {content:"0" counter(ha);flex-shrink:0;font-family:var(--font-head);font-size:19px;line-height:1.4;font-weight:600;color:var(--action-dark)}
+#hearing-aids .ha-stages h3 {font-size:21px;color:#142F40;font-weight:600;line-height:1.3;margin:0 0 6px}
+.ha-stages p {margin:0;font-size:15px;line-height:1.65}
+.ha-details {border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
+.ha-details summary {display:flex;align-items:center;justify-content:space-between;gap:16px;list-style:none;min-height:52px;padding:12px 0;color:var(--action-dark);font-size:14px;font-weight:600;cursor:pointer}
+.ha-details summary::-webkit-details-marker {display:none}
+.ha-details summary .icon {width:18px;height:18px;flex-shrink:0}
+.ha-details[open] summary .icon {transform:rotate(180deg)}
+.ha-details-body {padding:4px 0 18px 42px;font-size:14px;line-height:1.65}
+.ha-details-body h4 {margin:12px 0 6px;font-family:var(--font-head);font-size:17px;color:#142F40}
+.ha-details-body p {margin:0 0 12px}
+.ha-details-body ul {padding-left:20px;margin:10px 0 16px}
+.ha-details-body li + li {margin-top:7px}
+.ha-details-body .ha-lifespan {margin-bottom:0}
+.ha-existing {padding:30px;border-radius:20px;background:#142F40;color:#fff;box-shadow:0 10px 26px rgba(20,47,64,.08)}
+.ha-existing-icon {display:grid;place-items:center;width:44px;height:44px;border:1px solid #68818F;border-radius:50%;color:#E8C78C;margin-bottom:20px}
+.ha-existing-icon .icon {width:24px;height:24px}
+.ha-panel-eyebrow {font-size:10px;line-height:1.6;letter-spacing:.08em;font-weight:600;color:#E8C78C;margin:0 0 10px}
+#hearing-aids .ha-existing h3 {color:#fff;font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;font-size:36px;line-height:1.05;margin:0 0 18px}
+.ha-existing > p:not(.ha-panel-eyebrow) {font-size:14px;line-height:1.7;margin:0 0 16px}
+.ha-existing .btn {width:100%;font-size:14px;min-height:48px;margin-top:6px;border-radius:999px;border:1px solid #86BDE0}
+#hearing-aids .ha-note {font-size:12px;line-height:1.65;color:var(--muted);margin:24px 0 0;max-width:90ch}
+@media (min-width:900px) {.ha-layout {grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:48px}}
+@media (max-width:639px) {
+  #hearing-aids {padding:40px 0}
+  .ha-heading {margin-bottom:24px}
+  .ha-eyebrow {font-size:10px}
+  .ha-intro {font-size:15px}
+  .ha-stages li {gap:14px;padding:18px 0}
+  #hearing-aids .ha-stages h3 {font-size:20px}
+  .ha-details-body {padding-left:0}
+  .ha-existing {padding:26px}
 }
-.journey strong{display:block;font-family:var(--font-head);font-weight:600;font-size:1.12rem;color:var(--brown);line-height:1.3;margin-bottom:2px}
-.journey p{margin:0;font-size:16px}
-.subhead{margin-top:36px;font-family:var(--font-head);font-weight:600;font-size:1.2rem;color:var(--brown)}
-.chips{list-style:none;margin:14px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:10px}
-.chips li{padding:8px 14px;border-radius:999px;background:var(--white);border:1px solid var(--border);font-size:15px;font-weight:500;line-height:1.35}
-.ha-note{margin-top:18px;font-size:15px;color:var(--muted)}
-.callout{
-  margin-top:32px;padding:24px;border-radius:var(--r-card);background:var(--pale);border:1px solid var(--pale-border);
-  display:grid;grid-template-columns:auto 1fr;gap:16px;align-items:start;
-}
-.callout-icon{width:44px;height:44px;border-radius:50%;background:var(--white);display:grid;place-items:center;color:var(--action)}
-.callout-icon .icon{width:22px;height:22px}
-.callout h3{font-size:1.25rem;margin-bottom:8px}
-.callout p{font-size:16px}
-.callout .callout-link{display:inline-flex;align-items:center;gap:8px;margin-top:12px;font-weight:600;min-height:44px}
 
 /* ---------- Owner ---------- */
 #about {background:var(--tint);padding:48px 0}
@@ -1056,62 +1072,47 @@ Roger the roofer”</p></blockquote>
 
 <!-- ================= 6. HEARING AID CARE ================= -->
 <section class="section" id="hearing-aids" aria-labelledby="ha-title">
-  <div class="container ha-grid">
-    <div class="ha-media">
-      <figure class="ph ph-ha" data-placeholder="IMG-HEARINGAID-01" role="img" aria-label="Image placeholder: audiologist fitting or adjusting a hearing aid for a patient">
-        <svg class="ph-icon" aria-hidden="true"><use href="#i-photo"/></svg>
-        <figcaption class="ph-label"><strong>IMG-HEARINGAID-01</strong>Audiologist fitting or fine-tuning a behind-the-ear / receiver-in-canal hearing aid on an adult patient. 4:5 desktop, 3:2 mobile.</figcaption>
-      </figure>
+  <div class="container">
+    <div class="ha-heading">
+      <p class="ha-eyebrow">PERSONALIZED FITTING · ONGOING SUPPORT</p>
+      <h2 id="ha-title">Hearing Aid Care,<br><em>Built Around You</em></h2>
+      <p class="ha-intro">If your evaluation shows hearing aids may help, we’ll guide you through your options and stay involved after the fitting—with care shaped around your hearing and everyday life.</p>
     </div>
-
-    <div>
-      <h2 id="ha-title">Support for new hearing aids, and the ones you already wear</h2>
-      <p class="section-intro">If your results show that hearing aids may help, your audiologist guides you through the options and stays involved after the fitting. The aim is a device that suits your hearing, your lifestyle, and the places where listening is hardest for you.</p>
-
-      <ol class="journey">
-        <li>
-          <strong>A recommendation based on your evaluation</strong>
-          <p>Your hearing results and lifestyle needs guide which styles and features make sense, from behind-the-ear and receiver-in-canal designs to custom in-the-ear and in-the-canal models.</p>
-        </li>
-        <li>
-          <strong>Personalized fitting and programming</strong>
-          <p>Settings are tailored to your hearing so your devices are set up around your needs from the start.</p>
-        </li>
-        <li>
-          <strong>Adjustments as your needs change</strong>
-          <p>Follow-up fine-tuning helps with comfort and sound as you get used to the devices and as your hearing changes over time.</p>
-        </li>
-        <li>
-          <strong>Cleaning, troubleshooting, and repairs</strong>
-          <p>Hearing aids need regular care. Ongoing maintenance helps keep yours working the way they should.</p>
-        </li>
-        <li>
-          <strong>Education and ongoing support</strong>
-          <p>Learn how to use and care for your devices, including features such as rechargeable batteries and smartphone controls.</p>
-        </li>
-      </ol>
-
-      <p class="subhead">Depending on your hearing and the device, modern hearing aids can offer:</p>
-      <ul class="chips">
-        <li>Clearer speech in conversation</li>
-        <li>Better hearing in noisy places</li>
-        <li>Wireless connection to phones and TVs</li>
-        <li>Less listening fatigue</li>
-        <li>Rechargeable options</li>
-        <li>Comfortable, discreet designs</li>
-        <li>Settings for different environments</li>
-      </ul>
-      <p class="ha-note">Hearing aids don’t cure hearing loss, but they can make hearing and communication easier. With proper care, most last about four to six years.</p>
-
-      <div class="callout">
-        <span class="callout-icon" aria-hidden="true"><svg class="icon"><use href="#i-ear"/></svg></span>
-        <div>
-          <h3>Already wear hearing aids?</h3>
-          <p>We work with patients who already have hearing aids. Book a visit if yours feel uncomfortable, aren’t helping the way they used to, or need cleaning or repair. Regular hearing evaluations also track changes in your hearing so your devices can keep up.</p>
-          <a class="callout-link" href="https://myhearingportal.com/?clinic=P2FwaUtleT1Fa3NNbHhqaDZubkEmY2xpbmljTmFtZT1UWF9maHA==" target="_blank" rel="noopener" data-book aria-haspopup="dialog">Book a hearing aid check</a>
-        </div>
+    <div class="ha-layout">
+      <div class="ha-care">
+        <ol class="ha-stages">
+          <li><div><h3>Find the right fit</h3><p>Your hearing results, lifestyle, and the places you find difficult to hear guide the choice of device and features.</p></div></li>
+          <li><div><h3>Make the sound yours</h3><p>Personalized fitting and programming tailor the settings to your hearing. Follow-up fine-tuning helps with comfort and sound as you adjust.</p></div></li>
+          <li><div><h3>Keep getting support</h3><p>Get help with cleaning, troubleshooting, repairs, and adjustments as your hearing changes. We’ll also show you how to use and care for your devices.</p></div></li>
+        </ol>
+        <details class="ha-details">
+          <summary>Explore hearing aid styles and features<svg class="icon" aria-hidden="true"><use href="#i-chev"/></svg></summary>
+          <div class="ha-details-body">
+            <h4>A style that suits your needs</h4>
+            <p>Options include behind-the-ear and receiver-in-canal designs, along with custom in-the-ear and in-the-canal models. Your audiologist helps you understand which may suit your hearing and preferences.</p>
+            <h4>Features for everyday listening</h4>
+            <p>Depending on your hearing and the device, modern hearing aids can offer:</p>
+            <ul>
+              <li>Clearer speech in conversation and better hearing in noisy places</li>
+              <li>Wireless connection to phones and TVs</li>
+              <li>Less listening fatigue</li>
+              <li>Rechargeable options and smartphone controls, with guidance on using them</li>
+              <li>Comfortable, discreet designs and settings for different environments</li>
+            </ul>
+            <p class="ha-lifespan">With proper care, most hearing aids last about four to six years.</p>
+          </div>
+        </details>
       </div>
+      <aside class="ha-existing" aria-labelledby="ha-existing-title">
+        <span class="ha-existing-icon" aria-hidden="true"><svg class="icon"><use href="#i-ear"/></svg></span>
+        <p class="ha-panel-eyebrow">HERE FOR THE ONES YOU HAVE, TOO</p>
+        <h3 id="ha-existing-title">Already wear<br>hearing aids?</h3>
+        <p>If yours feel uncomfortable, aren’t helping the way they used to, or need cleaning or repair, we can help.</p>
+        <p>Regular hearing evaluations also track changes in your hearing so your devices can keep up.</p>
+        <a class="btn btn-primary" href="https://myhearingportal.com/?clinic=P2FwaUtleT1Fa3NNbHhqaDZubkEmY2xpbmljTmFtZT1UWF9maHA==" target="_blank" rel="noopener" data-book aria-haspopup="dialog">Book a hearing aid check</a>
+      </aside>
     </div>
+    <p class="ha-note">Hearing aids don’t cure hearing loss, but they can make hearing and communication easier. Benefits vary with your hearing and the device.</p>
   </div>
 </section>
 

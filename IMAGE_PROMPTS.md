@@ -66,7 +66,10 @@ This replaces the provisional hearing-test photograph and earlier Hero scene pro
 
 ## IMG-HEARINGAID-01 - Hearing aid care
 
-### Placeholder purpose
+### Current Step 5 status
+On December 7, 2026, the user approved a compact content-led treatment that removes the oversized IMG-HEARINGAID-01 placeholder. No replacement image is required for this implementation. The fitting-photo concepts below are retained as optional future directions, subject to user review.
+
+### Optional image purpose
 The image has to show that hearing aid care is hands-on, personal and ongoing: fitting, fine-tuning and help using the devices. Per DESIGN_SYSTEM.md, the image is secondary to the explanation and should only be used if it illustrates fit, use or adjustment. Any pictured device must accurately match what the copy discusses, which is behind-the-ear and receiver-in-canal styles. It also supports the existing-wearer callout, the idea that you can get help with the devices you have.
 
 ### Recommended source type
