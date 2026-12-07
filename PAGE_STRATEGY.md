@@ -134,3 +134,5 @@ The user explicitly requested removal of the “Read all our Google reviews” b
 | FAQ | Use “A Few Answers Before Your Visit,” six priority questions, six additional questions under a disclosure, and navy/pale-blue styling. Preserve every answer and the cost/insurance tracking-number route. | Direction approved December 7, 2026. The user approved and locked the complete FAQ section December 7, 2026. | index.html, PAGE_STRATEGY.md, CONTENT_DIRECTION.md, DESIGN_SYSTEM.md, IMAGE_PROMPTS.md |
 
 | Location | Use “Visit Us in Flower Mound,” warm ivory, a compact information panel, directions below the address, and the supplied OAP MapLibre map. Remove the optional photo placeholder. | Direction and OAP replacement approved December 7, 2026. Implementation awaits visual approval and lock. | index.html, PAGE_STRATEGY.md, CONTENT_DIRECTION.md, DESIGN_SYSTEM.md, IMAGE_PROMPTS.md |
+
+Location refinement requested December 7, 2026: label the map-card link “Open in Maps” and use a paper-plane icon for the “Get Directions” button beneath the address. Preserve both map destinations and the OAP setup.
