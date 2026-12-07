@@ -101,7 +101,7 @@ Use brief factual profiles beneath the founder introduction. Frame them as clini
 
 ## Step 5 Reviews implementation
 
-The user selected “Patient Stories, in Their Own Words” with the compact editorial quote direction on December 7, 2026. Lead with Peter Taurchini, Deb Bean, and Shannon Primer. Retain James Kluth, Krohn Family, and Roger Preble as the additional desktop/tablet reviews.
+The user selected “Patient Stories, in Their Own Words” on December 7, 2026, then requested a featured-card layout based on a supplied reference. Lead with Peter Taurchini, Deb Bean, and Shannon Primer. Feature Peter’s hearing-evaluation and next-steps review in the largest card. Retain James Kluth, Krohn Family, and Roger Preble under “Show 3 more reviews,” initially closed on desktop and mobile.
 
 Use 4.9/5 with a smaller /5 and “600+ Google reviews” for the Flower Mound rating summary. Preserve the screenshot figure of 655 in the research as source provenance, and check the current listing before publication.
 

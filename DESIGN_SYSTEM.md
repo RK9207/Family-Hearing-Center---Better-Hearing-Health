@@ -135,14 +135,15 @@ The user requested four supporting profile cards on December 7, 2026. The respon
 - Use navy Outfit names, action-blue roles, and 14 px Montserrat summaries. Include a practice-wide context line and a tracking-number link for Flower Mound provider availability.
 
 
-## Step 5 Reviews editorial pattern
+## Step 5 Reviews featured-card pattern
 
-The user approved headline option 3 and the compact editorial direction on December 7, 2026. The rebuilt section awaits visual approval.
+The user approved headline option 3, then requested a featured-card composition based on a supplied screenshot on December 7, 2026. The rebuilt section awaits visual approval.
 
 - Use a white surface after the locked ivory founder/team section, with 48 px section padding on desktop and 40 px on mobile.
 - Set “Patient Stories, in Their Own Words” in navy Cormorant Garamond 600 at approximately 32–48 px. Align the Google summary beside it where space allows and stack it below on smaller screens.
 - Display 4.9/5 with a half-sized denominator, golden stars, and 600+ Google reviews. Keep the Flower Mound context visible.
-- Use three quote columns at 1024 px and above, two from 640–1023 px, and one below 640 px. Show all six reviews on larger screens and the three priority reviews on mobile.
-- Use quiet top dividers, 16 px quote text on desktop and 15 px on mobile, and Google attribution beneath each quote. Let content determine review height.
+- At 800 px and above, place Peter Taurchini’s featured review in a 1.4fr left column spanning both rows, with Deb Bean and Shannon Primer in a 1fr right column. Stack the three below 800 px. Use 16 px gaps.
+- Place the remaining three reviews inside a native “Show 3 more reviews” disclosure, closed initially at every width. Change its label to “Show fewer reviews” while open. Expanded cards use three columns from 800 px and one below.
+- Use 18 px rounded corners, quiet borders, and subtle shadows. The large card has a pale-blue gradient, blue top edge, oversized decorative quotation mark, and 23–28 px Outfit text with the results/next-steps fragment emphasized in blue. Smaller cards use white surfaces and 15–16 px text. Put attribution below a divider.
 - Native full-review disclosures provide a 44 px summary target, visible focus, and “Read full review” / “Show excerpt” labels. Hide the excerpt while its full text is expanded. Preserve line breaks in the full transcription.
 - Retain the supplied Google reviews link in a centered outlined pill button. Use the full available button width on mobile.

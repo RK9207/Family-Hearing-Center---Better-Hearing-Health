@@ -524,11 +524,11 @@ section[id]{scroll-margin-top:calc(var(--header-h) + 16px)}
 .rating-scale {font-size:.5em}
 .rating-summary .stars svg {width:18px;height:18px}
 .rating-summary p {margin:4px 0 0;font-size:14px;line-height:1.5}
-.review-grid {display:grid;gap:26px 30px;margin-top:32px;align-items:start}
-.review-card {margin:0;padding:20px 0 0;border-top:1px solid var(--border);display:flex;flex-direction:column;gap:14px;min-width:0}
+.review-grid {display:grid;gap:16px;margin-top:30px;align-items:stretch}
+.review-card {margin:0;padding:24px;border:1px solid #D5DFE4;border-radius:18px;background:#fff;display:flex;flex-direction:column;gap:12px;min-width:0;box-shadow:0 8px 24px rgba(20,47,64,.035)}
 .review-card blockquote {margin:0;font-size:16px;line-height:1.65}
 .review-card blockquote p {margin:0}
-.review-card figcaption {display:flex;align-items:center;gap:10px;font-size:14px;line-height:1.5}
+.review-card figcaption {border-top:1px solid #D5DFE4;padding-top:14px;display:flex;align-items:center;gap:10px;font-size:14px;line-height:1.5}
 .review-card figcaption strong {display:block;font-weight:600;color:#142F40}
 .review-origin {display:block;font-size:12px;color:var(--muted)}
 .review-card .g-logo {width:18px;height:18px}
@@ -543,16 +543,36 @@ section[id]{scroll-margin-top:calc(var(--header-h) + 16px)}
 .review-card:has(.review-full[open]) > .review-excerpt {display:none}
 .reviews-foot {margin-top:28px;display:flex;justify-content:center}
 .reviews-foot .btn {border-radius:999px}
-@media (min-width:640px) {.review-grid {grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media (min-width:1024px) {.review-grid {grid-template-columns:repeat(3,minmax(0,1fr))}}
+.review-featured {position:relative;overflow:hidden;justify-content:center;padding:40px;background:linear-gradient(135deg,#E5F0F7,#F5F9FB);border-color:#BDCFDB;border-top:3px solid #6B9CB9}
+.review-featured::before {content:"”";position:absolute;right:22px;top:-35px;font:200px/1 Georgia,serif;color:rgba(20,47,64,.07);pointer-events:none}
+.review-featured > * {position:relative}
+.review-featured > .review-excerpt {font-family:var(--font-head);font-size:clamp(1.4rem,1.8vw,1.75rem);font-weight:500;line-height:1.45;color:#142F40}
+.review-featured .review-highlight {color:#126394;font-weight:600}
+.review-featured figcaption {border-color:#BDCFDB}
+.reviews-more {margin-top:20px}
+.reviews-more > summary {display:flex;align-items:center;gap:16px;min-height:44px;width:fit-content;padding:8px 16px;border:1px solid #BDCFDB;border-radius:999px;background:#F3F8FB;color:#126394;font-size:14px;font-weight:600;list-style:none;cursor:pointer}
+.reviews-more > summary::-webkit-details-marker {display:none}
+.reviews-more > summary::after {content:"+";display:grid;place-items:center;width:24px;height:24px;border-radius:50%;background:#E1EEF6;font-size:20px;line-height:1}
+.reviews-more[open] > summary::after {content:"−"}
+.reviews-more-close {display:none}
+.reviews-more[open] .reviews-more-open {display:none}
+.reviews-more[open] .reviews-more-close {display:inline}
+.reviews-more .review-grid {margin-top:20px}
+@media (min-width:800px) {
+  .review-grid-primary {grid-template-columns:minmax(0,1.4fr) minmax(0,1fr)}
+  .review-featured {grid-row:span 2}
+  .review-grid-extra {grid-template-columns:repeat(3,minmax(0,1fr))}
+}
 @media (max-width:639px) {
   #reviews {padding:40px 0}
   #reviews h2 {font-size:clamp(2rem,8vw,2.5rem)}
   .reviews-head {gap:20px}
   .rating-num {font-size:36px}
   .rating-summary p {font-size:13px}
-  .review-grid {margin-top:26px;gap:22px}
-  .review-card:nth-child(n+4) {display:none}
+  .review-grid {margin-top:26px;gap:14px}
+  .review-card {padding:22px}
+  .review-featured {padding:30px 24px}
+  .review-featured > .review-excerpt {font-size:23px}
   .review-card blockquote {font-size:15px}
   .review-full blockquote {font-size:14px}
   .reviews-foot .btn {width:100%}
@@ -923,10 +943,10 @@ section[id]{scroll-margin-top:calc(var(--header-h) + 16px)}
       </div>
     </div>
 
-    <div class="review-grid">
-      <figure class="review-card" data-review-source="R7">
+    <div class="review-grid review-grid-primary">
+      <figure class="review-card review-featured" data-review-source="R7">
         <span class="stars" role="img" aria-label="5 out of 5 stars"><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg></span>
-        <blockquote class="review-excerpt"><p>“I very much enjoyed my appointment at the Flower Mound location. … The audiologist did a great job explaining the results of my hearing evaluation and next steps. …”</p></blockquote>
+        <blockquote class="review-excerpt"><p>“I very much enjoyed my appointment at the Flower Mound location. … <span class="review-highlight">The audiologist did a great job explaining the results of my hearing evaluation and next steps.</span> …”</p></blockquote>
         <details class="review-full">
           <summary>
             <span class="review-open-label">Read full review<span class="sr-only"> by Peter Taurchini</span></span>
@@ -966,7 +986,10 @@ section[id]{scroll-margin-top:calc(var(--header-h) + 16px)}
           <span><strong>Shannon Primer</strong><span class="review-origin">Google review</span></span>
         </figcaption>
       </figure>
-
+    </div>
+    <details class="reviews-more">
+      <summary><span class="reviews-more-open">Show 3 more reviews</span><span class="reviews-more-close">Show fewer reviews</span></summary>
+      <div class="review-grid review-grid-extra">
       <figure class="review-card" data-review-source="R4">
         <span class="stars" role="img" aria-label="5 out of 5 stars"><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg></span>
         <blockquote class="review-excerpt"><p>“… Family is also pleased that I can hear them again without asking them to repeat themselves. …”</p></blockquote>
@@ -1020,7 +1043,8 @@ Roger the roofer”</p></blockquote>
           <span><strong>Roger Preble</strong><span class="review-origin">Google review</span></span>
         </figcaption>
       </figure>
-    </div>
+      </div>
+    </details>
 
     <div class="reviews-foot">
       <a class="btn btn-outline" href="https://www.google.com/search?q=family+hearing+practice&amp;rlz=1C1CHBD_enIN1092IN1158&amp;oq=family+hearing+Practice&amp;gs_lcrp=EgZjaHJvbWUqBggAEEUYOzIGCAAQRRg7MgYIARAjGCcyBwgCEAAYgAQyBwgDEAAYgAQyCAgEEAAYFhgeMggIBRAAGBYYHjIICAYQABgWGB4yCAgHEAAYFhgeMggICBAAGBYYHjIICAkQABgWGB7SAQk4NTA0ajBqMTWoAgiwAgE&amp;sourceid=chrome&amp;source=chrome.rb&amp;ie=UTF-8#lrd=0x864c2d5e0c146e0d:0x622de3cf6a6af62c,1,,,," target="_blank" rel="noopener">
