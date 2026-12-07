@@ -212,3 +212,5 @@ The user explicitly requested improving the header and making all navigation lin
 ## Simplified single-row header — December 8, 2026
 
 The user requested only four or five links and required navigation in the same line as the logo and CTAs. Supersede the eight-link/two-row desktop design with five links: Your Visit (#evaluation), Our Team (#about), Reviews (#reviews), FAQs (#faq), and Location (#location). Keep the logo, centered navigation, tracking-phone link and booking button in a single 84 px desktop row. Retain the accessible five-link menu below 1100 px, with tablet/mobile heights and existing menu/active-link behavior. All sections remain in the page; only header navigation is simplified. Preserve the booking widget and external-resource loading behavior.
+
+Header spacing refinement requested December 8, 2026: increase the desktop navigation gap from 2 px to 16 px, retaining the five-link single-row header and the existing mobile/tablet menu spacing.
