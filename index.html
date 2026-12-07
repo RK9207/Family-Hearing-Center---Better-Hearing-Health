@@ -610,7 +610,8 @@ section[id]{scroll-margin-top:calc(var(--header-h) + 16px)}
 .reviews-more[open] .reviews-more-close {display:inline}
 .reviews-more .review-grid {margin-top:20px}
 @media (min-width:800px) {
-  .review-grid-primary {grid-template-columns:repeat(3,minmax(0,1fr))}
+  .review-grid-primary {grid-template-columns:minmax(0,1.3fr) minmax(0,1fr)}
+  .review-grid-primary .review-featured {grid-row:span 2}
   .review-grid-extra {grid-template-columns:repeat(3,minmax(0,1fr))}
 }
 @media (max-width:639px) {
@@ -666,8 +667,14 @@ section[id]{scroll-margin-top:calc(var(--header-h) + 16px)}
 .testimonial-more[open] .testimonial-more-symbol::before {content:"−"}
 .testimonial-library {display:grid;gap:14px;margin-top:20px}
 .testimonial-note {font-size:14px;line-height:1.65;color:var(--muted);margin:20px 0 0}
-.written-reviews-heading {display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;border-top:1px solid #D5DFE4;padding-top:30px;margin-top:30px}
-#reviews .written-reviews-heading h3 {font-size:clamp(1.5rem,1.25rem + .7vw,1.9rem);color:#142F40;font-weight:500}
+.written-reviews-heading {display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:20px 28px;border-top:1px solid #D5DFE4;padding-top:36px;margin-top:32px}
+#reviews .written-reviews-heading h3 {grid-column:1/-1;font-family:"Cormorant Garamond",Georgia,serif;font-size:clamp(2rem,1.7rem + 1.2vw,2.9rem);line-height:1.15;color:#142F40;font-weight:600}
+.written-reviews-intro {margin:0;font-size:14px;line-height:1.7;color:var(--muted)}
+.written-reviews-heading .rating-summary {justify-self:end}
+.review-featured {justify-content:center;padding:44px 40px;background:linear-gradient(135deg,#E3F1FB,#F2F8FC);border-color:#BAD8EF;border-top:3px solid var(--blue)}
+.review-featured > .review-excerpt {font-family:var(--font-head);font-size:clamp(1.4rem,1.8vw,1.75rem);line-height:1.5;font-weight:500;color:#142F40}
+.review-featured figcaption {border-color:#C9DDEB}
+#reviews .review-card figcaption strong {color:var(--action-dark)}
 @media (min-width:960px) {.testimonial-layout {grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:32px}}
 @media (min-width:800px) {.testimonial-library {grid-template-columns:repeat(3,minmax(0,1fr))}.testimonial-library .testimonial-choice {flex-direction:column;align-items:stretch}.testimonial-library .testimonial-thumb {flex-basis:auto;width:100%}}
 @media (min-width:640px) and (max-width:959px) {.testimonial-shortlist {grid-template-columns:repeat(3,minmax(0,1fr))}.testimonial-label {grid-column:1/-1}.testimonial-shortlist .testimonial-choice {flex-direction:column;align-items:stretch}.testimonial-shortlist .testimonial-thumb {flex-basis:auto;width:100%}}
@@ -678,7 +685,10 @@ section[id]{scroll-margin-top:calc(var(--header-h) + 16px)}
   .testimonial-thumb {flex-basis:96px}
   .testimonial-choice strong {font-size:18px}
   .testimonial-more > summary {border-radius:16px}
-  .written-reviews-heading {gap:18px}
+  .written-reviews-heading {grid-template-columns:minmax(0,1fr);gap:18px}
+  .written-reviews-heading .rating-summary {justify-self:start}
+  .review-featured {padding:30px 24px}
+  .review-featured > .review-excerpt {font-size:23px}
 }
 
 /* ---------- FAQ ---------- */
@@ -1173,7 +1183,8 @@ section[id]{scroll-margin-top:calc(var(--header-h) + 16px)}
     </details>
     <p class="testimonial-note">Patient stories reflect individual experiences. Your care and results will depend on your needs.</p>
     <div class="written-reviews-heading">
-      <h3>Words from our Google reviews</h3>
+      <h3>Patient experiences at Family Hearing Practice</h3>
+      <p class="written-reviews-intro">Excerpts from Google reviews about hearing care at our Flower Mound office.</p>
       <!-- Source screenshots show 4.9 / 655. Recheck the Flower Mound Google listing before publication. -->
       <div class="rating-summary" role="group" aria-label="Google rating for our Flower Mound office">
         <svg class="g-logo" aria-hidden="true"><use href="#i-google"/></svg>
@@ -1185,7 +1196,7 @@ section[id]{scroll-margin-top:calc(var(--header-h) + 16px)}
       </div>
     </div>
     <div class="review-grid review-grid-primary">
-      <figure class="review-card" data-review-source="R7">
+      <figure class="review-card review-featured" data-review-source="R7">
         <span class="stars" role="img" aria-label="5 out of 5 stars"><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg></span>
         <blockquote class="review-excerpt"><p>“I very much enjoyed my appointment at the Flower Mound location. … The audiologist did a great job explaining the results of my hearing evaluation and next steps. …”</p></blockquote>
         <details class="review-full">
