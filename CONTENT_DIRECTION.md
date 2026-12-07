@@ -128,3 +128,7 @@ The user approved “Let’s Take the Next Step, Together” and the recommended
 ## Approved inline request-form removal
 
 The user explicitly approved removing Request an Appointment December 7, 2026. The final flow is Closing booking → Footer, with Book Appointment and Call Us as the conversion routes. Remove the inline iframe, its dedicated embed loader and unused form styles. Preserve the booking modal, tracking number and locked section content. Use 48 px closing-section bottom space on desktop and 32 px on mobile before Footer. This decision supersedes earlier inline-form retention and form-gap guidance.
+
+## Step 5 Footer refinement
+
+The user approved a compact deep-navy footer December 7, 2026. Preserve the white logo, Flower Mound address/hours, campaign tracking number, Visit Our Website and Privacy Policy destinations, and supplied copyright treatment. Add no headline, promise, or conversion button. The refined footer awaits visual approval.

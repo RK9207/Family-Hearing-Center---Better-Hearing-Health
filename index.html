@@ -696,18 +696,27 @@ section[id]{scroll-margin-top:calc(var(--header-h) + 16px)}
 }
 
 /* ---------- Footer ---------- */
-.site-footer{background:var(--brown);color:#F7F2EB;padding:48px 0 28px;font-size:15.5px}
-.site-footer a{color:#fff}
-.site-footer a:hover{color:#fff;text-decoration-thickness:2px}
-.site-footer :focus-visible{outline-color:#fff}
-.footer-grid{display:grid;gap:28px}
-@media (min-width:768px){.footer-grid{grid-template-columns:1.2fr 1fr 1fr;gap:40px}}
-.footer-logo img{height:76px;width:auto}
-.footer-col h2{font-size:1.1rem;color:#fff;margin-bottom:10px;font-weight:600}
-.footer-col address{font-style:normal;line-height:1.6}
-.footer-links{list-style:none;margin:0;padding:0;display:grid;gap:6px}
-.footer-links a{display:inline-flex;min-height:36px;align-items:center}
-.footer-bottom{margin-top:32px;padding-top:20px;border-top:1px solid rgba(255,255,255,.22);font-size:14px;color:#E9DFD3}
+.site-footer {background:#102735;color:#F7F2EB;padding:40px 0 24px;font-size:14px;line-height:1.65}
+.site-footer a {color:#fff}
+.site-footer a:hover {color:#fff;text-decoration-thickness:2px}
+.site-footer :focus-visible {outline-color:#fff;outline-offset:4px}
+.footer-grid {display:grid;gap:24px}
+@media (min-width:768px) {.footer-grid {grid-template-columns:1.2fr 1fr .8fr;gap:40px}}
+.footer-logo {display:inline-flex;align-items:center;min-height:44px}
+.footer-logo img {height:68px;width:auto;display:block}
+.footer-col h2 {font-size:17px;color:#fff;margin-bottom:8px;font-weight:600}
+.footer-col address {font-style:normal;line-height:1.7}
+.footer-col address a {display:inline-flex;align-items:center;min-height:44px}
+.footer-col p {font-size:13px;line-height:1.65;margin-bottom:0}
+.footer-links {list-style:none;margin:0;padding:0;display:grid;gap:2px}
+.footer-links a {display:inline-flex;min-height:44px;align-items:center}
+.footer-bottom {margin-top:24px;padding-top:18px;border-top:1px solid rgba(255,255,255,.2);font-size:12px;line-height:1.7;color:#DCE5EB}
+@media (max-width:639px) {
+  .site-footer {padding:30px 0 24px}
+  .footer-grid {gap:20px}
+  .footer-logo img {height:60px}
+  .footer-bottom {margin-top:20px;padding-top:16px}
+}
 
 /* ---------- Mobile sticky call ---------- */
 .mobile-call{display:none}

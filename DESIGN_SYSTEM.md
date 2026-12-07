@@ -180,3 +180,7 @@ The closing panel and adjacent form-gap adjustment were approved and locked Dece
 ## Approved inline request-form removal
 
 The user explicitly approved removing Request an Appointment December 7, 2026. The final flow is Closing booking → Footer, with Book Appointment and Call Us as the conversion routes. Remove the inline iframe, its dedicated embed loader and unused form styles. Preserve the booking modal, tracking number and locked section content. Use 48 px closing-section bottom space on desktop and 32 px on mobile before Footer. This decision supersedes earlier inline-form retention and form-gap guidance.
+
+## Step 5 Footer refinement
+
+Direction approved December 7, 2026; implementation awaits visual approval. Use deep navy #102735, cream/white copy, the existing white logo, three desktop columns at 768 px and above, and a compact mobile stack. Use 40 px top/24 px bottom padding on desktop and 30 px top/24 px bottom on mobile. Logo height is 68 px desktop and 60 px mobile. Office/site/policy links have at least 44 px hit targets and visible white focus outlines. Separate 12 px copyright text with a quiet top rule. Retain the existing body safe-area clearance for the mobile call bar. Preserve business details, destination URLs, and the supplied copyright token; verify its deployment substitution during final QA.

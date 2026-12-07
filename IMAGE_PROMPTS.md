@@ -199,3 +199,7 @@ The approved December 7, 2026 direction uses navy contrast, welcoming serif typo
 ## Approved inline request-form removal
 
 The user explicitly approved removing Request an Appointment December 7, 2026. The final flow is Closing booking → Footer, with Book Appointment and Call Us as the conversion routes. Remove the inline iframe, its dedicated embed loader and unused form styles. Preserve the booking modal, tracking number and locked section content. Use 48 px closing-section bottom space on desktop and 32 px on mobile before Footer. This decision supersedes earlier inline-form retention and form-gap guidance.
+
+## Footer visual role
+
+The user approved retaining the supplied white practice logo against deep navy December 7, 2026. No new photography or generated image is required.

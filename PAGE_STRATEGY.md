@@ -90,7 +90,7 @@ The Approved Step 5 decisions below record the target order and implementation s
 - **Purpose and visitor question.** Supply business and policy details after the conversion area. “Where can I check the practice’s policies or visit its main site?”
 - **Message and content.** Include Privacy Policy, Visit Our Website, the Flower Mound contact details once confirmed, and the brief’s copyright treatment.
 - **Emotional and trust role.** Make the clinic identity and policy easy to verify.
-- **Visual and transitions.** Use a compact, low-density closing band with no additional sales emphasis. It follows the request form and ends the page.
+- **Visual and transitions.** Use a compact deep-navy closing band after the approved booking panel, retaining the white logo, office details and policy/site links. Keep three desktop columns and a tighter stacked mobile layout, with copyright clear of the sticky call control. No additional sales emphasis is needed.
 
 ## Confirmation still needed
 
@@ -144,3 +144,7 @@ The user supplied desktop/mobile closing-booking screenshots and approved headli
 ## Approved request-form removal
 
 On December 7, 2026, the user instructed “okay remove it” after the recommendation to simplify the page to Book Appointment and Call Us. The inline request section, its dedicated form_embed.js loader and form-only styles are removed. Preserve the closing panel content and existing booking dialog. Add normal bottom spacing before Footer. This decision supersedes earlier instructions to retain the inline form; historic strategy text remains provenance.
+
+## Footer checkpoint
+
+The user supplied desktop/mobile Footer screenshots and approved the deep-navy refinement December 7, 2026. Preserve all existing business copy, destinations and the brief’s copyright token. The refined Footer awaits visual approval and lock. After approval, perform the full-page creative/CRO audit and technical handoff, including the header/mobile controls, without changing locked sections automatically.
