@@ -48,7 +48,7 @@ The Approved Step 5 decisions below record the target order and implementation s
 - **Purpose and visitor question.** Establish who is responsible for the care. “Who leads this practice, and what experience do they bring?”
 - **Message and content.** Introduce founder and audiologist Dr. Allison Liberio. Her five years at a DFW ENT practice and audiology teaching at the University of North Texas are the two most useful details. Describe her as the founder. Confirm the Flower Mound roster before stating who sees patients there.
 - **Emotional and trust role.** Give the practice a human face and substantiate its expertise.
-- **Visual and transitions.** Place the founder profile immediately after Evaluation. Use the genuine clinic-site headshot, a short care-focused paragraph, and one compact credential list. On mobile, show her name and role, then a smaller portrait and the supporting content. Frame team figures across the practice’s locations. Patient reviews follow in the target sequence, with their move pending section review. Use the persistent booking action.
+- **Visual and transitions.** Place the founder profile immediately after Evaluation. Use the genuine clinic-site founder headshot, a short care-focused paragraph, and one compact credential list. Add four short audiologist cards beneath the founder profile, with practice-wide context and a contact route for Flower Mound provider availability. On mobile, show her name and role, then a smaller portrait and the supporting content. Frame team figures across the practice’s locations. Patient reviews follow in the target sequence, with their move pending section review. Use the persistent booking action.
 
 ### 5. Hearing aid care
 
@@ -116,9 +116,11 @@ The user approved the overall audit direction and the proposed order on December
 
 | Founder | Move the existing owner-led profile immediately after Evaluation. Use “Meet Dr. Allison Liberio,” the clinic-site headshot, a compact care-focused introduction, one credential list, and practice-wide team context. | User approved the recommended headline, portrait-led layout, and headshot on December 5, 2026. Rebuilt profile awaits section approval and lock. | index.html, PAGE_STRATEGY.md, CONTENT_DIRECTION.md, DESIGN_SYSTEM.md, IMAGE_PROMPTS.md |
 
+| Additional audiologists | Add short cards for Dr. Cristina Reddy, Scott O’Leary, Dr. Rachel Frederick, and Dr. Sara Ennis beneath the founder profile, using current clinic biographies and headshots. | User requested the cards December 7, 2026. The responsive layout and practice-wide wording are implementation choices awaiting section review. | index.html, PAGE_STRATEGY.md, CONTENT_DIRECTION.md, DESIGN_SYSTEM.md, IMAGE_PROMPTS.md |
+
 Locked final sequence — 1. Hero, 2. Signs, 3. Evaluation (approved December 5, 2026). Evaluation includes the approved compact spacing and visual polish. Founder is rebuilt and in review. Remaining existing sections are Reviews, Hearing aid care, FAQ, Location, Closing booking, Request form, and Footer. Header and mobile contact controls remain subject to their responsive review. Approved additions and removals — none.
 
 
 ### Current section checkpoint
 
-The user supplied desktop and mobile Founder screenshots and approved the compact profile, “Meet Dr. Allison Liberio,” and the clinic-site headshot. The rebuilt Founder section sits immediately after locked Evaluation. Its new desktop and mobile renders await user approval and lock. The next section will be selected after approval. Reviews is the approved target successor and requires its screenshot and approval checkpoints before individual redesign or repositioning.
+The user requested other audiologists’ profile cards on December 7, 2026 while the Founder section was in review. Four compact, source-backed cards now follow Dr. Liberio’s introduction within the same section. These profiles are framed across the practice, with Flower Mound availability referred to the office. The expanded section awaits desktop/mobile review and approval. Hero, Signs, and Evaluation remain locked. Reviews follows in the target sequence and still requires its screenshot and approval checkpoints.

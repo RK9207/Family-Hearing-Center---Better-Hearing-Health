@@ -5,7 +5,7 @@
 **Step:** 4B, image prompts for the placeholders in `index.html` (Step 4A draft)
 **Prepared:** November 27, 2026
 
-This file covers the four image slots in the draft. The Hero has a user-selected group image and the Founder profile uses the user-approved clinic-site headshot. Hearing aid care and the optional clinic exterior remain placeholders. The Signs, Evaluation, Reviews, FAQ, booking panel and request form sections have no placeholders by design, so they have no prompts here.
+This file covers the eight image slots in the draft. The Hero has a user-selected group image, the Founder profile uses the user-approved clinic-site headshot, and four additional audiologist cards use clinic-site headshots. Hearing aid care and the optional clinic exterior remain placeholders. The Signs, Evaluation, Reviews, FAQ, booking panel and request form sections have no placeholders by design, so they have no prompts here.
 
 > **Keep this file in sync.** If Step 5 changes a section's layout, crop or visual purpose, update that section's entry here, including the composition notes, prompts and recommendation. Don't leave it stale.
 
@@ -113,6 +113,21 @@ The user approved the existing clinic-site headshot for “Meet Dr. Allison Libe
 - State — image use approved, profile awaits final visual approval and lock.
 
 Use the hosted source directly for page-builder compatibility. This entry replaces the earlier placeholder and headshot-editing options. Preserve the original portrait.
+
+---
+
+## Additional audiologist headshots
+
+The user requested the other audiologists’ cards on December 7, 2026. The following sources were verified on the current clinic About page.
+
+| Card | Source image | Intrinsic size |
+|---|---|---|
+| Dr. Cristina Reddy | https://familyhearingpractice.com/wp-content/uploads/2026/08/Cristiana-Headshot-1.jpg | 1024 × 1280 |
+| Scott O’Leary | https://familyhearingpractice.com/wp-content/uploads/2026/06/Scotts-Headshot.jpg | 1000 × 1205 |
+| Dr. Rachel Frederick | https://familyhearingpractice.com/wp-content/uploads/2026/06/Rachels-Headshot.jpg | 855 × 1200 |
+| Dr. Sara Ennis | https://familyhearingpractice.com/wp-content/uploads/2026/08/Sara-Headshot-1.jpg | 1024 × 1280 |
+
+Use real headshots from these URLs, with explicit source dimensions, lazy loading, and each clinician’s name as alt text. Display at a 4:5 ratio with object-fit cover and a center/20% focal point. Desktop portraits are 128 × 160 px, and mobile portraits are 84 × 105 px. Check every face at both sizes. The expanded profile layout awaits visual approval.
 
 ---
 

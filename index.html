@@ -492,6 +492,28 @@ section[id]{scroll-margin-top:calc(var(--header-h) + 16px)}
   .practice-facts {margin-top:18px;font-size:13px}
 }
 
+/* ---------- Audiology team ---------- */
+.audiology-team {margin-top:40px;padding-top:32px;border-top:1px solid var(--border)}
+.team-heading {max-width:720px;margin:0 auto 24px;text-align:center}
+#about .team-heading h3 {font-family:"Cormorant Garamond",Georgia,serif;font-size:34px;font-weight:600;color:#142F40;line-height:1.15}
+.team-heading p {margin-top:12px;font-size:14px;line-height:1.65;color:var(--muted)}
+.audiology-grid {list-style:none;margin:0;padding:0;display:grid;gap:18px}
+.audiologist-card {padding:20px;background:var(--white);border:1px solid var(--border);border-radius:16px;text-align:center}
+.audiologist-card img {display:block;width:128px;height:160px;object-fit:cover;object-position:center 20%;border-radius:12px;margin:0 auto 16px}
+#about .audiologist-card h4 {margin:0;font-family:var(--font-head);font-size:19px;font-weight:600;line-height:1.3;color:#142F40}
+.team-role {margin:6px 0 12px;color:var(--action-dark);font-size:13px;font-weight:600;line-height:1.5}
+.team-summary {font-size:14px;line-height:1.65}
+@media (min-width:640px) {.audiology-grid {grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (min-width:1100px) {.audiology-grid {grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media (max-width:639px) {
+  .audiology-team {margin-top:30px;padding-top:26px}
+  #about .team-heading h3 {font-size:30px}
+  .audiologist-card {display:grid;grid-template-columns:84px minmax(0,1fr);gap:16px;padding:18px;text-align:left}
+  .audiologist-card img {width:84px;height:105px;margin:0;border-radius:10px}
+  #about .audiologist-card h4 {font-size:18px}
+  .team-role {margin:6px 0 10px}
+}
+
 /* ---------- Reviews ---------- */
 .reviews{background:var(--tint)}
 .reviews-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:24px}
@@ -820,6 +842,48 @@ section[id]{scroll-margin-top:calc(var(--header-h) + 16px)}
       </ul>
       <!-- Practice-wide credentials. Confirm Flower Mound provider assignments before making location-specific availability claims. -->
       <p class="practice-facts">Across its locations, Family Hearing Practice has five audiologists, four with a Doctor of Audiology degree, and provides care for patients of all ages.</p>
+    </div>
+  </div>
+  <div class="container">
+    <div class="audiology-team" aria-labelledby="team-title">
+      <div class="team-heading">
+        <h3 id="team-title">More of Our Audiology Team</h3>
+        <p>Profiles from across Family Hearing Practice. For provider availability at our Flower Mound office, call <a href="tel:+18177617586">(817) 761-7586</a>.</p>
+      </div>
+      <ul class="audiology-grid">
+        <li class="audiologist-card">
+          <img src="https://familyhearingpractice.com/wp-content/uploads/2026/08/Cristiana-Headshot-1.jpg" width="1024" height="1280" alt="Dr. Cristina Reddy" loading="lazy" decoding="async">
+          <div>
+            <h4>Dr. Cristina Reddy</h4>
+            <p class="team-role">Audiologist</p>
+            <p class="team-summary">Hearing evaluations for all ages, with care in English and Spanish.</p>
+          </div>
+        </li>
+        <li class="audiologist-card">
+          <img src="https://familyhearingpractice.com/wp-content/uploads/2026/06/Scotts-Headshot.jpg" width="1000" height="1205" alt="Scott O’Leary" loading="lazy" decoding="async">
+          <div>
+            <h4>Scott O’Leary</h4>
+            <p class="team-role">Audiologist</p>
+            <p class="team-summary">M.S. in Audiology from UNT, with 25 years of audiology experience in the DFW area.</p>
+          </div>
+        </li>
+        <li class="audiologist-card">
+          <img src="https://familyhearingpractice.com/wp-content/uploads/2026/06/Rachels-Headshot.jpg" width="855" height="1200" alt="Dr. Rachel Frederick" loading="lazy" decoding="async">
+          <div>
+            <h4>Dr. Rachel Frederick</h4>
+            <p class="team-role">Audiologist</p>
+            <p class="team-summary">Adult hearing care, including hearing aid fittings and personalized support.</p>
+          </div>
+        </li>
+        <li class="audiologist-card">
+          <img src="https://familyhearingpractice.com/wp-content/uploads/2026/08/Sara-Headshot-1.jpg" width="1024" height="1280" alt="Dr. Sara Ennis" loading="lazy" decoding="async">
+          <div>
+            <h4>Dr. Sara Ennis</h4>
+            <p class="team-role">Clinical Audiologist</p>
+            <p class="team-summary">Personalized hearing solutions, with a special interest in hearing aid technology for adults.</p>
+          </div>
+        </li>
+      </ul>
     </div>
   </div>
 </section>

@@ -122,3 +122,14 @@ The user approved this compact portrait-led direction on December 5, 2026. The i
 - Below 900 px, show heading and role first, then a centered portrait up to 240 px wide, followed by profile copy and credentials. Preserve the portrait’s natural aspect ratio.
 - Use a single care-focused paragraph and a lightly divided three-point credential list with small check icons. Keep body copy 16 px on desktop and 15 px on mobile, and qualification text at 14 px and 13 px respectively.
 - Use 48 px section padding, reduced to 40 px on mobile. Keep team credentials in one supporting paragraph framed across the practice’s locations.
+
+
+## Additional audiologist cards
+
+The user requested four supporting profile cards on December 7, 2026. The following responsive treatment is an implementation choice awaiting review.
+
+- Place the cards within the Founder section, beneath a divider and the heading “More of Our Audiology Team.”
+- Use four columns at 1100 px and above, two columns from 640–1099 px, and one column below 640 px.
+- Give each white card a quiet border, 16 px corners, and a real clinic-site headshot. Desktop portraits are 128 × 160 px, with centered text beneath them.
+- On mobile, use an 84 × 105 px portrait beside left-aligned name, role, and short profile. Keep heads visible with a 20% vertical focal position.
+- Use navy Outfit names, action-blue roles, and 14 px Montserrat summaries. Include a practice-wide context line and a tracking-number link for Flower Mound provider availability.
