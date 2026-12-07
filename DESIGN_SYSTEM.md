@@ -167,7 +167,7 @@ The complete FAQ section was approved and locked December 7, 2026. Use a white s
 
 ## Step 5 Location and OAP map
 
-Direction approved December 7, 2026; implementation awaits visual approval. Use warm ivory after white FAQ, with 52 px desktop/40 px mobile padding and a navy Cormorant Garamond 600 heading at 36–50 px. At 960 px and above use 1fr/1.45fr information/map columns with a 32 px gap; stack below. The information panel has a white surface, quiet border, 18 px corners, address/directions first, hours second and tracking phone third. Omit the optional clinic image placeholder.
+The complete Location section and final link/icon refinements were approved and locked December 7, 2026. Use warm ivory after white FAQ, with 52 px desktop/40 px mobile padding and a navy Cormorant Garamond 600 heading at 36–50 px. At 960 px and above use 1fr/1.45fr information/map columns with a 32 px gap; stack below. The information panel has a white surface, quiet border, 18 px corners, address/directions first, hours second and tracking phone third. Omit the optional clinic image placeholder.
 
 Use the supplied MapLibre GL v4 CSS/JS, OAP SDK, proxy URL, center [-97.07089744232843, 33.0469509988412], zoom 13, cooperative gestures, red marker, clinic popup, bottom-right navigation and OapMaps.initTracking. The map is 450 px tall on desktop/tablet and 350 px below 640 px, with 18 px corners. Place the supplied white clinic/directions card at top left; stretch it with 8 px insets on mobile. Keep popup text readable and links keyboard accessible. External library failure must leave the address and Directions usable and display a short map-unavailable status. Preserve all existing booking/form integrations.
 
