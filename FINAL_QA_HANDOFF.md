@@ -37,3 +37,18 @@ No live appointment was created, no phone call placed, and no analytics ingestio
 ## Approval state
 
 Section design approval is complete. Published-page verification and final launch sign-off remain outstanding. Preserve locked work; present any necessary changes for review before implementation.
+
+## GitHub source review and delivery checkpoint
+
+Reviewed GitHub main at d5774e340f473c4858e0e13f41bbdc950c128b63 on December 7, 2026 after the user requested source analysis in place of inaccessible preview review. The supplied preview returned HTTP 403 with “Please contact the site owner for access,” including in a browser. No live preview findings are claimed.
+
+Current-source inspection reconfirmed unique IDs, valid internal anchors, five booking triggers sharing the supplied clinic URL, tracking-number-only telephone destinations, alt attributes on images, removal of the inline request form and its loader, and exactly one OAP tracking initializer. Existing seven-width rendered checks remain the supporting responsive evidence; the implementation has not changed since those checks. No new blocking implementation defect was identified in this review.
+
+### Deployment items in priority order
+
+1. **Copyright identity — Needs QA.** index.html retains {{location.name}} from the brief. Standalone HTML displays the token literally; verify substitution on OnspirePulse. If the deployment does not substitute it, approve replacement with Family Hearing Practice before launch.
+2. **Map and conversion tracking — Needs QA.** OapMaps.initTracking is wired, but source inspection cannot establish that production event listeners collect the emitted map events or that booking/call actions are attributed. Confirm actual OAP and campaign event collection on the deployment origin.
+3. **Booking completion and external assets — Needs QA.** Local checks confirm dialog opening, dismissal, focus return and fallback links. Appointment availability/completion, direct map proxy access, image/font delivery and host CSS behavior need a published-origin check. No live booking or call was made.
+4. **Current business and campaign inputs — Needs QA.** Revalidate rating/count/hours and compare actual ads when supplied. Pricing, insurance, Saturday opening times and provider availability remain deliberately unspecific.
+
+The next stage is delivery and published-origin verification, followed by launch sign-off. The design and source are ready for deployment review; production readiness is not asserted. No locked content or behavior was changed during this source review. A standalone HTML export and an archive containing source plus governing documents are supplied in chat. The archive omits .git and temporary test assets. Deploy the complete index.html, preserve the OAP external dependencies, and replace the prior page source so the removed form/loader do not remain elsewhere in the host page.
