@@ -41,7 +41,7 @@ The medium blue is from the brief. The darker action blue is the approved access
 | Primary and secondary actions | Give **Book Appointment** the solid action color. Use outlined buttons or underlined links for supporting actions. Launch the same booking widget from each primary button. Use a phone icon on the sticky CTA and a location icon before **Get Directions**. Keep icons paired with visible text and hide decorative icons from assistive technology. |
 | Hero Google badge | Use a compact, legible Google rating and count near the primary action. Maintain the clinic-specific details from the review source and use text alongside the stars. Keep the badge and CTA in the mobile content stack before the image. |
 | Visit steps and support callouts | Use one compact three-step visit sequence. Make same-visit results easy to see. Give existing-device help a modest tinted callout. Use this treatment sparingly so the review section keeps its own visual identity. |
-| Reviews | Show the numeric rating, count, selected quotes, and **Read all our Google reviews**. Prefer a static grid on desktop with up to six, and a vertical layout on mobile with up to three. Lead with the same priority reviews at each size. Let text wrap naturally and retain meaningful excerpts and attribution. |
+| Reviews | Show the numeric rating, count, selected quotes, and expandable full review text. Prefer a static grid on desktop with up to six, and a vertical layout on mobile with up to three. Lead with the same priority reviews at each size. Let text wrap naturally and retain meaningful excerpts and attribution. |
 | FAQ | Use a narrow accordion with real buttons and accessible expanded states, or native disclosure controls. Use dividers and a simple chevron. Keep the hit area generous and the answer text comfortably readable. |
 | Booking widget | Use the supplied MyHearingPortal iframe in an accessible modal. Make the modal easy to dismiss with a labeled close control and Escape. Move focus into the open dialog and restore it to the trigger on close. Keep the close control visible while the embed scrolls, and prevent overflow or inaccessible nested scrolling on short screens. Verify the actual widget at desktop and mobile heights before launch. Provide a visible contact fallback after the clinic confirms the contact route. |
 | Inline request form | Place the supplied OnspirePulse embed below a clear heading and a short explanation of follow-up. Give the embed a responsive container and useful iframe title. Verify resizing, focus, and submission behavior using approved test data. Keep the provided embed intact unless testing establishes a necessary correction. If the documented autoscroll issue reproduces, verify the compatible identifier change with the embed’s behavior. Load the embed script once. |
@@ -146,11 +146,11 @@ The user approved headline option 3, then requested a featured-card composition 
 - Place the remaining three reviews inside a native “Show 3 more reviews” disclosure, closed initially at every width. Change its label to “Show fewer reviews” while open. Expanded cards use three columns from 800 px and one below.
 - Use 18 px rounded corners, quiet borders, and subtle shadows. The large card has a pale-blue gradient, blue top edge, oversized decorative quotation mark, and 23–28 px Outfit text with the results/next-steps fragment emphasized in blue. Smaller cards use white surfaces and 15–16 px text. Put attribution below a divider.
 - Native full-review disclosures provide a 44 px summary target, visible focus, and “Read full review” / “Show excerpt” labels. Hide the excerpt while its full text is expanded. Preserve line breaks in the full transcription.
-- Retain the supplied Google reviews link in a centered outlined pill button. Use the full available button width on mobile.
+- The user requested removal of the external Google reviews button December 7, 2026. Retain the three-more-reviews disclosure and individual full-review disclosures.
 
 ## Step 5 Hearing aid care pattern
 
-Direction approved December 7, 2026; implementation awaits visual approval.
+The complete section and scrolling desktop support panel were approved and locked December 7, 2026.
 
 - Use warm ivory after white Reviews, with 52 px vertical padding (40 px below 640 px).
 - Set the navy Cormorant Garamond 600 title at 36–52 px with blue italic “Built Around You.” Add a small service eyebrow and short conditional introduction.

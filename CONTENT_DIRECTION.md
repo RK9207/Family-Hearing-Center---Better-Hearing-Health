@@ -44,7 +44,7 @@ Use daily situations such as listening across a dinner table or following a conv
 
 - **Book Appointment** is the primary button label throughout. It opens the booking widget. Nearby copy should tell the visitor what they can book and why it’s worth doing. Keep the ad’s action and the first screen consistent once the actual ads are supplied.
 - **Call or Text [confirmed number]** is the secondary button label from the brief. Use the user-supplied campaign tracking number **(817) 761-7586** for all phone displays and call actions. Use **Call Us** while SMS capability remains unconfirmed.
-- **Read all our Google reviews** and **Get Directions** are supporting actions. Give them a secondary visual weight.
+- **Get Directions** is a supporting action with secondary visual weight. The external Google reviews button was removed at the user’s request December 7, 2026.
 - **Request an Appointment** introduces the separate inline form. A single line should tell visitors that the practice will follow up about scheduling. Describe the result of submission as a request. Use the form’s actual behavior to guide success and error copy. Add a reply-time statement only if confirmed by the practice.
 - **Closing CTA.** Bring the visitor back to the value of getting their hearing checked and discussing the results in Flower Mound. Lead with the booking button and then introduce the request form for people who would like the practice to follow up.
 
@@ -105,10 +105,10 @@ The user selected “Patient Stories, in Their Own Words” on December 7, 2026,
 
 Use 4.9/5 with a smaller /5 and “600+ Google reviews” for the Flower Mound rating summary. Preserve the screenshot figure of 655 in the research as source provenance, and check the current listing before publication.
 
-Use exact source fragments with ellipses for omissions. Five longer reviews have native “Read full review” disclosures that expose the complete transcription. Shannon Primer’s short review is shown in full. Preserve original spelling, punctuation, and line breaks in full quotations, including Peter’s “kinr” and James’s “the. best.” Keep attribution and five-star individual ratings with each review, and retain “Read all our Google reviews” with the supplied destination. The featured-card section was approved and locked December 7, 2026.
+Use exact source fragments with ellipses for omissions. Five longer reviews have native “Read full review” disclosures that expose the complete transcription. Shannon Primer’s short review is shown in full. Preserve original spelling, punctuation, and line breaks in full quotations, including Peter’s “kinr” and James’s “the. best.” Keep attribution and five-star individual ratings with each review, The user requested removal of the external “Read all our Google reviews” button December 7, 2026. The featured-card section was approved and locked December 7, 2026.
 
 ## Step 5 Hearing aid care implementation
 
-The user approved “Hearing Aid Care, Built Around You” and the compact direction December 7, 2026. The implementation awaits visual approval and lock.
+The user approved “Hearing Aid Care, Built Around You” and the compact direction December 7, 2026. The complete section, including its scrolling desktop support panel, was approved and locked December 7, 2026.
 
 Consolidate the source-backed five-stage pathway into three visitor-facing stages: Find the right fit; Make the sound yours; Keep getting support. Retain evaluation-led selection, personalized fitting/programming, follow-up fine-tuning, changing hearing needs, cleaning, troubleshooting, repairs, and guidance on using/caring for devices. Place existing-wearer discomfort and performance concerns in a prominent panel with “Book a hearing aid check,” preserving the original booking URL and data-book hook. The native styles/features disclosure retains BTE, RIC, ITE and ITC options, conditional listening benefits, wireless connectivity, rechargeability, smartphone controls, discreet designs, environment settings, and the source-backed four-to-six-year lifespan with proper care. Keep the no-cure and variable-benefit qualifications visible outside the disclosure. No guarantee, brand, pricing, or insurance claim is added.
