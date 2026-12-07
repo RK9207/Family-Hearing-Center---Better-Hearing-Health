@@ -191,3 +191,7 @@ The user approved a typography-led FAQ redesign December 7, 2026. Use hierarchy,
 ## Step 5 Location visual update
 
 The user approved removing the oversized exterior-image placeholder December 7, 2026. The supplied OAP map replaces the Google Maps iframe and becomes the primary wayfinding visual, beside a compact information panel. No new clinic photo or AI image is needed. The authentic exterior-photo guidance above remains available for a future user-approved addition.
+
+## Closing booking visual role
+
+The approved December 7, 2026 direction uses navy contrast, welcoming serif typography, and a clear pair of actions after the map. No image or generated artwork is needed in the closing booking panel.

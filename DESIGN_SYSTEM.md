@@ -17,7 +17,7 @@ Use a warm editorial healthcare style with clear service information, generous t
 | Body text | `#2D2925` | Body copy and high-readability labels. |
 | Warm white | `#FFFDFC` | Main page surface. |
 | Warm tint | `#F7F2EB` | Review section and other quiet moments that benefit from a section boundary. |
-| Pale blue | `#EEF6FC` | Closing booking panel. |
+| Pale blue | `#EEF6FC` | Expanded answers and supporting surfaces. |
 | Border | `#DDD4C9` | Quiet dividers and noninteractive boundaries. Use a darker outline for fields and controls when needed for contrast. |
 
 The medium blue is from the brief. The darker action blue is the approved accessibility adjustment. Brown on the brief’s blue is about 2.75:1, and white on that blue is about 4.31:1. Use the darker blue with white for regular-sized CTA labels. Pair links with visible underlines outside button treatments. Give all controls a visible keyboard focus indicator that stands out from the button and surface.
@@ -172,3 +172,7 @@ The complete Location section and final link/icon refinements were approved and 
 Use the supplied MapLibre GL v4 CSS/JS, OAP SDK, proxy URL, center [-97.07089744232843, 33.0469509988412], zoom 13, cooperative gestures, red marker, clinic popup, bottom-right navigation and OapMaps.initTracking. The map is 450 px tall on desktop/tablet and 350 px below 640 px, with 18 px corners. Place the supplied white clinic/directions card at top left; stretch it with 8 px insets on mobile. Keep popup text readable and links keyboard accessible. External library failure must leave the address and Directions usable and display a short map-unavailable status. Preserve all existing booking/form integrations.
 
 Location refinement requested December 7, 2026: label the map-card link “Open in Maps” and use a paper-plane icon for the “Get Directions” button beneath the address. Preserve both map destinations and the OAP setup.
+
+## Step 5 Closing booking panel
+
+Direction approved December 7, 2026; implementation awaits visual approval. Use a navy #142F40 panel with 24 px corners (20 px mobile) on a white section after ivory Location. Center the cream Cormorant Garamond 600 headline at 36–56 px with light-blue #90CEF3 italic Together, and white 15–16 px supporting text with 1.75 line height. Limit the title to 22ch and support copy to 66ch. Use a solid blue pill booking action and a white-outline pill call action, side by side when space permits and full width on mobile. Keep visible white focus outlines. Use 48 px section top spacing (32 px mobile), compact panel padding, and 40 px before the following request heading (32 px mobile). This spacing adjustment is the only change to the request section at this checkpoint; preserve its content and embed.

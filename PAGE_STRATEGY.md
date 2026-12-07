@@ -83,7 +83,7 @@ The Approved Step 5 decisions below record the target order and implementation s
 - **Purpose and visitor question.** Convert visitors who are ready and give those who want help a way to reach the practice. “How do I book, and what happens if I send a request?”
 - **Message and content.** Restate the benefit of getting answers about hearing in Flower Mound and present **Book Appointment** as the primary action. Introduce the separate **Request an Appointment** form right above its embed. Explain that submitting it asks the practice to follow up.
 - **Emotional and trust role.** Give both actions clear expectations. The practice should confirm any response-time promise before it appears.
-- **Visual and transitions.** The closing booking panel is the strongest visual moment after the hero. Give the form a quieter treatment with clear space after the location section. Leave sufficient clearance for the mobile sticky contact control.
+- **Visual and transitions.** The closing booking panel uses navy, a cream serif headline with light-blue italic Together, white supporting copy, a solid blue booking button, and a white-outline call button. Set “Let’s Take the Next Step, Together” as the closing headline. Keep it compact after the ivory location section and reduce the gap before the quieter request form. Leave sufficient clearance for the mobile sticky contact control.
 
 ### Footer
 
@@ -136,3 +136,7 @@ The user explicitly requested removal of the “Read all our Google reviews” b
 | Location | Use “Visit Us in Flower Mound,” warm ivory, a compact information panel, directions below the address, and the supplied OAP MapLibre map. Remove the optional photo placeholder. | Direction and OAP replacement approved December 7, 2026. The complete Location section and refinements were approved and locked December 7, 2026. | index.html, PAGE_STRATEGY.md, CONTENT_DIRECTION.md, DESIGN_SYSTEM.md, IMAGE_PROMPTS.md |
 
 Location refinement requested December 7, 2026: label the map-card link “Open in Maps” and use a paper-plane icon for the “Get Directions” button beneath the address. Preserve both map destinations and the OAP setup.
+
+## Closing booking checkpoint
+
+The user supplied desktop/mobile closing-booking screenshots and approved headline 1 and the recommended navy panel December 7, 2026. The rebuilt panel and adjacent form-gap adjustment await visual approval and lock. Preserve the existing MyHearingPortal data-book behavior and tracking phone. No request-form embed/content changes are authorized in this checkpoint.

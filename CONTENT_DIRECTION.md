@@ -120,3 +120,7 @@ The user approved “A Few Answers Before Your Visit” and the supporting line 
 ## Step 5 Location implementation
 
 On December 7, 2026, the user approved “Visit Us in Flower Mound” with “Family Hearing Practice · Long Prairie Road” and the compact information/map composition. The user explicitly supplied an OAP map to replace the Google Maps iframe. Preserve the address 4491 Long Prairie Rd #400, Flower Mound, TX 75028; Mon–Fri 9:00 AM–5:00 PM; first Saturday of the month; Sunday closed; and the user’s (817) 761-7586 tracking number. Do not infer Saturday opening times or parking/accessibility information. Put Get Directions under the address and retain the supplied map-card Directions route. The complete Location section, including OAP map and final link/icon refinements, was approved and locked December 7, 2026.
+
+## Step 5 Closing booking implementation
+
+The user approved “Let’s Take the Next Step, Together” and the recommended navy panel December 7, 2026. Supporting copy reads “Book a hearing evaluation in Flower Mound. We’ll listen to your concerns, review your results with you, and explain your next steps during the same visit.” Preserve Book Appointment and Call Us (817) 761-7586 labels, destinations, and booking hook. Echo the Hero’s welcoming tone while keeping the local evaluation and same-visit benefit explicit. The rebuilt panel awaits visual approval; the separate request form remains unchanged except its preceding spacing.

@@ -674,15 +674,28 @@ section[id]{scroll-margin-top:calc(var(--header-h) + 16px)}
 }
 
 /* ---------- Closing booking band ---------- */
-.book-band{padding:56px 0 0}
-@media (min-width:1024px){.book-band{padding:88px 0 0}}
-.book-panel{
-  padding:40px 24px;border-radius:18px;background:var(--pale);border:1px solid var(--pale-border);text-align:center;
+.book-band {padding:48px 0 0;background:#fff}
+.book-panel {padding:48px 32px;border-radius:24px;background:#142F40;text-align:center;color:#fff}
+#book h2 {max-width:22ch;margin:0 auto;font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;font-size:clamp(2.25rem,2rem + 1.8vw,3.5rem);line-height:1.08;color:#FFF9F0;text-wrap:balance}
+#book h2 em {color:#90CEF3}
+.book-panel p {max-width:66ch;margin:20px auto 0;font-size:16px;line-height:1.75;color:#fff}
+.book-panel .btn-row {justify-content:center;margin-top:28px;gap:14px}
+.book-panel .btn {border-radius:999px;min-height:54px;font-size:16px}
+.book-panel .btn-primary {border:1px solid #86BDE0}
+.book-panel .btn-primary:hover {border-color:#fff}
+.book-panel .btn-outline {color:#fff;border-color:#fff;background:transparent}
+.book-panel .btn-outline:hover {background:rgba(255,255,255,.1);color:#fff;border-color:#fff}
+.book-panel :focus-visible {outline-color:#fff;outline-offset:5px}
+.book-band + .request {padding-top:40px}
+@media (min-width:960px) {.book-panel {padding:52px 64px}}
+@media (max-width:639px) {
+  .book-band {padding-top:32px}
+  .book-panel {padding:32px 22px;border-radius:20px}
+  .book-panel p {font-size:15px;margin-top:18px}
+  .book-panel .btn-row {margin-top:24px;gap:12px}
+  .book-panel .btn {width:100%;font-size:14px;min-height:50px}
+  .book-band + .request {padding-top:32px}
 }
-@media (min-width:640px){.book-panel{padding:56px 48px}}
-.book-panel p{max-width:36em;margin:16px auto 0;font-size:clamp(1rem,.97rem + .2vw,1.1rem)}
-.book-panel .btn-row{justify-content:center;margin-top:28px}
-@media (max-width:639px){.book-panel .btn{width:100%}}
 
 /* ---------- Request form ---------- */
 .request{padding:56px 0 72px}
@@ -1314,8 +1327,8 @@ Roger the roofer”</p></blockquote>
 <section class="book-band" id="book" aria-labelledby="book-title">
   <div class="container">
     <div class="book-panel">
-      <h2 id="book-title">Better hearing health starts with clear answers</h2>
-      <p>Book a hearing evaluation in Flower Mound and go over your results with an audiologist during the same visit.</p>
+      <h2 id="book-title">Let’s Take the Next Step, <em>Together</em></h2>
+      <p>Book a hearing evaluation in Flower Mound. We’ll listen to your concerns, review your results with you, and explain your next steps during the same visit.</p>
       <div class="btn-row">
         <a class="btn btn-primary btn-lg" href="https://myhearingportal.com/?clinic=P2FwaUtleT1Fa3NNbHhqaDZubkEmY2xpbmljTmFtZT1UWF9maHA==" target="_blank" rel="noopener" data-book aria-haspopup="dialog">Book Appointment</a>
         <a class="btn btn-outline btn-lg" href="tel:+18177617586"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg>Call Us (817) 761-7586</a>
