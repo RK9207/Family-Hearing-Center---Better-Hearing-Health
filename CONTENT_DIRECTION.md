@@ -84,7 +84,7 @@ Conclude with “Ready to understand your hearing?” and Book Appointment, plus
 
 The user approved “Meet Dr. Allison Liberio,” the compact portrait-led layout, and her existing clinic-site headshot. Place this section after Evaluation. Identify her as founder, owner, and audiologist, then explain her emphasis on understanding patient needs, preserving hearing, lasting relationships, and coordination with primary care doctors.
 
-Present credentials once in three compact points covering her UNT bachelor’s and doctoral degrees, five years at a DFW ENT practice before founding the practice, and audiology teaching, guest lectures, and student mentoring at UNT. Frame the five-audiologist team, four doctoral degrees, and all-ages care as practice-wide information across locations. This profile builds trust in the practice. Location-specific provider assignments still require confirmation. The rebuilt profile awaits visual approval and lock.
+Present credentials once in three compact points covering her UNT bachelor’s and doctoral degrees, five years at a DFW ENT practice before founding the practice, and audiology teaching, guest lectures, and student mentoring at UNT. Frame the five-audiologist team, four doctoral degrees, and all-ages care as practice-wide information across locations. This profile builds trust in the practice. Location-specific provider assignments still require confirmation. The founder profile and team cards were approved and locked December 7, 2026.
 
 
 ## Additional audiologist cards
@@ -96,4 +96,4 @@ On December 7, 2026, the user requested cards for the other audiologists. Their 
 - Dr. Rachel Frederick — Audiologist. Adult hearing care and hearing aid fittings.
 - Dr. Sara Ennis — Clinical Audiologist. Personalized solutions and a special interest in adult hearing aid technology.
 
-Use brief factual profiles beneath the founder introduction. Frame them as clinicians across Family Hearing Practice and direct visitors to the supplied tracking number to ask about Flower Mound provider availability. Scott’s name and title follow the clinic site. The expanded section awaits visual approval.
+Use brief factual profiles beneath the founder introduction. Frame them as clinicians across Family Hearing Practice and direct visitors to the supplied tracking number to ask about Flower Mound provider availability. Scott’s name and title follow the clinic site. The complete expanded section was approved and locked December 7, 2026.

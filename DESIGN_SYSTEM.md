@@ -115,7 +115,7 @@ The user approved this treatment on December 5, 2026. The user reopened the sect
 
 ## Step 5 Founder profile
 
-The user approved this compact portrait-led direction on December 5, 2026. The implementation awaits section review and lock.
+The user approved this compact portrait-led direction on December 5, 2026. The founder profile and team cards were approved and locked December 7, 2026.
 
 - Use warm ivory after the light Evaluation section and navy booking panel. At 900 px and above, put a portrait up to 300 px wide on the left and the heading, introduction, and credentials on the right, separated by 64 px.
 - Set “Meet Dr. Allison Liberio” in navy Cormorant Garamond 600 at approximately 32–48 px. Place the founder/owner/audiologist role beneath it in action blue.
@@ -126,7 +126,7 @@ The user approved this compact portrait-led direction on December 5, 2026. The i
 
 ## Additional audiologist cards
 
-The user requested four supporting profile cards on December 7, 2026. The following responsive treatment is an implementation choice awaiting review.
+The user requested four supporting profile cards on December 7, 2026. The responsive profile-card treatment was approved and locked December 7, 2026.
 
 - Place the cards within the Founder section, beneath a divider and the heading “Meet Our Audiologists.”
 - Use four columns at 1100 px and above, two columns from 640–1099 px, and one column below 640 px.

@@ -110,7 +110,7 @@ The user approved the existing clinic-site headshot for “Meet Dr. Allison Libe
 - Image treatment — natural aspect ratio, 18 px corners, full face and headroom preserved.
 - Alt text — “Dr. Allison Liberio.”
 - Loading — lazy-load this below-fold image with explicit dimensions.
-- State — image use approved, profile awaits final visual approval and lock.
+- State — founder profile and team cards approved and locked December 7, 2026.
 
 Use the hosted source directly for page-builder compatibility. This entry replaces the earlier placeholder and headshot-editing options. Preserve the original portrait.
 
@@ -127,7 +127,7 @@ The user requested the other audiologists’ cards on December 7, 2026. The foll
 | Dr. Rachel Frederick | https://familyhearingpractice.com/wp-content/uploads/2026/06/Rachels-Headshot.jpg | 855 × 1200 |
 | Dr. Sara Ennis | https://familyhearingpractice.com/wp-content/uploads/2026/08/Sara-Headshot-1.jpg | 1024 × 1280 |
 
-Use real headshots from these URLs, with explicit source dimensions, lazy loading, and each clinician’s name as alt text. Display at a 4:5 ratio with object-fit cover and a center/20% focal point. Desktop portraits are 128 × 160 px, and mobile portraits are 84 × 105 px. Check every face at both sizes. The expanded profile layout awaits visual approval.
+Use real headshots from these URLs, with explicit source dimensions, lazy loading, and each clinician’s name as alt text. Display at a 4:5 ratio with object-fit cover and a center/20% focal point. Desktop portraits are 128 × 160 px, and mobile portraits are 84 × 105 px. Check every face at both sizes. The expanded profile layout was approved and locked December 7, 2026.
 
 ---
 
