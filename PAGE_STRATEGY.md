@@ -20,7 +20,7 @@ Use a medium-length page with short sections. Prompt action when the visitor fir
 
 ## Section sequence — current implementation
 
-The Approved Step 5 decisions below record the target order and implementation status. The current DOM order is Hero → Signs → Evaluation → Founder → Reviews → Hearing aid care → FAQ → Location → Closing booking → Request form → Footer.
+The Approved Step 5 decisions below record the target order and implementation status. The current DOM order is Hero → Signs → Evaluation → Founder → Reviews → Hearing aid care → FAQ → Location → Closing booking → Footer.
 
 ### 1. Hero
 
@@ -100,7 +100,7 @@ The Approved Step 5 decisions below record the target order and implementation s
 
 ## Approved Step 5 decisions
 
-The user approved the overall audit direction and the proposed order on December 4, 2026. The target sequence is Hero → Signs → Evaluation → Founder → Reviews → Hearing aid care → FAQ → Location → Closing booking → Request form → Footer. The section-by-section review will implement the sequence as sections are approved.
+The user approved the overall audit direction and the proposed order on December 4, 2026. The target sequence is Hero → Signs → Evaluation → Founder → Reviews → Hearing aid care → FAQ → Location → Closing booking → Footer. The section-by-section review will implement the sequence as sections are approved.
 
 | Section | Action and reason | Approval and state | Affected files |
 |---|---|---|---|
@@ -118,7 +118,7 @@ The user approved the overall audit direction and the proposed order on December
 
 | Reviews | Move immediately after the founder/team section and rebuild with headline option 3, “Patient Stories, in Their Own Words,” a large Peter Taurchini feature beside two smaller cards, three additional reviews hidden under “Show 3 more reviews,” 4.9/5, 600+ Google reviews, golden stars, and expandable full reviews. Restore source wording in full quotations. | User approved headline 3 and the recommended direction December 7, 2026. The user approved the featured-card section December 7, 2026. Reviews is locked. | index.html, PAGE_STRATEGY.md, CONTENT_DIRECTION.md, DESIGN_SYSTEM.md, IMAGE_PROMPTS.md |
 
-Locked final sequence — 1. Hero, 2. Signs, 3. Evaluation (approved December 5, 2026). Evaluation includes the approved compact spacing and visual polish. 4. Founder and audiologist cards are approved and locked December 7, 2026. 5. Reviews is approved and locked December 7, 2026. 6. Hearing aid care is approved and locked December 7, 2026. 7. FAQ is approved and locked December 7, 2026. 8. Location is approved and locked December 7, 2026. 9. Closing booking is approved and locked December 7, 2026. Remaining existing sections are Request form and Footer. Header and mobile contact controls remain subject to their responsive review. Approved additions and removals — none.
+Locked final sequence — 1. Hero, 2. Signs, 3. Evaluation (approved December 5, 2026). Evaluation includes the approved compact spacing and visual polish. 4. Founder and audiologist cards are approved and locked December 7, 2026. 5. Reviews is approved and locked December 7, 2026. 6. Hearing aid care is approved and locked December 7, 2026. 7. FAQ is approved and locked December 7, 2026. 8. Location is approved and locked December 7, 2026. 9. Closing booking is approved and locked December 7, 2026. The Request form was removed at the user’s explicit instruction December 7, 2026. Footer remains for review. Header and mobile contact controls remain subject to their responsive review. Approved removal — inline Request an Appointment form (December 7, 2026).
 
 
 ### Current section checkpoint
@@ -139,4 +139,8 @@ Location refinement requested December 7, 2026: label the map-card link “Open 
 
 ## Closing booking checkpoint
 
-The user supplied desktop/mobile closing-booking screenshots and approved headline 1 and the recommended navy panel December 7, 2026. The user approved and locked the closing panel and adjacent form-gap adjustment December 7, 2026. Preserve the existing MyHearingPortal data-book behavior and tracking phone. Select Request an Appointment next to make the follow-up route clear for visitors who prefer contact from the team. Request current desktop and mobile screenshots showing the complete form, submit button, and consent text; wait before individual analysis or editing.
+The user supplied desktop/mobile closing-booking screenshots and approved headline 1 and the recommended navy panel December 7, 2026. The user approved and locked the closing panel and adjacent form-gap adjustment December 7, 2026. Preserve the existing MyHearingPortal data-book behavior and tracking phone. The user explicitly approved removing the inline Request an Appointment section December 7, 2026. Remove its iframe, dedicated loader and unused styles; retain booking-dialog and call routes. Closing booking now leads directly to Footer. Request current desktop/mobile Footer screenshots before individual review.
+
+## Approved request-form removal
+
+On December 7, 2026, the user instructed “okay remove it” after the recommendation to simplify the page to Book Appointment and Call Us. The inline request section, its dedicated form_embed.js loader and form-only styles are removed. Preserve the closing panel content and existing booking dialog. Add normal bottom spacing before Footer. This decision supersedes earlier instructions to retain the inline form; historic strategy text remains provenance.

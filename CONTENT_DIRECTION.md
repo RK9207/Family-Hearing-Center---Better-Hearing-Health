@@ -124,3 +124,7 @@ On December 7, 2026, the user approved “Visit Us in Flower Mound” with “Fa
 ## Step 5 Closing booking implementation
 
 The user approved “Let’s Take the Next Step, Together” and the recommended navy panel December 7, 2026. Supporting copy reads “Book a hearing evaluation in Flower Mound. We’ll listen to your concerns, review your results with you, and explain your next steps during the same visit.” Preserve Book Appointment and Call Us (817) 761-7586 labels, destinations, and booking hook. Echo the Hero’s welcoming tone while keeping the local evaluation and same-visit benefit explicit. The user approved and locked the closing panel December 7, 2026; the separate request form remains unchanged except its preceding spacing.
+
+## Approved inline request-form removal
+
+The user explicitly approved removing Request an Appointment December 7, 2026. The final flow is Closing booking → Footer, with Book Appointment and Call Us as the conversion routes. Remove the inline iframe, its dedicated embed loader and unused form styles. Preserve the booking modal, tracking number and locked section content. Use 48 px closing-section bottom space on desktop and 32 px on mobile before Footer. This decision supersedes earlier inline-form retention and form-gap guidance.

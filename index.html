@@ -674,7 +674,7 @@ section[id]{scroll-margin-top:calc(var(--header-h) + 16px)}
 }
 
 /* ---------- Closing booking band ---------- */
-.book-band {padding:48px 0 0;background:#fff}
+.book-band {padding:48px 0;background:#fff}
 .book-panel {padding:48px 32px;border-radius:24px;background:#142F40;text-align:center;color:#fff}
 #book h2 {max-width:22ch;margin:0 auto;font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;font-size:clamp(2.25rem,2rem + 1.8vw,3.5rem);line-height:1.08;color:#FFF9F0;text-wrap:balance}
 #book h2 em {color:#90CEF3}
@@ -686,24 +686,14 @@ section[id]{scroll-margin-top:calc(var(--header-h) + 16px)}
 .book-panel .btn-outline {color:#fff;border-color:#fff;background:transparent}
 .book-panel .btn-outline:hover {background:rgba(255,255,255,.1);color:#fff;border-color:#fff}
 .book-panel :focus-visible {outline-color:#fff;outline-offset:5px}
-.book-band + .request {padding-top:40px}
 @media (min-width:960px) {.book-panel {padding:52px 64px}}
 @media (max-width:639px) {
-  .book-band {padding-top:32px}
+  .book-band {padding:32px 0}
   .book-panel {padding:32px 22px;border-radius:20px}
   .book-panel p {font-size:15px;margin-top:18px}
   .book-panel .btn-row {margin-top:24px;gap:12px}
   .book-panel .btn {width:100%;font-size:14px;min-height:50px}
-  .book-band + .request {padding-top:32px}
 }
-
-/* ---------- Request form ---------- */
-.request{padding:56px 0 72px}
-@media (min-width:1024px){.request{padding:72px 0 96px}}
-.form-wrap{max-width:740px;margin:0 auto}
-.form-wrap > p{margin-top:12px;max-width:36em}
-.form-card{margin-top:24px;padding:12px;border-radius:var(--r-card);background:var(--white);border:1px solid var(--border)}
-.form-embed iframe{display:block;min-height:415px}
 
 /* ---------- Footer ---------- */
 .site-footer{background:var(--brown);color:#F7F2EB;padding:48px 0 28px;font-size:15.5px}
@@ -1323,7 +1313,7 @@ Roger the roofer”</p></blockquote>
   </div>
 </section>
 
-<!-- ================= 9. BOOKING + REQUEST ================= -->
+<!-- ================= 9. CLOSING BOOKING ================= -->
 <section class="book-band" id="book" aria-labelledby="book-title">
   <div class="container">
     <div class="book-panel">
@@ -1337,39 +1327,6 @@ Roger the roofer”</p></blockquote>
   </div>
 </section>
 
-<section class="request" id="request" aria-labelledby="request-title">
-  <div class="container">
-    <div class="form-wrap">
-      <h2 id="request-title">Request an Appointment</h2>
-      <p>Prefer that we reach out? Send a request and our team will follow up with you about scheduling.</p>
-      <div class="form-card">
-        <div class="form-embed">
-          <!-- Supplied OnspirePulse embed. Only change: iframe id and data-layout-iframe-id use the formEmbed- prefix (prevents GHL autoscroll bug). -->
-          <iframe
-              src="https://api.onspirepulse.com/widget/form/We5C6Wk3loKV4pUwY0Kp"
-              style="width:100%;height:100%;border:none;border-radius:4px"
-              id="formEmbed-We5C6Wk3loKV4pUwY0Kp"
-              data-layout="{'id':'INLINE'}"
-              data-trigger-type="alwaysShow"
-              data-trigger-value=""
-              data-activation-type="alwaysActivated"
-              data-activation-value=""
-              data-deactivation-type="neverDeactivate"
-              data-deactivation-value=""
-              data-form-name="Flower Mound Landing Page"
-              data-height="415"
-              data-layout-iframe-id="formEmbed-We5C6Wk3loKV4pUwY0Kp"
-              data-form-id="We5C6Wk3loKV4pUwY0Kp"
-              data-cookie-consent="true"
-              data-cookie-consent-provider="auto"
-              title="Flower Mound Landing Page"
-                  >
-          </iframe>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
 
 </main>
 
@@ -1437,7 +1394,7 @@ Roger the roofer”</p></blockquote>
   <div class="dialog-foot">Having trouble booking online? Call us at <a href="tel:+18177617586">(817) 761-7586</a>.</div>
 </dialog>
 
-<script src="https://api.onspirepulse.com/js/form_embed.js"></script>
+
 <script>
 (function () {
   var dlg = document.getElementById('booking-dialog');

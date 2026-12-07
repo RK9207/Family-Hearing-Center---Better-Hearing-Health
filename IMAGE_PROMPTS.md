@@ -195,3 +195,7 @@ The user approved removing the oversized exterior-image placeholder December 7, 
 ## Closing booking visual role
 
 The approved December 7, 2026 direction uses navy contrast, welcoming serif typography, and a clear pair of actions after the map. No image or generated artwork is needed in the closing booking panel.
+
+## Approved inline request-form removal
+
+The user explicitly approved removing Request an Appointment December 7, 2026. The final flow is Closing booking → Footer, with Book Appointment and Call Us as the conversion routes. Remove the inline iframe, its dedicated embed loader and unused form styles. Preserve the booking modal, tracking number and locked section content. Use 48 px closing-section bottom space on desktop and 32 px on mobile before Footer. This decision supersedes earlier inline-form retention and form-gap guidance.

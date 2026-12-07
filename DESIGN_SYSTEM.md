@@ -176,3 +176,7 @@ Location refinement requested December 7, 2026: label the map-card link “Open 
 ## Step 5 Closing booking panel
 
 The closing panel and adjacent form-gap adjustment were approved and locked December 7, 2026. Use a navy #142F40 panel with 24 px corners (20 px mobile) on a white section after ivory Location. Center the cream Cormorant Garamond 600 headline at 36–56 px with light-blue #90CEF3 italic Together, and white 15–16 px supporting text with 1.75 line height. Limit the title to 22ch and support copy to 66ch. Use a solid blue pill booking action and a white-outline pill call action, side by side when space permits and full width on mobile. Keep visible white focus outlines. Use 48 px section top spacing (32 px mobile), compact panel padding, and 40 px before the following request heading (32 px mobile). This spacing adjustment is the only change to the request section at this checkpoint; preserve its content and embed.
+
+## Approved inline request-form removal
+
+The user explicitly approved removing Request an Appointment December 7, 2026. The final flow is Closing booking → Footer, with Book Appointment and Call Us as the conversion routes. Remove the inline iframe, its dedicated embed loader and unused form styles. Preserve the booking modal, tracking number and locked section content. Use 48 px closing-section bottom space on desktop and 32 px on mobile before Footer. This decision supersedes earlier inline-form retention and form-gap guidance.
