@@ -242,3 +242,5 @@ Testimonial-list refinement requested December 8, 2026: place Explore 4 more vid
 Hero testimonial shortcut requested December 8, 2026: add “Watch Patient Testimonials” below the existing booking/call CTAs and above the Google proof. Use a secondary cream-outline pill with a play icon, full width on phones. Anchor it to #patient-testimonials at the patient-video layout, with sticky-header scroll clearance. Preserve booking/call priority and all playback behavior; this shortcut navigates without autoplay.
 
 Patient Stories link refinement requested December 8, 2026: replace the Hero outlined button with an underlined “Watch Patient Stories” text link, retaining its play icon, 44 px touch target, and #patient-testimonials destination. Rename the existing Reviews navigation item to Patient Stories, preserving the #reviews destination and five-link single-row header. This supersedes the prior Hero shortcut button styling and testimonials wording.
+
+Hero timing emphasis requested December 8, 2026: set “Painless testing · Typically 30–60 minutes” to font-weight 700 across viewport sizes.
