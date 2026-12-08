@@ -218,3 +218,5 @@ Header spacing refinement requested December 8, 2026: increase the desktop navig
 ## Approved seven-video testimonial selection — December 8, 2026
 
 The user explicitly selected current patient testimonials 5, 6, 7, 8, 9 and 10 plus Review roundup, removing all other clips and renumbering. Map old story 05→new01, 06→02, 07→03, 08→04, 09→05 and 10→06. Keep Review roundup seventh with its descriptive label. Feature new story01, show choices01–03 initially, and put04–06 plus roundup under Explore 4 more videos. Update the player position counter to seven total and remove excluded URLs/posters from the data and markup. Preserve Google written reviews, practice-video collection, all other sections, navigation, and booking/map integrations. This exact selection supersedes all previous testimonial-count/order instructions.
+
+Reviews heading refinement requested December 8, 2026: stack the main headline above the supporting sentence, both left-aligned. Remove restrictive headline/subheadline width limits and the former side-by-side flex layout. Preserve all testimonial videos, written reviews and controls.

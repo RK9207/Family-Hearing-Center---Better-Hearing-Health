@@ -592,8 +592,8 @@ section[id]{scroll-margin-top:calc(var(--header-h) + 16px)}
 
 /* ---------- Reviews ---------- */
 #reviews {background:var(--white);padding:48px 0}
-.reviews-head {display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:20px}
-#reviews h2 {max-width:26ch;color:#142F40;font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;font-size:clamp(2rem,1.5rem + 1.8vw,3rem);line-height:1.1;text-wrap:balance}
+.reviews-head {display:block}
+#reviews h2 {max-width:none;color:#142F40;font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;font-size:clamp(2rem,1.5rem + 1.8vw,3rem);line-height:1.1;text-wrap:balance}
 .rating-summary {display:flex;align-items:center;gap:12px}
 .rating-summary > .g-logo {width:30px;height:30px}
 .rating-num {color:#142F40;font-family:var(--font-head);font-weight:600;font-size:44px;line-height:1;white-space:nowrap}
@@ -633,7 +633,6 @@ section[id]{scroll-margin-top:calc(var(--header-h) + 16px)}
 @media (max-width:639px) {
   #reviews {padding:40px 0}
   #reviews h2 {font-size:clamp(2rem,8vw,2.5rem)}
-  .reviews-head {gap:20px}
   .rating-num {font-size:36px}
   .rating-summary p {font-size:14px}
   .review-grid {margin-top:26px;gap:14px}
@@ -644,7 +643,7 @@ section[id]{scroll-margin-top:calc(var(--header-h) + 16px)}
 
 /* Patient video stories */
 .reviews-eyebrow {font-size:11px;font-weight:700;letter-spacing:.1em;color:var(--action-dark);margin:0 0 12px}
-.reviews-intro {max-width:34ch;font-size:15px;line-height:1.7;margin:0}
+.reviews-intro {font-size:15px;line-height:1.7;margin:14px 0 0}
 .testimonial-layout {display:grid;gap:24px;margin-top:30px;align-items:start}
 .testimonial-feature {min-width:0}
 .testimonial-stage {position:relative;border-radius:20px;overflow:hidden;background:#142F40;aspect-ratio:16/9}
