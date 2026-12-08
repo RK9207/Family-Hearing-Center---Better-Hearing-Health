@@ -443,7 +443,6 @@ section[id]{scroll-margin-top:calc(var(--header-h) + 16px)}
 .practice-video-transcript .icon {width:16px;height:16px}
 .practice-video-transcript[open] .icon {transform:rotate(180deg)}
 .practice-video-transcript p {font-size:14px;line-height:1.75;padding:10px 0;margin:0}
-.practice-video-direct {display:inline-flex;align-items:center;min-height:44px;font-size:14px}
 .practice-video-playlist {display:grid;gap:12px;min-width:0}
 .practice-video-choice {width:100%;display:flex;gap:16px;align-items:center;text-align:left;padding:12px;border:1px solid #D5DFE4;border-radius:14px;background:#fff;color:#142F40;cursor:pointer;font:inherit;min-height:96px}
 .practice-video-choice:hover {background:#F5F9FC;border-color:#A6C2D3}
@@ -658,7 +657,6 @@ section[id]{scroll-margin-top:calc(var(--header-h) + 16px)}
 #reviews .testimonial-caption h3 {font-size:21px;color:#142F40;font-weight:500}
 .testimonial-help,.testimonial-status {font-size:14px;line-height:1.65;margin:10px 0;color:var(--muted)}
 .testimonial-status:empty {display:none}
-.testimonial-direct {display:inline-flex;gap:8px;align-items:center;min-height:44px;font-size:14px}
 .testimonial-shortlist {display:grid;gap:14px;min-width:0}
 .testimonial-label {font-size:11px;letter-spacing:.09em;font-weight:700;color:var(--action-dark);margin:0 0 2px}
 .testimonial-choice {width:100%;display:flex;gap:16px;align-items:center;text-align:left;padding:12px;min-height:100px;border:1px solid #D5DFE4;border-radius:16px;background:#fff;color:#142F40;cursor:pointer;font:inherit}
@@ -1057,7 +1055,6 @@ section[id]{scroll-margin-top:calc(var(--header-h) + 16px)}
         <p class="practice-video-help" id="practice-video-help">Choose a topic, then press play. English captions and a transcript are available.</p>
         <p class="practice-video-status" role="status" aria-live="polite"></p>
         <details class="practice-video-transcript"><summary>Read video transcript<svg class="icon" aria-hidden="true"><use href="#i-chev"/></svg></summary><p>High-quality hearing aids are programmed based on your specific hearing loss, and that requires a comprehensive hearing test. A hearing test typically takes about 30 minutes and includes simple listening exercises to see how well you hear different sounds and speech. These results help guide recommendations so that your hearing aids are tailored to your unique needs and daily environments. [outro music]</p></details>
-        <a class="practice-video-direct" href="https://vid.hellonetcdn.com/vid/tx/southlakehellonation/biz/txsolake26_1_vid3_iwd_xlrg_univ.mp4" target="_blank" rel="noopener">Open this video in a new tab<span class="sr-only"> (opens in a new tab)</span></a>
       </div>
       <div class="practice-video-playlist" role="group" aria-label="Choose one of four practice videos">
         <button type="button" class="practice-video-choice" data-video-index="0" aria-pressed="true" aria-controls="practice-video-player">
@@ -1166,7 +1163,6 @@ section[id]{scroll-margin-top:calc(var(--header-h) + 16px)}
         <div class="testimonial-caption"><span class="testimonial-count" aria-hidden="true">01 / 07</span><h3 id="testimonial-current-title">Patient story 01</h3></div>
         <p class="testimonial-help">Choose a patient story, then press play. These videos are shared from our practice website.</p>
         <p class="testimonial-status" role="status" aria-live="polite"></p>
-        <a class="testimonial-direct" href="https://vid.hellonetcdn.com/rt/88813/irt5c642bbc40a680.36135623_univ.mp4" target="_blank" rel="noopener">Open this video<span class="sr-only"> (opens in a new tab)</span> <span aria-hidden="true">↗</span></a>
       </div>
       <div class="testimonial-shortlist" role="group" aria-label="Choose a patient testimonial video">
         <p class="testimonial-label">PATIENT STORIES TO EXPLORE</p>
@@ -1670,11 +1666,11 @@ document.addEventListener("DOMContentLoaded", function () {
   captions(videos[0]);
   play.addEventListener('click', function () {
     var attempt = player.play();
-    if (attempt && attempt.catch) attempt.catch(function () { status.textContent = 'Unable to play here. Use the link below to open this video.'; });
+    if (attempt && attempt.catch) attempt.catch(function () { status.textContent = 'Unable to play this video. Please try again or choose another video.'; });
   });
   player.addEventListener('play', function () { play.hidden = true; status.textContent = ''; });
   player.addEventListener('ended', function () { play.hidden = false; });
-  player.addEventListener('error', function () { status.textContent = 'Unable to load this video. Use the link below to open it in a new tab.'; });
+  player.addEventListener('error', function () { status.textContent = 'Unable to load this video. Please try again or choose another video.'; });
   choices.forEach(function (button) {
     button.addEventListener('click', function () {
       if (button.getAttribute('aria-pressed') === 'true') return;
@@ -1691,7 +1687,6 @@ document.addEventListener("DOMContentLoaded", function () {
       root.querySelector('.practice-video-number').textContent = String(index + 1).padStart(2, '0') + ' / 04';
       root.querySelector('.practice-video-transcript').open = false;
       root.querySelector('.practice-video-transcript p').textContent = video.transcript;
-      root.querySelector('.practice-video-direct').href = video.src;
       player.querySelector('a').href = video.src;
       choices.forEach(function (choice) { choice.setAttribute('aria-pressed', String(choice === button)); });
       status.textContent = 'Selected: ' + video.title + '. Press play to watch.';
@@ -1712,7 +1707,7 @@ document.addEventListener("DOMContentLoaded", function () {
   var choices = root.querySelectorAll('[data-testimonial]');
   play.addEventListener('click', function () {
     var attempt = player.play();
-    if (attempt && attempt.catch) attempt.catch(function () { status.textContent = 'Unable to play here. Use the link below to open this patient video.'; });
+    if (attempt && attempt.catch) attempt.catch(function () { status.textContent = 'Unable to play this patient video. Please try again or choose another story.'; });
   });
   player.addEventListener('play', function () {
     play.hidden = true; status.textContent = '';
@@ -1720,7 +1715,7 @@ document.addEventListener("DOMContentLoaded", function () {
     if (other) other.pause();
   });
   player.addEventListener('ended', function () { play.hidden = false; });
-  player.addEventListener('error', function () { status.textContent = 'Unable to load this patient video. Use the link below to open it in a new tab.'; });
+  player.addEventListener('error', function () { status.textContent = 'Unable to load this patient video. Please try again or choose another story.'; });
   var practice = document.getElementById('practice-video-player');
   if (practice) practice.addEventListener('play', function () { player.pause(); });
   choices.forEach(function (button) {
@@ -1732,7 +1727,6 @@ document.addEventListener("DOMContentLoaded", function () {
       player.poster = video.poster; player.load();
       root.querySelector('#testimonial-current-title').textContent = video.title;
       root.querySelector('.testimonial-count').textContent = String(index + 1).padStart(2, '0') + ' / ' + String(videos.length).padStart(2, '0');
-      root.querySelector('.testimonial-direct').href = video.src;
       player.querySelector('a').href = video.src;
       player.querySelector('a').textContent = 'Open ' + video.title.toLowerCase();
       play.hidden = false; play.setAttribute('aria-label', 'Play ' + video.title.toLowerCase());
