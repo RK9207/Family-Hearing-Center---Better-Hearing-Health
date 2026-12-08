@@ -663,7 +663,7 @@ section[id]{scroll-margin-top:calc(var(--header-h) + 16px)}
 .testimonial-choice small {font-size:9px;line-height:1.5;letter-spacing:.05em;font-weight:600;color:var(--action-dark)}
 .testimonial-choice strong {font-family:var(--font-head);font-size:19px;font-weight:500;line-height:1.3}
 .testimonial-choice-state {font-size:12px;color:var(--action-dark)}
-.testimonial-more {margin-top:20px}
+.testimonial-more {margin-top:4px;grid-column:1/-1;min-width:0}
 .testimonial-more > summary {display:flex;align-items:center;gap:14px;width:fit-content;min-height:44px;padding:8px 16px;border:1px solid #BDCFDB;border-radius:999px;background:#F3F8FB;color:var(--action-dark);font-size:14px;font-weight:600;list-style:none;cursor:pointer}
 .testimonial-more > summary::-webkit-details-marker {display:none}
 .testimonial-more-symbol {display:grid;place-items:center;width:24px;height:24px;flex-shrink:0;border-radius:50%;background:#E1EEF6}
@@ -677,8 +677,7 @@ section[id]{scroll-margin-top:calc(var(--header-h) + 16px)}
 .written-reviews-heading {display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;border-top:1px solid #D5DFE4;padding-top:30px;margin-top:30px}
 #reviews .written-reviews-heading h3 {font-size:clamp(1.5rem,1.25rem + .7vw,1.9rem);color:#142F40;font-weight:500}
 @media (min-width:960px) {.testimonial-layout {grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:32px}}
-@media (min-width:800px) {.testimonial-library {grid-template-columns:repeat(3,minmax(0,1fr))}.testimonial-library .testimonial-choice {flex-direction:column;align-items:stretch}.testimonial-library .testimonial-thumb {flex-basis:auto;width:100%}}
-@media (min-width:640px) and (max-width:959px) {.testimonial-shortlist {grid-template-columns:repeat(3,minmax(0,1fr))}.testimonial-label {grid-column:1/-1}.testimonial-shortlist .testimonial-choice {flex-direction:column;align-items:stretch}.testimonial-shortlist .testimonial-thumb {flex-basis:auto;width:100%}}
+@media (min-width:640px) and (max-width:959px) {.testimonial-shortlist {grid-template-columns:repeat(3,minmax(0,1fr))}.testimonial-label {grid-column:1/-1}.testimonial-shortlist-rail > .testimonial-choice {flex-direction:column;align-items:stretch}.testimonial-shortlist-rail .testimonial-thumb {flex-basis:auto;width:100%}}
 @media (max-width:639px) {
   .testimonial-stage {border-radius:16px}
   .testimonial-play {width:54px;height:54px}
@@ -1225,8 +1224,6 @@ section[id]{scroll-margin-top:calc(var(--header-h) + 16px)}
         <button type="button" class="testimonial-choice" data-testimonial="1" aria-pressed="false" aria-controls="testimonial-player"><span class="testimonial-thumb"><img src="https://vid.hellonetcdn.com/rt/88813/irt5c642b8dda3159.476343501.jpg" width="160" height="90" alt="" loading="lazy"><span aria-hidden="true">▶</span></span><span><small>FROM OUR PRACTICE WEBSITE</small><strong>Patient story 02</strong><span class="testimonial-choice-state">Choose video</span></span></button>
         <button type="button" class="testimonial-choice" data-testimonial="2" aria-pressed="false" aria-controls="testimonial-player"><span class="testimonial-thumb"><img src="https://vid.hellonetcdn.com/rt/88813/irt5c642be444d675.726811841.jpg" width="160" height="90" alt="" loading="lazy"><span aria-hidden="true">▶</span></span><span><small>FROM OUR PRACTICE WEBSITE</small><strong>Patient story 03</strong><span class="testimonial-choice-state">Choose video</span></span></button>
         </div>
-      </div>
-    </div>
     <details class="testimonial-more">
       <summary><span class="testimonial-more-show">Explore 4 more videos</span><span class="testimonial-more-hide">Show fewer videos</span><span aria-hidden="true" class="testimonial-more-symbol"></span></summary>
       <div class="testimonial-library" role="group" aria-label="More review videos">
@@ -1236,6 +1233,8 @@ section[id]{scroll-margin-top:calc(var(--header-h) + 16px)}
         <button type="button" class="testimonial-choice" data-testimonial="6" aria-pressed="false" aria-controls="testimonial-player"><span class="testimonial-thumb"><img src="https://vid.hellonetcdn.com/rt/88813/irt5c17c4ce8374e5.704173061.jpg" width="160" height="90" alt="" loading="lazy"><span aria-hidden="true">▶</span></span><span><small>FROM OUR PRACTICE WEBSITE</small><strong>Review roundup</strong><span class="testimonial-choice-state">Choose video</span></span></button>
       </div>
     </details>
+      </div>
+    </div>
     <p class="testimonial-note">Patient stories reflect individual experiences. Your care and results will depend on your needs.</p>
     <div class="written-reviews-heading">
       <h3>Words from our Google reviews</h3>
