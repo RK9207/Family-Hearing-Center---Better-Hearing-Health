@@ -234,3 +234,5 @@ FAQ headline refinement requested December 8, 2026: remove the explicit line bre
 ## Replace mobile sideways video navigation — December 8, 2026
 
 The user rejected the horizontal sliders because visitors may not discover sideways swiping. On phones, replace the practice rail with four full-width numbered topic rows; hide the repetitive practice thumbnails visually and use the existing clip numbers as circular markers. Replace the initial patient-video rail with three stacked full-width thumbnail cards. Keep the remaining four patient videos under the existing Explore 4 more videos disclosure. Remove swipe instructions and the mobile-only horizontal-focus scrolling script. All choices are discoverable through normal vertical reading; preserve keyboard/touch selection, featured players, sources, no-autoplay behavior and desktop/tablet presentation. This supersedes the earlier mobile swipe-row design.
+
+Map-height refinement requested December 8, 2026: increase the OAP map to 540 px on desktop/tablet and 440 px below 640 px. Consolidate the mobile height override; preserve all map controls, data and tracking.
