@@ -257,6 +257,13 @@ section[id]{scroll-margin-top:calc(var(--header-h) + 16px)}
   .hero-photo {border-radius:16px}
 }
 
+/* Hero patient-video shortcut */
+.hero-testimonial-cta {display:flex;margin-top:14px}
+.hero-testimonial-button {min-height:48px;padding:12px 20px;border:1px solid rgba(255,255,255,.55);border-radius:999px;background:rgba(255,255,255,.05);color:#FFF9EF;font-size:14px}
+.hero-testimonial-button:hover {background:rgba(255,255,255,.12);border-color:#fff;color:#fff}
+#patient-testimonials {scroll-margin-top:calc(var(--header-h) + 16px)}
+@media (max-width:639px) {.hero-testimonial-button {width:100%}}
+
 /* Google badge */
 .g-badge{
   display:inline-flex;align-items:center;gap:14px;margin-top:24px;padding:12px 18px 12px 14px;
@@ -978,6 +985,9 @@ section[id]{scroll-margin-top:calc(var(--header-h) + 16px)}
         <a class="btn btn-primary btn-lg" href="https://myhearingportal.com/?clinic=P2FwaUtleT1Fa3NNbHhqaDZubkEmY2xpbmljTmFtZT1UWF9maHA==" target="_blank" rel="noopener" data-book aria-haspopup="dialog">Book Appointment</a>
         <a class="btn btn-outline btn-lg hero-phone" href="tel:+18177617586"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg>Call Us (817) 761-7586</a>
       </div>
+      <div class="hero-testimonial-cta">
+        <a class="btn hero-testimonial-button" href="#patient-testimonials"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="m10 8 6 4-6 4z" fill="currentColor"/></svg>Watch Patient Testimonials</a>
+      </div>
       <!-- CONFIRM: re-check rating and count on the Flower Mound GBP listing before publishing -->
       <a class="g-badge" href="#reviews" aria-label="Rated 4.9 out of 5 from 600+ Google reviews. Read reviews.">
         <svg class="g-logo" aria-hidden="true"><use href="#i-google"/></svg>
@@ -1207,7 +1217,7 @@ section[id]{scroll-margin-top:calc(var(--header-h) + 16px)}
       <p class="reviews-intro">Hear patient experiences, explore the video collection, or read our Google reviews.</p>
     </div>
 
-    <div class="testimonial-layout">
+    <div class="testimonial-layout" id="patient-testimonials">
       <div class="testimonial-feature">
         <div class="testimonial-stage">
           <video id="testimonial-player" controls playsinline preload="none" poster="https://vid.hellonetcdn.com/rt/88813/irt5c642bbc40a680.361356231.jpg" aria-labelledby="testimonial-current-title"><source src="https://vid.hellonetcdn.com/rt/88813/irt5c642bbc40a680.36135623_univ.mp4" type="video/mp4">Your browser does not support video. <a href="https://vid.hellonetcdn.com/rt/88813/irt5c642bbc40a680.36135623_univ.mp4">Open patient story 01</a>.</video>
