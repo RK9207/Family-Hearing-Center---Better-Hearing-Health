@@ -854,6 +854,67 @@ section[id]{scroll-margin-top:calc(var(--header-h) + 16px)}
   .dialog-foot{padding-bottom:max(10px,env(safe-area-inset-bottom))}
 }
 
+/* ---------- Mobile usability refinement ---------- */
+.testimonial-shortlist-rail {display:contents}
+.mobile-video-hint {display:none}
+@media (max-width:639px) {
+  .hero {padding:28px 0 32px}
+  .hero-grid {gap:24px}
+  .hero-eyebrow {margin-bottom:14px}
+  .hero h1 {font-size:clamp(2.25rem,9.8vw,3rem);max-width:none;line-height:1.09}
+  .hero-lede {margin-top:16px;line-height:1.65}
+  .hero-actions {margin-top:20px}
+  .hero .g-badge {margin-top:20px}
+  #signs {padding:36px 0}
+  .signs-grid {gap:24px}
+  #signs .section-intro {line-height:1.65}
+  #signs .family-note {margin-top:18px}
+  #signs .sign-list li {padding-top:18px;padding-bottom:18px}
+  #signs .sign-list li:first-child {padding-top:0}
+  #signs .sign-list li:last-child {padding-bottom:0}
+  #evaluation,#about,#reviews,#hearing-aids,#faq,#location {padding-top:36px;padding-bottom:36px}
+  .practice-videos-heading {margin-bottom:20px}
+  .practice-videos-layout,.testimonial-layout {gap:16px}
+  .practice-video-caption,.testimonial-caption {align-items:flex-start;gap:10px;margin-top:14px}
+  .practice-video-number,.testimonial-count {padding-top:3px}
+  #practice-videos .practice-video-caption h3,#reviews .testimonial-caption h3 {font-size:19px;line-height:1.35}
+  .practice-video-help,.testimonial-help {margin:8px 0 0;font-size:14px;line-height:1.6}
+  .mobile-video-hint {display:block;font-size:14px;line-height:1.5;color:var(--action-dark);margin:0 0 10px}
+  .practice-video-choice,.testimonial-choice {scroll-margin-top:calc(var(--header-h) + 12px);scroll-margin-bottom:calc(72px + env(safe-area-inset-bottom))}
+  .practice-video-choices {min-width:0;max-width:100%}
+  .practice-video-playlist {display:flex;gap:12px;overflow-x:auto;max-width:100%;padding:6px 6px 12px;scroll-snap-type:x proximity;scroll-padding:6px;overscroll-behavior-x:contain;scrollbar-width:thin;scrollbar-color:#9EBBCD #EDF4F8}
+  .practice-video-choice {flex:0 0 84%;max-width:280px;min-height:104px;scroll-snap-align:start;gap:12px;align-items:center}
+  .practice-video-thumb {flex-basis:82px}
+  .practice-video-choice-copy strong {font-size:15px}
+  .practice-video-choice-copy small {font-size:11px;line-height:1.5}
+  .practice-video-selected {font-size:12px}
+  .testimonial-shortlist {display:block;min-width:0}
+  .testimonial-label {margin-bottom:10px}
+  .testimonial-shortlist-rail {display:flex;gap:12px;overflow-x:auto;max-width:100%;padding:6px 6px 12px;scroll-snap-type:x proximity;scroll-padding:6px;overscroll-behavior-x:contain;scrollbar-width:thin;scrollbar-color:#9EBBCD #EDF4F8}
+  .testimonial-shortlist-rail .testimonial-choice {flex:0 0 84%;max-width:280px;min-height:94px;scroll-snap-align:start;gap:12px}
+  .testimonial-shortlist-rail .testimonial-thumb {flex-basis:82px}
+  .testimonial-choice small {display:none}
+  .testimonial-choice-state {font-size:14px}
+  .testimonial-more {margin-top:16px}
+  .testimonial-note {margin-top:16px}
+  .written-reviews-heading {padding-top:24px;margin-top:24px}
+  .review-grid {margin-top:22px}
+  .review-card {padding:20px;gap:10px}
+  .review-card blockquote {line-height:1.65}
+  .audiologist-card {grid-template-columns:72px minmax(0,1fr);gap:14px;padding:16px}
+  .audiologist-card img {width:72px;height:90px}
+  .team-role {margin-bottom:6px}
+  .team-summary {font-size:14px;line-height:1.6}
+  .ha-existing {padding:24px}
+  .ha-existing-icon {margin-bottom:16px}
+  .ha-details summary {min-height:48px}
+  #location-flower-mound-map {height:330px}
+  #location .maplibregl-ctrl-group button {width:44px;height:44px}
+  #location .maplibregl-popup-close-button {min-width:44px;min-height:44px}
+  .footer-grid {gap:18px}
+  .site-footer {padding-top:28px}
+}
+
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
   *,*::before,*::after{transition:none!important;animation:none!important}
@@ -1049,6 +1110,7 @@ section[id]{scroll-margin-top:calc(var(--header-h) + 16px)}
         <p class="practice-video-help" id="practice-video-help">Choose a topic, then press play. English captions are available.</p>
         <p class="practice-video-status" role="status" aria-live="polite"></p>
       </div>
+      <div class="practice-video-choices"><p class="mobile-video-hint">Swipe to explore all 4 topics <span aria-hidden="true">→</span></p>
       <div class="practice-video-playlist" role="group" aria-label="Choose one of four practice videos">
         <button type="button" class="practice-video-choice" data-video-index="0" aria-pressed="true" aria-controls="practice-video-player">
           <span class="practice-video-thumb"><img src="https://vid.hellonetcdn.com/vid/tx/southlakehellonation/biz/txsolake26_1_vid3_iwd1.jpg" alt="" width="160" height="90" loading="lazy"><span aria-hidden="true">01</span></span>
@@ -1066,6 +1128,7 @@ section[id]{scroll-margin-top:calc(var(--header-h) + 16px)}
           <span class="practice-video-thumb"><img src="https://vid.hellonetcdn.com/vid/tx/southlakehellonation/biz/txsolake26_1_vid4_iwd1.jpg" alt="" width="160" height="90" loading="lazy"><span aria-hidden="true">04</span></span>
           <span class="practice-video-choice-copy"><small>Device choices</small><strong>Prescription and over-the-counter hearing aids</strong><span class="practice-video-selected">Selected <span aria-hidden="true">↗</span></span></span>
         </button>
+      </div>
       </div>
     </div>
   </div>
@@ -1159,9 +1222,11 @@ section[id]{scroll-margin-top:calc(var(--header-h) + 16px)}
       </div>
       <div class="testimonial-shortlist" role="group" aria-label="Choose a patient testimonial video">
         <p class="testimonial-label">PATIENT STORIES TO EXPLORE</p>
+        <div class="testimonial-shortlist-rail">
         <button type="button" class="testimonial-choice" data-testimonial="0" aria-pressed="true" aria-controls="testimonial-player"><span class="testimonial-thumb"><img src="https://vid.hellonetcdn.com/rt/88813/irt5c642bbc40a680.361356231.jpg" width="160" height="90" alt="" loading="lazy"><span aria-hidden="true">▶</span></span><span><small>FROM OUR PRACTICE WEBSITE</small><strong>Patient story 01</strong><span class="testimonial-choice-state">Selected</span></span></button>
         <button type="button" class="testimonial-choice" data-testimonial="1" aria-pressed="false" aria-controls="testimonial-player"><span class="testimonial-thumb"><img src="https://vid.hellonetcdn.com/rt/88813/irt5c642b8dda3159.476343501.jpg" width="160" height="90" alt="" loading="lazy"><span aria-hidden="true">▶</span></span><span><small>FROM OUR PRACTICE WEBSITE</small><strong>Patient story 02</strong><span class="testimonial-choice-state">Choose video</span></span></button>
         <button type="button" class="testimonial-choice" data-testimonial="2" aria-pressed="false" aria-controls="testimonial-player"><span class="testimonial-thumb"><img src="https://vid.hellonetcdn.com/rt/88813/irt5c642be444d675.726811841.jpg" width="160" height="90" alt="" loading="lazy"><span aria-hidden="true">▶</span></span><span><small>FROM OUR PRACTICE WEBSITE</small><strong>Patient story 03</strong><span class="testimonial-choice-state">Choose video</span></span></button>
+        </div>
       </div>
     </div>
     <details class="testimonial-more">
@@ -1780,6 +1845,21 @@ document.addEventListener("DOMContentLoaded", function () {
   window.addEventListener('resize', updateCurrent);
   updateCurrent();
 })();
+</script>
+
+<script>
+// Keep keyboard-focused video choices fully visible in the mobile swipe rows.
+function revealMobileVideoChoice(event) {
+  if (!window.matchMedia('(max-width:639px)').matches) return;
+  var button = event.target.closest && event.target.closest('.practice-video-choice, .testimonial-choice');
+  if (!button || !button.closest('.practice-video-playlist, .testimonial-shortlist-rail')) return;
+  if (event.type === 'focusin' && !button.matches(':focus-visible')) return;
+  button.scrollIntoView({block:'nearest', inline:'center', behavior:'auto'});
+}
+document.addEventListener('focusin', revealMobileVideoChoice);
+document.addEventListener('keydown', function (event) {
+  if (event.key === 'Enter' || event.key === ' ') revealMobileVideoChoice(event);
+});
 </script>
 </body>
 </html>
