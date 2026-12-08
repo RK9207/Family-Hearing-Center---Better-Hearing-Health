@@ -174,3 +174,7 @@ The user explicitly requested improving the header and making all navigation lin
 ## Simplified single-row header — December 8, 2026
 
 The user requested only four or five links and required navigation in the same line as the logo and CTAs. Supersede the eight-link/two-row desktop design with five links: Your Visit (#evaluation), Our Team (#about), Reviews (#reviews), FAQs (#faq), and Location (#location). Keep the logo, centered navigation, tracking-phone link and booking button in a single 84 px desktop row. Retain the accessible five-link menu below 1100 px, with tablet/mobile heights and existing menu/active-link behavior. All sections remain in the page; only header navigation is simplified. Preserve the booking widget and external-resource loading behavior.
+
+## Approved seven-video testimonial selection — December 8, 2026
+
+The user explicitly selected current patient testimonials 5, 6, 7, 8, 9 and 10 plus Review roundup, removing all other clips and renumbering. Map old story 05→new01, 06→02, 07→03, 08→04, 09→05 and 10→06. Keep Review roundup seventh with its descriptive label. Feature new story01, show choices01–03 initially, and put04–06 plus roundup under Explore 4 more videos. Update the player position counter to seven total and remove excluded URLs/posters from the data and markup. Preserve Google written reviews, practice-video collection, all other sections, navigation, and booking/map integrations. This exact selection supersedes all previous testimonial-count/order instructions.

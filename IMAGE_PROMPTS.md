@@ -213,3 +213,7 @@ Approved order refinement — December 8, 2026: move the practice videos after E
 ## Patient testimonial posters — December 8, 2026
 
 Use the twelve original ReviewTube posters from https://vid.hellonetcdn.com/rt/88813/ corresponding to the public collection’s video entries. Posters identify the actual video subjects visually; no generated imagery or identity claims are needed. Show each full frame in the main 16:9 player (contain), with small cropped previews in the selector. Empty thumbnail alt text avoids repeating the adjacent Patient story number. These are patient video stories from the practice site, separate from written Google reviews. The new composition supersedes the earlier text-only Reviews visual role.
+
+## Approved seven-video testimonial selection — December 8, 2026
+
+The user explicitly selected current patient testimonials 5, 6, 7, 8, 9 and 10 plus Review roundup, removing all other clips and renumbering. Map old story 05→new01, 06→02, 07→03, 08→04, 09→05 and 10→06. Keep Review roundup seventh with its descriptive label. Feature new story01, show choices01–03 initially, and put04–06 plus roundup under Explore 4 more videos. Update the player position counter to seven total and remove excluded URLs/posters from the data and markup. Preserve Google written reviews, practice-video collection, all other sections, navigation, and booking/map integrations. This exact selection supersedes all previous testimonial-count/order instructions.
